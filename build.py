@@ -463,7 +463,7 @@ def footer(lang: str, current: dict[str, str]) -> str:
     </nav>
     <div class="foot-col">
       <h2>{t(lang, 'footer_legal')}</h2>
-      <a href="{rel(current['_path'], page_path(lang, 'privacy'))}">Privacy</a>
+      <a href="{rel(current['_path'], page_path(lang, 'privacy'))}">{t(lang, 'privacy_label')}</a>
       <a href="{SITE['github_url']}" target="_blank" rel="noopener">GitHub</a>
       <a href="{rel(current['_path'], 'sitemap.xml')}">Sitemap</a>
     </div>
@@ -554,7 +554,10 @@ def build_home(lang: str, posts: list[dict]) -> None:
     featured = [p for p in posts if p["tr"].get(lang)][:2]
     cards = "\n".join(post_card(lang, p, path, big=True) for p in featured)
     hero_post = featured[0] if featured else None
+    second_post = featured[1] if len(featured) > 1 else None
     hero_link = rel(path, page_path(lang, "post", hero_post["slug"])) if hero_post else rel(path, page_path(lang, "stories"))
+    second_link = (rel(path, page_path(lang, "post", second_post["slug"]))
+                   if second_post else rel(path, page_path(lang, "stories")))
     paragraphs = load_page("home", lang)[1]
     home_html, _ = markdown(paragraphs)
     default_img = "assets/img/daraengi.jpg"
@@ -634,12 +637,12 @@ def build_home(lang: str, posts: list[dict]) -> None:
     </li>
     <li>
       <span class="step-num">02</span>
-      <h3><a href="{rel(path, page_path(lang, 'stories'))}">{t(lang, 'step2_title')}</a></h3>
+      <h3><a href="{hero_link}">{t(lang, 'step2_title')}</a></h3>
       <p>{t(lang, 'step2_text')}</p>
     </li>
     <li>
       <span class="step-num">03</span>
-      <h3><a href="{rel(path, page_path(lang, 'stories'))}">{t(lang, 'step3_title')}</a></h3>
+      <h3><a href="{second_link}">{t(lang, 'step3_title')}</a></h3>
       <p>{t(lang, 'step3_text')}</p>
     </li>
   </ol>
@@ -872,6 +875,8 @@ def build_404() -> None:
     doc = head(lang=lang, title=f"404 — {SITE['site_name']}", description=t(lang, "not_found_text"),
                path="", og_type="website", image=abs_url("assets/img/hero-namhae.jpg"),
                alternates=[], jsonld=None, noindex=True)
+    # GitHub Pages serves 404.html at any missing path, so anchor relative URLs at the site root.
+    doc = doc.replace("<head>\n", f'<head>\n<base href="{BASE}/">\n', 1)
     doc += header(lang, "home", current)
     doc += f"""<section class="section page-head wrap">
   <p class="kicker">404</p>

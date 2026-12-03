@@ -125,7 +125,8 @@
       "not_found_title": "This path leads nowhere.",
       "not_found_text": "The page may have moved, or maybe it was never here. The road home is short.",
       "breadcrumb_home": "Home",
-      "breadcrumb_stories": "Stories"
+      "breadcrumb_stories": "Stories",
+      "privacy_label": "Privacy"
     },
     "ja": {
       "tagline": "仁川空港から、韓国の知られざる隅々まで。ゆっくりついてきてね、レッツゴー。",
@@ -181,7 +182,8 @@
       "not_found_title": "この道はどこにも続いていません。",
       "not_found_text": "ページが移動したか、最初からなかったのかもしれません。帰り道はすぐそこです。",
       "breadcrumb_home": "ホーム",
-      "breadcrumb_stories": "旅の記録"
+      "breadcrumb_stories": "旅の記録",
+      "privacy_label": "プライバシー"
     },
     "zh": {
       "tagline": "從仁川機場出發，走進韓國每一個隱密角落——慢慢跟著我，走吧！",
@@ -237,7 +239,8 @@
       "not_found_title": "這條路沒有通往任何地方。",
       "not_found_text": "頁面可能搬家了，或本來就不存在。回家的路不遠。",
       "breadcrumb_home": "首頁",
-      "breadcrumb_stories": "旅行故事"
+      "breadcrumb_stories": "旅行故事",
+      "privacy_label": "隱私權"
     },
     "es": {
       "tagline": "Del aeropuerto de Incheon a cada rincón escondido de Corea: sígueme despacio, ¡vamos!",
@@ -293,7 +296,8 @@
       "not_found_title": "Este camino no lleva a ninguna parte.",
       "not_found_text": "Puede que la página se haya mudado, o que nunca haya estado aquí. La vuelta a casa es corta.",
       "breadcrumb_home": "Inicio",
-      "breadcrumb_stories": "Historias"
+      "breadcrumb_stories": "Historias",
+      "privacy_label": "Privacidad"
     },
     "vi": {
       "tagline": "Từ sân bay Incheon đến từng góc khuất của Hàn Quốc — đi chậm cùng mình nhé, lên đường thôi!",
@@ -349,7 +353,8 @@
       "not_found_title": "Con đường này không dẫn đến đâu cả.",
       "not_found_text": "Trang có thể đã chuyển chỗ, hoặc chưa từng ở đây. Đường về nhà rất ngắn.",
       "breadcrumb_home": "Trang chủ",
-      "breadcrumb_stories": "Câu chuyện"
+      "breadcrumb_stories": "Câu chuyện",
+      "privacy_label": "Quyền riêng tư"
     }
   }
 }

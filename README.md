@@ -125,6 +125,7 @@ After approval:
 1. Create `ads.txt` in the repo root with `google.com, pub-XXXXXXXX, DIRECT, f08c47fec0942fa0`.
 2. Paste your ad unit where the two comments say `<!-- AdSense: ... -->` (near the end of the home page and after the article body in `build.py`).
 3. Rebuild. The layout already leaves clean space around both positions.
+4. If you show personalised ads to visitors in the EEA or UK, add a Google-certified consent management platform (CMP) or consent banner before serving ads.
 
 ## Design notes
 
