@@ -61,21 +61,24 @@
       "ja": "到着と移動",
       "zh": "抵達與交通",
       "es": "Llegada y transporte",
-      "vi": "Đến nơi & di chuyển"
+      "vi": "Đến nơi & di chuyển",
+      "ko": "도착과 이동"
     },
     "hidden-places": {
       "en": "Hidden Places",
       "ja": "知られざる場所",
       "zh": "隱密景點",
       "es": "Lugares escondidos",
-      "vi": "Nơi khuất lối"
+      "vi": "Nơi khuất lối",
+      "ko": "숨은 명소"
     },
     "food": {
       "en": "Local Food",
       "ja": "土地の食",
       "zh": "在地飲食",
       "es": "Comida local",
-      "vi": "Món ăn địa phương"
+      "vi": "Món ăn địa phương",
+      "ko": "현지 음식"
     }
   },
   "ui": {
