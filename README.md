@@ -171,10 +171,10 @@ updated: 2026-12-10
 }
 ```
 
-- `guide_type` is `research` (research-based guide) or `visited` (first-hand visit review). The badge appears on cards and article headers in every language. **Never** mark a page `visited` unless the visit actually happened.
+- `guide_type` is `research` (research-based guide), `visited` (first-hand visit review) or `mixed` (lived or stayed there, with the practical details checked against official sources). The badge appears on cards and article headers in every language. **Never** mark a page `visited` unless the visit actually happened.
 - `verified` is the date every fare, timetable, opening hour and historical claim was last checked. It is printed in the article header, the "At a glance" panel and the sources block.
-- `facts` renders the “At a glance” panel: duration, season, difficulty, solo dining (`혼밥`), estimated cost, hours, closed days, notes, map link, related guides, and the checked/updated dates. Every text value may be a plain string (used for all languages) or an object keyed by language code. `difficulty` is a key: `easy`, `moderate`, `involved`.
-- `copy_card` renders the Korean address and phrase card with one-click copy buttons. Phrase `kind` is one of `taxi`, `order`, `ticket`, `ask` (labels are translated in `site.json` → `ui`).
+- `facts` renders the “At a glance” panel: duration, season, difficulty, solo dining (`혼밥`), estimated cost, hours, closed days, notes, one map link or a `maps` list (several Naver Map links), related guides, and the checked/updated dates. Every text value may be a plain string (used for all languages) or an object keyed by language code. `difficulty` is a key: `easy`, `moderate`, `involved`.
+- `copy_card` renders the Korean address and phrase card with one-click copy buttons. Phrase `kind` is one of `taxi`, `order`, `ticket`, `ask`, `hotel`, `luggage` (labels are translated in `site.json` → `ui`).
 - `sns` feeds the share row (Threads, Pinterest, X, Instagram when a profile URL is set), the `article:tag` meta tags, `keywords` in the article JSON-LD, and the share image.
 - `sources` lists the official sources; `key` points at a URL in `site.json` → `sources`, so a domain or deep-link change is made in one place.
 

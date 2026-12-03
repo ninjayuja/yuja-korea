@@ -640,7 +640,7 @@ def post_card(lang: str, post: dict, from_path: str, big: bool = False) -> str:
 def guide_badge(lang: str, post: dict) -> str:
     """Editorial label separating research-based guides from first-hand reviews."""
     kind = post["meta"].get("guide_type", "research")
-    if kind not in ("research", "visited"):
+    if kind not in ("research", "visited", "mixed"):
         kind = "research"
     return f'<p class="badge-row"><span class="badge badge--{kind}">{t(lang, "guide_type_" + kind)}</span></p>'
 
@@ -776,13 +776,22 @@ def facts_block(lang: str, post: dict) -> str:
                      + "</div>")
 
     map_html = ""
+    map_links = []
     map_info = facts.get("map") or {}
     if map_info.get("url"):
-        map_name = loc(map_info.get("label"), lang)
-        map_html = (f'<a class="link-arrow fact-map" href="{html.escape(map_info["url"], quote=True)}" '
-                    f'target="_blank" rel="noopener"><span>{t(lang, "fact_map")}'
-                    + (f' · {html.escape(map_name)}' if map_name else "")
-                    + ' <span aria-hidden="true">→</span></span></a>')
+        map_links.append(map_info)
+    map_links.extend(facts.get("maps") or [])
+    map_links = [m for m in map_links if m.get("url")]
+    if map_links:
+        anchors = []
+        for idx, item in enumerate(map_links):
+            map_name = loc(item.get("label"), lang)
+            prefix = t(lang, "fact_map") if idx == 0 else t(lang, "fact_maps_more")
+            anchors.append(f'<a class="link-arrow fact-map" href="{html.escape(item["url"], quote=True)}" '
+                           f'target="_blank" rel="noopener"><span>{prefix}'
+                           + (f' · {html.escape(map_name)}' if map_name else "")
+                           + ' <span aria-hidden="true">→</span></span></a>')
+        map_html = '<div class="fact-maps">' + "".join(anchors) + "</div>"
 
     verified = facts.get("verified") or post["meta"].get("verified") or post["date"]
     modified = facts.get("last_modified") or post["meta"].get("updated") or post["date"]

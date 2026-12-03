@@ -1,0 +1,225 @@
+{
+  "slug": "yeongjong-island-hotels-guide",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "hero": "assets/img/yeongjong-hotels/inspire-exterior.jpg",
+  "series": true,
+  "featured": true,
+  "guide_type": "mixed",
+  "verified": "2026-12-04",
+  "sources": [
+    {
+      "key": "paradise_city_location",
+      "title": "Paradise City — official location, address and Incheon Airport shuttle timetable"
+    },
+    {
+      "key": "paradise_city_kto",
+      "title": "Korea Tourism Organization — Paradise City (address, check-in 15:00, check-out 11:00)"
+    },
+    {
+      "key": "inspire_getting_here",
+      "title": "INSPIRE Entertainment Resort — official getting here and free shuttle bus timetable"
+    },
+    {
+      "key": "inspire_kto",
+      "title": "Korea Tourism Organization — INSPIRE Entertainment Resort (address, check-in 15:00, check-out 11:00)"
+    },
+    {
+      "key": "arex_fare",
+      "title": "Airport Railroad (AREX) — all-stop train fare table"
+    },
+    {
+      "key": "arex_normal",
+      "title": "Airport Railroad (AREX) — all-stop train service and travel times"
+    },
+    {
+      "key": "airport_railroad_guide",
+      "title": "Incheon International Airport Corporation — Airport Railroad guide and line map"
+    },
+    {
+      "key": "kride",
+      "title": "Kakao Mobility — k.ride, the foreigner-only taxi app (languages, foreign cards, Alipay+)"
+    },
+    {
+      "key": "uber_kr",
+      "title": "Uber — Uber Taxi in Korea (official ride page)"
+    },
+    {
+      "key": "kto_ridehailing",
+      "title": "Korea Tourism Organization — Ride-hailing apps in Korea (Kakao T, k.ride, Uber Taxi, TADA)"
+    },
+    {
+      "key": "idp_korea",
+      "title": "Korea Ministry of Government Legislation — Using a foreign driver's licence in Korea"
+    }
+  ],
+  "sections": [
+    "plan-your-trip",
+    "explore-korea",
+    "travel-essentials"
+  ],
+  "durations": [
+    "1n2d"
+  ],
+  "styles": [
+    "luxury",
+    "budget",
+    "family",
+    "public-transit",
+    "rental-car"
+  ],
+  "sns": {
+    "threads": "",
+    "instagram": "",
+    "pinterest": "",
+    "hashtags": [
+      "Incheon Airport",
+      "where to stay near Incheon Airport",
+      "Yeongjong Island",
+      "Paradise City Incheon",
+      "INSPIRE Resort",
+      "Unseo Station",
+      "Korea travel tips"
+    ],
+    "share_image": "assets/img/yeongjong-hotels/inspire-exterior.jpg"
+  },
+  "facts": {
+    "last_modified": "2026-12-04",
+    "verified": "2026-12-04",
+    "difficulty": "easy",
+    "best_season": {
+      "en": "Any season — these are airport stays, not a seasonal sight",
+      "ko": "사계절 — 계절을 가리는 명소가 아니라 공항 옆 숙소입니다",
+      "ja": "四季を通じて（空港近くの宿泊がテーマで、季節を問いません）",
+      "zh": "四季皆可——主題是機場旁的住宿，不分季節",
+      "es": "Cualquier estación: son alojamientos junto al aeropuerto, no un paisaje de temporada",
+      "vi": "Mọi mùa — đây là chỗ ở cạnh sân bay, không phải điểm ngắm cảnh theo mùa"
+    },
+    "solo_dining": {
+      "en": "Easy — Unseo Station has restaurants, cafés, marts and convenience stores within a few minutes",
+      "ko": "가능 — 운서역 주변에 식당·카페·마트·편의점이 도보 몇 분 거리에 있습니다",
+      "ja": "可能 — 雲西駅の周辺に食堂・カフェ・マート・コンビニが徒歩数分の範囲にあります",
+      "zh": "可以——雲西站周邊步行數分鐘就有餐廳、咖啡店、超市與便利商店",
+      "es": "Fácil: junto a la estación de Unseo hay restaurantes, cafés, supermercados y tiendas de conveniencia a pocos minutos",
+      "vi": "Dễ — quanh ga Unseo có quán ăn, quán cà phê, siêu thị và cửa hàng tiện lợi trong vài phút đi bộ"
+    },
+    "hours": {
+      "en": "Check-in from 15:00, check-out by 11:00 at both Paradise City and INSPIRE",
+      "ko": "파라다이스시티·인스파이어 모두 체크인 15:00, 체크아웃 11:00",
+      "ja": "パラダイスシティもインスパイアも、チェックイン15:00・チェックアウト11:00",
+      "zh": "百樂達斯城與 INSPIRE 皆為 15:00 入住、11:00 退房",
+      "es": "Entrada a las 15:00 y salida a las 11:00 en Paradise City y en INSPIRE",
+      "vi": "Cả Paradise City và INSPIRE đều nhận phòng từ 15:00, trả phòng trước 11:00"
+    },
+    "notes": [
+      {
+        "en": "Free airport shuttles. Paradise City: T1, 1F stop 3C, every 20 min (05:10–23:10); T2, 1F stop 4A, hourly (05:30–23:30). INSPIRE: T1, 1F stops 2C and 14C, every 30 min (08:15–22:15); T2, 1F stop 8A, every 30 min (05:00–23:00), 40 seats, first come first served.",
+        "ko": "무료 공항 셔틀이 있습니다. 파라다이스시티는 T1 1층 3C 정류장에서 20분 간격(05:10~23:10), T2 1층 4A 정류장에서 1시간 간격(05:30~23:30)입니다. 인스파이어는 T1 1층 2C·14C 정류장에서 30분 간격(08:15~22:15), T2 1층 8A 정류장에서 30분 간격(05:00~23:00)이고 40인승 선착순입니다.",
+        "ja": "無料の空港シャトルがあります。パラダイスシティはT1の1階3C停留所から20分間隔（05:10〜23:10）、T2の1階4A停留所から1時間間隔（05:30〜23:30）。インスパイアはT1の1階2C・14C停留所から30分間隔（08:15〜22:15）、T2の1階8A停留所から30分間隔（05:00〜23:00）で、40人乗りの先着順です。",
+        "zh": "兩家都有免費機場接駁車。百樂達斯城：T1 一樓 3C 站牌每 20 分鐘一班（05:10–23:10），T2 一樓 4A 站牌每小時一班（05:30–23:30）。迎仕柏（INSPIRE）：T1 一樓 2C、14C 站牌每 30 分鐘一班（08:15–22:15），T2 一樓 8A 站牌每 30 分鐘一班（05:00–23:00），40 人座、先到先上。",
+        "es": "Hay lanzadera gratuita al aeropuerto. Paradise City: T1, planta 1, parada 3C, cada 20 min (05:10–23:10); T2, planta 1, parada 4A, cada hora (05:30–23:30). INSPIRE: T1, planta 1, paradas 2C y 14C, cada 30 min (08:15–22:15); T2, planta 1, parada 8A, cada 30 min (05:00–23:00), 40 plazas por orden de llegada.",
+        "vi": "Có xe buýt đưa đón sân bay miễn phí. Paradise City: T1, tầng 1, bến 3C, 20 phút/chuyến (05:10–23:10); T2, tầng 1, bến 4A, mỗi giờ một chuyến (05:30–23:30). INSPIRE: T1, tầng 1, bến 2C và 14C, 30 phút/chuyến (08:15–22:15); T2, tầng 1, bến 8A, 30 phút/chuyến (05:00–23:00), xe 40 chỗ, ai đến trước lên trước."
+      },
+      {
+        "en": "Arriving before 15:00? Leave your bags at the front desk and ask about early check-in — it depends on the day's rooms and may cost extra. Booking the night before is the only way to be sure of a room in the morning.",
+        "ko": "15시 전에 도착한다면 프런트에 짐을 맡기고 얼리 체크인을 문의하세요. 당일 객실 상황에 따라 되고 추가 요금이 붙을 수 있습니다. 아침부터 꼭 객실에서 쉬어야 한다면 전날 객실을 예약하는 방법이 가장 확실합니다.",
+        "ja": "15時より前に着く場合は、フロントに荷物を預けてアーリーチェックインを相談しましょう。当日の空室状況しだいで、追加料金がかかる場合があります。朝から必ず部屋で休みたいなら、前日からの予約がいちばん確実です。",
+        "zh": "15:00 前抵達的話，先把行李寄放在櫃檯並詢問提早入住；能否如願要看當天房況，也可能加收費用。一定要一早進房休息，最保險的方法是從前一晚訂起。",
+        "es": "Si llegas antes de las 15:00, deja el equipaje en recepción y pregunta por el early check-in: depende de las habitaciones del día y puede tener coste extra. Reservar desde la noche anterior es la única forma segura de tener habitación por la mañana.",
+        "vi": "Đến trước 15:00 thì gửi hành lý ở quầy lễ tân và hỏi nhận phòng sớm — tùy phòng trống trong ngày và có thể phụ phí. Muốn chắc chắn có phòng từ sáng thì phải đặt từ đêm hôm trước."
+      },
+      {
+        "en": "Taxi apps. Kakao T runs on a KakaoTalk account. Foreign visitors can use k.ride, Kakao Mobility's foreigner-only app (English, Japanese, Chinese; foreign cards, Alipay+, WeChat Pay), or call Uber Taxi in the Uber app.",
+        "ko": "택시 앱. 카카오 T는 카카오톡 계정으로 씁니다. 외국인이라면 카카오모빌리티의 k.ride 앱(영어·일본어·중국어, 해외 발급 카드와 알리페이+·위챗페이)을 쓰거나, 우버 앱에서 Uber Taxi를 부르면 됩니다.",
+        "ja": "タクシーアプリ。カカオTはカカオトークのアカウントが必要です。外国人はカカオモビリティのk.ride（英語・日本語・中国語、海外発行カードとAlipay+・WeChat Pay）か、UberアプリのUber Taxiが使えます。",
+        "zh": "計程車 App。Kakao T 需要 KakaoTalk 帳號；外國旅客可用 Kakao Mobility 的 k.ride（英日中文、海外信用卡與 Alipay+、WeChat Pay），或在 Uber App 叫 Uber Taxi。",
+        "es": "Apps de taxi. Kakao T funciona con una cuenta de KakaoTalk. Los visitantes extranjeros pueden usar k.ride, la app de Kakao Mobility para extranjeros (inglés, japonés, chino; tarjetas extranjeras, Alipay+, WeChat Pay), o pedir Uber Taxi en la app de Uber.",
+        "vi": "Ứng dụng taxi. Kakao T cần tài khoản KakaoTalk. Khách nước ngoài có thể dùng k.ride của Kakao Mobility (tiếng Anh, Nhật, Trung; thẻ phát hành ở nước ngoài, Alipay+, WeChat Pay) hoặc gọi Uber Taxi trong ứng dụng Uber."
+      },
+      {
+        "en": "AREX all-stop to Unseo: ₩1,200 from T1, ₩1,800 from T2 with a transit card. T1 is two stops and about 7 minutes; the Express train does not stop at Unseo.",
+        "ko": "공항철도 일반열차로 운서역까지 T1에서 1,200원, T2에서 1,800원(교통카드 기준)입니다. T1에서는 두 정거장, 약 7분이고 직통열차는 운서역에 서지 않습니다.",
+        "ja": "空港鉄道の各駅停車で雲西駅まで、T1から1,200ウォン、T2から1,800ウォン（交通カード）。T1から二駅で約7分、直通列車は雲西駅に止まりません。",
+        "zh": "搭機場鐵道普通車到雲西站：T1 上車 ₩1,200、T2 上車 ₩1,800（交通卡）。從 T1 只有兩站、約 7 分鐘；直達車不停雲西站。",
+        "es": "AREX todo-paradas hasta Unseo: ₩1.200 desde T1 y ₩1.800 desde T2 con tarjeta de transporte. Desde T1 son dos paradas y unos 7 minutos; el tren Express no para en Unseo.",
+        "vi": "Tàu thường AREX đến ga Unseo: ₩1.200 từ T1, ₩1.800 từ T2 (thẻ giao thông). Từ T1 chỉ hai ga, khoảng 7 phút; tàu Express không dừng ở Unseo."
+      },
+      {
+        "en": "Renting a car? Carry an International Driving Permit (issued under the 1949 Geneva or 1968 Vienna Convention), your home licence and your passport. You may drive for up to one year from the date you enter Korea.",
+        "ko": "렌터카를 빌린다면 국제운전면허증(1949 제네바 또는 1968 비엔나 협약 발급)과 자국 면허증, 여권을 함께 지참해야 합니다. 운전할 수 있는 기간은 입국일로부터 1년입니다.",
+        "ja": "レンタカーを借りるなら、国際運転免許証（1949年ジュネーブ条約または1968年ウィーン条約に基づく発行）と自国の免許証、パスポートを一緒に携帯してください。運転できるのは入国日から1年間です。",
+        "zh": "租車自駕請隨身攜帶國際駕照（依 1949 年日內瓦或 1968 年維也納公約核發）、本國駕照與護照；可駕駛期間為入境日起一年。",
+        "es": "Si alquilas coche, lleva el permiso internacional de conducir (expedido según el Convenio de Ginebra de 1949 o el de Viena de 1968), tu permiso nacional y el pasaporte. Puedes conducir hasta un año desde tu entrada en Corea.",
+        "vi": "Nếu thuê xe, hãy mang theo giấy phép lái xe quốc tế (cấp theo Công ước Geneva 1949 hoặc Vienna 1968), bằng lái trong nước và hộ chiếu. Được lái tối đa một năm kể từ ngày nhập cảnh Hàn Quốc."
+      }
+    ],
+    "maps": [
+      {
+        "url": "https://map.naver.com/p/search/%ED%8C%8C%EB%9D%BC%EB%8B%A4%EC%9D%B4%EC%8A%A4%EC%8B%9C%ED%8B%B0",
+        "label": {
+          "en": "Paradise City (파라다이스시티)",
+          "ko": "파라다이스시티 (Paradise City)",
+          "ja": "パラダイスシティ（파라다이스시티）",
+          "zh": "百樂達斯城（파라다이스시티）",
+          "es": "Paradise City (파라다이스시티)",
+          "vi": "Paradise City (파라다이스시티)"
+        }
+      },
+      {
+        "url": "https://map.naver.com/p/search/%EC%9D%B8%EC%8A%A4%ED%8C%8C%EC%9D%B4%EC%96%B4%20%EC%97%94%ED%84%B0%ED%85%8C%EC%9D%B8%EB%A8%BC%ED%8A%B8%20%EB%A6%AC%EC%A1%B0%ED%8A%B8",
+        "label": {
+          "en": "INSPIRE Entertainment Resort (인스파이어 엔터테인먼트 리조트)",
+          "ko": "인스파이어 엔터테인먼트 리조트 (INSPIRE Entertainment Resort)",
+          "ja": "インスパイア・エンターテインメント・リゾート（인스파이어 엔터테인먼트 리조트）",
+          "zh": "迎仕柏娛樂渡假村（인스파이어 엔터테인먼트 리조트）",
+          "es": "INSPIRE Entertainment Resort (인스파이어 엔터테인먼트 리조트)",
+          "vi": "INSPIRE Entertainment Resort (인스파이어 엔터테인먼트 리조트)"
+        }
+      },
+      {
+        "url": "https://map.naver.com/p/search/%EC%9A%B4%EC%84%9C%EC%97%AD",
+        "label": {
+          "en": "Unseo Station (운서역)",
+          "ko": "운서역 (Unseo Station, 공항철도)",
+          "ja": "雲西駅（운서역）",
+          "zh": "雲西站（운서역）",
+          "es": "Estación de Unseo (운서역)",
+          "vi": "Ga Unseo (운서역)"
+        }
+      }
+    ],
+    "related": [
+      "yeongjong-island-travel-guide",
+      "incheon-airport-day-one"
+    ]
+  },
+  "copy_card": {
+    "address": "인천광역시 영종구 공항문화로 127",
+    "address_note": {
+      "en": "INSPIRE Entertainment Resort. Paradise City is 인천광역시 영종구 영종해안남로321번길 186.",
+      "ko": "인스파이어 엔터테인먼트 리조트. 파라다이스시티는 인천광역시 영종구 영종해안남로321번길 186입니다.",
+      "ja": "インスパイア・エンターテインメント・リゾート。パラダイスシティは 인천광역시 영종구 영종해안남로321번길 186。",
+      "zh": "迎仕柏娛樂渡假村（INSPIRE）。百樂達斯城是 인천광역시 영종구 영종해안남로321번길 186。",
+      "es": "INSPIRE Entertainment Resort. Paradise City está en 인천광역시 영종구 영종해안남로321번길 186.",
+      "vi": "INSPIRE Entertainment Resort. Paradise City ở 인천광역시 영종구 영종해안남로321번길 186."
+    },
+    "phrases": [
+      {
+        "kind": "taxi",
+        "ko": "인스파이어 엔터테인먼트 리조트로 가주세요"
+      },
+      {
+        "kind": "hotel",
+        "ko": "체크인하려고 합니다. 예약 확인 부탁드려요"
+      },
+      {
+        "kind": "luggage",
+        "ko": "체크인 전인데 짐을 맡아 주실 수 있나요?"
+      },
+      {
+        "kind": "ask",
+        "ko": "운서역까지 공항철도로 어떻게 가요?"
+      }
+    ]
+  }
+}

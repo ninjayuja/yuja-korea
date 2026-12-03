@@ -1011,6 +1011,12 @@ html[lang="zh-Hant"] .prose h2 {
   border-color: rgba(156, 98, 8, 0.35);
 }
 
+.badge--mixed {
+  color: var(--yuja-ink);
+  background: rgba(233, 168, 59, 0.09);
+  border-color: rgba(156, 98, 8, 0.3);
+}
+
 .verified-chip {
   font-size: 0.78rem;
   color: var(--ink-faint);
@@ -1511,7 +1517,16 @@ html[lang="zh-Hant"] .prose h2 {
 .fact-notes li { margin-bottom: 6px; }
 .fact-notes li::marker { color: var(--yuja); }
 
-.fact-map { margin-top: 14px; color: var(--celadon-deep); border-color: var(--line); }
+.fact-maps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  margin-top: 14px;
+}
+
+.fact-map { color: var(--celadon-deep); border-color: var(--line); }
+
+.fact-maps .fact-map:first-child { margin-top: 0; }
 
 .fact-verified {
   margin: 14px 0 0;
