@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /content/
+
+Sitemap: https://ninjayuja.github.io/yuja-korea/sitemap.xml
