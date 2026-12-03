@@ -1309,6 +1309,8 @@ html[lang="zh-Hant"] .prose h2 {
 
 .chip {
   font: inherit;
+  -webkit-user-select: none;
+  user-select: none;
   font-size: 0.8rem;
   line-height: 1;
   color: var(--ink-soft);
@@ -1567,6 +1569,8 @@ html[lang="zh-Hant"] .prose h2 {
 }
 
 .copy-btn {
+  -webkit-user-select: none;
+  user-select: none;
   grid-column: 2;
   grid-row: 1 / span 2;
   align-self: center;
