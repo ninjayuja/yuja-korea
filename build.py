@@ -88,6 +88,11 @@ def style_label(lang: str, key: str) -> str:
     return loc(item["label"], lang) if item else key.replace("-", " ")
 
 
+def count_label(lang: str, n: int) -> str:
+    key = "count_one" if n == 1 else "count_many"
+    return t(lang, key).format(n=n)
+
+
 def rel(from_path: str, to_path: str) -> str:
     """Relative URL from one page path to another (both root-relative)."""
     from_parts = [p for p in from_path.split("/") if p]
@@ -689,7 +694,7 @@ def filter_block(lang: str, total: int) -> str:
     return f"""<form class="filter" data-filter>
   <div class="filter-head">
     <p class="kicker">{t(lang, 'filter_kicker')}</p>
-    <p class="filter-status" role="status" aria-live="polite" data-filter-count data-template="{html.escape(t(lang, 'filter_count'), quote=True)}">{t(lang, 'filter_count').format(n=total)}</p>
+    <p class="filter-status" role="status" aria-live="polite" data-filter-count data-template="{html.escape(t(lang, 'count_many'), quote=True)}" data-template-one="{html.escape(t(lang, 'count_one'), quote=True)}">{count_label(lang, total)}</p>
   </div>
   <div class="filter-group">
     <p class="filter-label">{t(lang, 'filter_duration')}</p>
@@ -1129,7 +1134,7 @@ def build_section(lang: str, key: str, posts: list[dict]) -> None:
         else:
             doc += f"""<section class="section wrap">
   <p class="section-note">{html.escape(purpose)}</p>
-  <p class="filter-status filter-status--inline">{t(lang, 'section_count').format(n=len(listed))}</p>
+  <p class="filter-status filter-status--inline">{count_label(lang, len(listed))}</p>
   <div class="card-grid card-grid--three">
     {''.join(post_card(lang, p, path) for p in listed)}
   </div>

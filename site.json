@@ -204,7 +204,9 @@
       "signoff": "With love from Korea, Yuja 🍋",
       "greeting": "Hi, friends! It's Yuja. 🍋",
       "copy_ticket": "At the ticket office",
-      "copy_ask": "Ask"
+      "copy_ask": "Ask",
+      "count_one": "{n} guide",
+      "count_many": "{n} guides"
     },
     "ja": {
       "tagline": "仁川空港から韓国の隅々まで。韓国個人旅行の総合ガイド。",
@@ -328,7 +330,9 @@
       "signoff": "韓国より愛を込めて、ユジャ 🍋",
       "greeting": "こんにちは、友達！ユジャです。🍋",
       "copy_ticket": "きっぷ売り場で",
-      "copy_ask": "たずねる"
+      "copy_ask": "たずねる",
+      "count_one": "{n}本",
+      "count_many": "{n}本"
     },
     "zh": {
       "tagline": "從仁川機場到韓國每個角落。韓國自由行總合指南。",
@@ -452,7 +456,9 @@
       "signoff": "來自韓國的愛，柚子 🍋",
       "greeting": "你好，朋友們！我是柚子。🍋",
       "copy_ticket": "在售票口",
-      "copy_ask": "詢問"
+      "copy_ask": "詢問",
+      "count_one": "{n} 篇",
+      "count_many": "{n} 篇"
     },
     "es": {
       "tagline": "Una guía independiente de Corea: del aeropuerto de Incheon a cada rincón.",
@@ -576,7 +582,9 @@
       "signoff": "Con cariño desde Corea, Yuja 🍋",
       "greeting": "¡Hola, amigos! Soy Yuja. 🍋",
       "copy_ticket": "En la taquilla",
-      "copy_ask": "Preguntar"
+      "copy_ask": "Preguntar",
+      "count_one": "{n} guía",
+      "count_many": "{n} guías"
     },
     "vi": {
       "tagline": "Cẩm nang du lịch Hàn Quốc độc lập: từ sân bay Incheon đến mọi miền.",
@@ -700,7 +708,9 @@
       "signoff": "Với tình yêu từ Hàn Quốc, Yuja 🍋",
       "greeting": "Chào các bạn! Mình là Yuja. 🍋",
       "copy_ticket": "Ở quầy vé",
-      "copy_ask": "Hỏi"
+      "copy_ask": "Hỏi",
+      "count_one": "{n} bài",
+      "count_many": "{n} bài"
     },
     "ko": {
       "tagline": "인천공항부터 대한민국 구석구석까지. 외국인을 위한 한국 자유여행 종합 가이드.",
@@ -824,7 +834,9 @@
       "signoff": "한국에서 사랑을 담아, 유자 🍋",
       "greeting": "안녕하세요, 친구들! 유자입니다. 🍋",
       "copy_ticket": "매표소에서",
-      "copy_ask": "물어보기"
+      "copy_ask": "물어보기",
+      "count_one": "{n}편",
+      "count_many": "{n}편"
     }
   },
   "sources": {

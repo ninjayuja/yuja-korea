@@ -1449,6 +1449,7 @@ html[lang="zh-Hant"] .prose h2 {
 .fact-row:first-child { border-top: 0; }
 
 .fact-row dt {
+  word-break: keep-all;
   font-size: 0.68rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;

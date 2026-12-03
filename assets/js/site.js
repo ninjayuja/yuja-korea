@@ -136,7 +136,10 @@
         }
       });
       if (counter) {
-        var template = counter.getAttribute("data-template") || "{n}";
+        var template = counter.getAttribute(shown === 1 ? "data-template-one" : "data-template");
+        if (!template) {
+          template = counter.getAttribute("data-template") || "{n}";
+        }
         counter.textContent = template.replace("{n}", String(shown));
       }
       if (empty) {
