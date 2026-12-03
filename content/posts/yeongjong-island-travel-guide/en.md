@@ -123,7 +123,7 @@ It's where our trip through Korea begins.
 
 **Where it is.** Yeongjong Island, Yeongjong-gu (영종구), Incheon. On 1 July 2026 Incheon's districts were reorganised and Yeongjong-gu was split off from Jung-gu; it covers Yeongjong-dong, Yeongjong 1-dong, Yeongjong 2-dong, Unseo 1-dong, Unseo 2-dong and Yongyu-dong ([Yeongjong-gu Office]({{src:yeongjong_gu}})).
 
-**Three bridges.** Yeongjong Grand Bridge (opened 2000), Incheon Bridge (opened 2009) and Cheongna Haneul Bridge — formerly called the Third Mainland Bridge (제3연륙교) — which opened on 5 January 2026. Cheongna Haneul Bridge is 4.68 km long, six lanes wide, and links Yeongjong Sky City with Cheongna International City; its official name was confirmed on 14 January 2026, nine days after opening ([Incheon Metropolitan City]({{src:incheon_bridge3}})).
+**Three bridges.** Yeongjong Grand Bridge (opened 2000), Incheon Bridge (opened 2009) and Cheongna Haneul Bridge — formerly called the Third Connecting Bridge (제3연륙교) — which opened on 5 January 2026. Cheongna Haneul Bridge is 4.68 km long, six lanes wide, and links Yeongjong Sky City with Cheongna International City; its official name was confirmed on 14 January 2026, nine days after opening ([Incheon Metropolitan City]({{src:incheon_bridge3}})).
 
 **Incheon Airport to Unseo Station.** On the AREX all-stop train it is two stops from Terminal 1 (Airport Cargo Terminal, then Unseo) and three stops from Terminal 2.
 

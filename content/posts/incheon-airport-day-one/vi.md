@@ -96,7 +96,7 @@ Naver Map và KakaoMap đều có chế độ tiếng Anh, xe buýt thời gian 
 
 Với taxi, **Kakao T** là ứng dụng chuẩn, và Uber cũng hoạt động ở Hàn Quốc. Cuốc ngắn ở Seoul bắt đầu từ 4.800 won; giá cơ bản tăng sau 22:00, mạnh nhất từ 23:00 đến 02:00. Tài xế hiếm khi nói tiếng Anh, nên hãy ghi điểm đến bằng tiếng Hàn. Đây cũng là lúc Papago có giá trị: chụp thực đơn, chụp biển hiệu, để nó làm việc lặng lẽ.
 
-Vài từ đi một quãng dài: *annyeonghaseyo* (xin chào), *gamsahamnida* (cảm ơn), *eolmayeyo?* (bao nhiêu tiền?), *maeju* (rất cay — nói trước khi gọi món).
+Vài từ đi một quãng dài: *annyeonghaseyo* (xin chào), *gamsahamnida* (cảm ơn), *eolmayeyo?* (bao nhiêu tiền?), *maewoyo* (rất cay — nói trước khi gọi món).
 
 ## Bước 6: nếu rời Seoul trong cùng ngày
 

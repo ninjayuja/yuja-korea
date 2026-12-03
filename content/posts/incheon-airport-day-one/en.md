@@ -96,7 +96,7 @@ Naver Map and KakaoMap both have English modes, real-time buses and walking rout
 
 For taxis, **Kakao T** is the standard app, and Uber also works in Korea. Short rides in Seoul start at ₩4,800; the basic fare rises after 22:00, steeply between 23:00 and 02:00. Drivers rarely speak English, so have your destination written in Korean. This is also where Papago earns its place: photograph the menu, photograph the sign, and let it do the quiet work.
 
-A few words go a long way: *annyeonghaseyo* (hello), *gamsahamnida* (thank you), *eolmayeyo?* (how much is it?), *maeju* (very spicy — say it before you order).
+A few words go a long way: *annyeonghaseyo* (hello), *gamsahamnida* (thank you), *eolmayeyo?* (how much is it?), *maewoyo* (very spicy — say it before you order).
 
 ## Step 6: If you are leaving Seoul the same day
 

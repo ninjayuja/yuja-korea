@@ -96,7 +96,7 @@ Naver Map y KakaoMap tienen modo en inglés, autobuses en tiempo real y rutas a 
 
 Para taxis, **Kakao T** es la app estándar, y Uber también funciona en Corea. Los trayectos cortos en Seúl empiezan en 4.800 wones; la tarifa básica sube a partir de las 22:00, y mucho entre las 23:00 y las 02:00. Los conductores rara vez hablan inglés, así que lleva el destino escrito en coreano. Aquí es donde Papago se gana su sitio: fotografía el menú, fotografía el cartel y deja que haga el trabajo callado.
 
-Unas palabras ayudan mucho: *annyeonghaseyo* (hola), *gamsahamnida* (gracias), *eolmayeyo?* (¿cuánto cuesta?), *maeju* (muy picante: dilo antes de pedir).
+Unas palabras ayudan mucho: *annyeonghaseyo* (hola), *gamsahamnida* (gracias), *eolmayeyo?* (¿cuánto cuesta?), *maewoyo* (muy picante: dilo antes de pedir).
 
 ## Paso 6: si sales de Seúl el mismo día
 

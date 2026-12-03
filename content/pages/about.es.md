@@ -25,7 +25,7 @@ Y eso me hizo pensar.
 
 ¿Y si quienes sueñan con visitar Corea se enfrentan a las mismas dificultades? Hay tantos lugares hermosos en mi país, pero las barreras del idioma y un sistema de transporte desconocido pueden dificultar que los viajeros internacionales salgan de los destinos turísticos de siempre.
 
-Gracias a los avances de la IA, ahora tengo la oportunidad de superar parte de esas barreras y por fin perseguir un sueño que tengo desde hace mucho: enseñar a mis amigos extranjeros el país que quiero.
+Gracias a los avances de la IA, ahora tengo la oportunidad de superar parte de esas barreras y por fin perseguir un sueño que tengo desde hace mucho: enseñar a mis amigos extranjeros el país que amo.
 
 ## 🇰🇷 Corea tiene mucho más
 
