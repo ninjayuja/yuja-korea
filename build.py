@@ -881,13 +881,17 @@ def reading_time(lang: str, text: str) -> int:
 
 
 def jsonld_person() -> dict:
-    return {
+    person = {
         "@type": "Person",
         "name": "Yuja",
         "description": "A Korean local who writes Yuja's Korea, an independent travel guide to Korea beyond the tourist trail.",
         "knowsLanguage": ["ko", "en"],
         "url": abs_url(page_path(DEFAULT, "about")),
     }
+    profiles = [str(v).strip() for v in (SITE.get("sns") or {}).values() if str(v).strip()]
+    if profiles:
+        person["sameAs"] = profiles
+    return person
 
 
 def jsonld_website(lang: str) -> dict:
