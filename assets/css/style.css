@@ -1090,8 +1090,8 @@ html[lang="zh-Hant"] .prose h2 {
   cursor: pointer;
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  padding: 7px 14px;
+  gap: 9px;
+  padding: 7px 15px;
   border: 1px solid var(--line);
   border-radius: 999px;
   color: var(--ink-soft);
