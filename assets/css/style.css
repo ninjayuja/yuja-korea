@@ -1115,6 +1115,9 @@ html[lang="zh-Hant"] .prose h2 {
   box-shadow: 0 30px 44px -32px rgba(35, 33, 28, 0.5);
   max-height: calc(100vh - 92px);
   overflow-y: auto;
+  text-transform: none;
+  letter-spacing: normal;
+  font-size: 1rem;
 }
 
 .menu-panel-in { padding-block: clamp(22px, 3vw, 34px) clamp(18px, 2.6vw, 28px); }
