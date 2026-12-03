@@ -4,7 +4,7 @@
 
 A fast, dependency-free, five-language travel journal. Static HTML built with a small Python script — no frameworks, no JavaScript, no external fonts.
 
-**Live site:** https://ninjayuja.github.io/yuja-korea/
+**Site URL (once GitHub Pages is enabled):** https://ninjayuja.github.io/yuja-korea/
 **Languages:** English (root), 日本語 (`/ja/`), 繁體中文 (`/zh/`), Español (`/es/`), Tiếng Việt (`/vi/`)
 
 ## What is here
