@@ -1032,6 +1032,15 @@ html[lang="zh-Hant"] .prose h2 {
   margin-bottom: 1.2em;
 }
 
+.hero-secondary {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(0.92rem, 1.3vw, 1.02rem);
+  color: var(--yuja-ink);
+  margin: -0.3em 0 1.6em;
+  max-width: 40ch;
+}
+
 .foot-base .foot-slogan {
   flex: 1 0 100%;
   font-family: var(--serif);

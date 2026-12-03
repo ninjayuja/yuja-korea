@@ -948,6 +948,7 @@ def build_home(lang: str, posts: list[dict]) -> None:
     <h1>{t(lang, 'hero_title')}</h1>
     <p class="hero-slogan">{t(lang, 'hero_slogan2')}</p>
     {slogan_translation(lang)}
+    <p class="hero-secondary">{t(lang, 'slogan_secondary')}</p>
     <p class="hero-deck">{t(lang, 'hero_deck')}</p>
     <div class="hero-actions">
       <a class="btn btn--solid" href="{hero_link}">{t(lang, 'cta_day_one')}</a>
