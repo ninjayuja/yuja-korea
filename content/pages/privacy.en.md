@@ -5,7 +5,7 @@ status: published
 hero: assets/img/hero-namhae.jpg
 ---
 
-This website, Yuja's Korea, is a personal travel journal. I keep it simple, and I collect as little as possible.
+This website, Yuja's Korea, is an independent travel guide. It is kept simple, and it collects as little as possible.
 
 **Last updated: 4 December 2026.**
 
@@ -38,7 +38,7 @@ If you are in the European Economic Area or the United Kingdom, you also have th
 
 ## Changes
 
-If this policy changes, I will update the date at the top of this page. Significant changes will be mentioned in a new journal entry.
+If this policy changes, I will update the date at the top of this page. Significant changes will be noted on this page.
 
 ## Contact
 

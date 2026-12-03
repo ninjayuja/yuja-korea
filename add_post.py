@@ -100,9 +100,13 @@ def cmd_new(args: argparse.Namespace) -> int:
     meta = {
         "slug": slug,
         "date": post_date,
+        "updated": post_date,
         "hero": hero,
         "series": bool(args.series),
         "featured": False,
+        "guide_type": "research",
+        "verified": post_date,
+        "sources": [],
     }
     if args.title_ko:
         meta["title_ko"] = args.title_ko
@@ -229,7 +233,7 @@ def main() -> int:
 
     publish = sub.add_parser("publish", help="mark translated versions as published")
     publish.add_argument("slug")
-    publish.add_argument("--langs", default="all", help="all or en,ja,zh,es,vi")
+    publish.add_argument("--langs", default="all", help="all or en,ko,ja,zh,es,vi")
     publish.set_defaults(func=cmd_publish)
 
     args = parser.parse_args()

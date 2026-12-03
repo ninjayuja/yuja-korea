@@ -5,9 +5,9 @@ status: published
 hero: assets/img/yuja.jpg
 ---
 
-Lo leo todo, aunque a veces tarde en responder.
+Las preguntas, correcciones y notas de ruta son bienvenidas. Los mensajes llegan a través de la página de GitHub del proyecto, así que las respuestas quedan públicas y el siguiente viajero también puede usarlas.
 
-La forma más rápida de llegar a mí es la página de GitHub del proyecto. Abre un issue con tu pregunta o corrección y responderé allí, para que otros viajeros también puedan leerlo.
+Abre un issue con tu pregunta o corrección y responderé allí.
 
 
 ## Sobre qué escribir
@@ -15,7 +15,7 @@ La forma más rápida de llegar a mí es la página de GitHub del proyecto. Abre
 - **Una corrección.** Un horario de autobús, un precio, un sendero cerrado: si algo ha cambiado en una guía, dímelo y lo arreglaré con la fecha de actualización.
 - **Una pregunta de ruta.** Incluye tu aeropuerto de llegada, las fechas y cuánto equipaje llevas, y haré lo que pueda.
 - **Un lugar que debería conocer.** Si vives en algún sitio de Corea que merezca una guía lenta, me encantará saberlo.
-- **Colaboración.** Estoy abierta a oficinas de turismo, pequeñas casas de huéspedes y productores locales que encajen de verdad con el espíritu de este diario. No acepto enlaces pagados ni publicidad encubierta.
+- **Colaboración.** Estoy abierta a oficinas de turismo, pequeñas casas de huéspedes y productores locales que encajen de verdad con el espíritu de esta guía. No acepto enlaces pagados ni publicidad encubierta.
 
 ## Lo que no puedo hacer
 

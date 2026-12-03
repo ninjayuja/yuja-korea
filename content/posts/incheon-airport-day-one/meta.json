@@ -1,7 +1,22 @@
 {
   "slug": "incheon-airport-day-one",
   "date": "2026-12-04",
+  "updated": "2026-12-04",
   "hero": "assets/img/airport-sunrise.jpg",
   "series": true,
-  "featured": true
+  "featured": true,
+  "guide_type": "research",
+  "verified": "2026-12-04",
+  "sources": [
+    {"key": "keta", "title": "K-ETA — Korea Electronic Travel Authorization (Ministry of Justice)"},
+    {"key": "keta_notice", "title": "Notice on the extension of the K-ETA temporary exemption (until 31 December 2027)"},
+    {"key": "earrival", "title": "e-Arrival Card — official guide (Ministry of Justice)"},
+    {"key": "arex_express", "title": "Airport Railroad (AREX) — Express train service and fares"},
+    {"key": "arex_fare", "title": "Airport Railroad (AREX) — All-stop train fare table"},
+    {"key": "climate_card", "title": "Seoul Metropolitan Government — Climate Card short-term pass"},
+    {"key": "incheon_taxi", "title": "Incheon Airport — Taxi guide and fares"},
+    {"key": "seoul_taxi", "title": "Seoul Metropolitan Government — Seoul taxi fares"},
+    {"key": "korail", "title": "Korail — trains and booking"},
+    {"key": "srt", "title": "SRT — Super Rapid Train booking"}
+  ]
 }

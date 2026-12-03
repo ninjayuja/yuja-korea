@@ -1,5 +1,7 @@
-I started this journal on a night train home from the south coast, with a notebook full of bus times and the smell of yuja still on my hands. A friend had asked me, for the fifth time that year, "Where should I go in Korea that isn't Seoul or Jeju?" I realised I kept answering in messages that disappeared. So I wrote it down here instead.
+Hi, my friend! I'm Yuja, a Korean local living in South Korea. Yuja (유자) is the Korean citron — a fragrant, golden-yellow fruit, a little different from a lemon, and in Korea we drink it as warm tea on cold winter days. It is also the name of one of my dogs. I share my life with two: Ninja, a female American Bully, and Yuja, a female Bichon Frise.
 
-This is not a guide to seeing everything. It is a guide to seeing a few places properly: the terraced fields above the sea, the temple where the wind smells of pine, the village where returned miners planted German roses. Places where you can still hear yourself think.
+I love travelling. I have not travelled abroad as much as I would like, and the language barrier has always been my biggest challenge — which made me wonder whether people who dream of visiting Korea run into the same wall. There are so many beautiful places in this country, yet language and unfamiliar transport can keep visitors inside the usual tourist routes.
 
-Take the slow bus. Miss the crowded photo spot. Eat the soup with no English menu. Korea rewards that, I promise.
+So this site is my way of showing my international friends around the country I love: quiet coastal villages in Namhae, countryside between mountains and rivers, old streets, traditional markets, and the everyday food Koreans actually eat. I share practical routes and prices, the history and stories behind each place, and the small things that are perfectly ordinary here but unfamiliar to a visitor.
+
+This is a guide, not a diary. Where a page is based on research rather than a visit of my own, the page says so, and every fare, timetable and opening hour is checked against an official source and dated. Start at Incheon Airport, or go straight to the south coast.

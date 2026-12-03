@@ -5,7 +5,7 @@ status: published
 hero: assets/img/hero-namhae.jpg
 ---
 
-Este sitio, Yuja's Korea, es un diario de viaje personal. Lo mantengo sencillo y recojo lo mínimo posible.
+Este sitio, Yuja's Korea, es una guía de viaje independiente. Se mantiene sencilla y recoge lo mínimo posible.
 
 **Última actualización: 4 de diciembre de 2026.**
 
@@ -38,7 +38,7 @@ Si estás en el Espacio Económico Europeo o el Reino Unido, también tienes der
 
 ## Cambios
 
-Si esta política cambia, actualizaré la fecha al principio de la página. Los cambios importantes se mencionarán en una nueva entrada del diario.
+Si esta política cambia, actualizaré la fecha al principio de la página. Los cambios importantes se indicarán en esta misma página.
 
 ## Contacto
 

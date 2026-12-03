@@ -15,7 +15,7 @@ Cách nhanh nhất là qua trang GitHub của dự án. Mở một issue với c
 - **Sửa lỗi.** Giờ xe buýt, giá vé, đường mòn đã đóng — nếu thông tin trong bài đã thay đổi, hãy cho mình biết, mình sẽ sửa và ghi ngày cập nhật.
 - **Hỏi đường.** Ghi sân bay đến, ngày đi và số hành lý, mình sẽ cố gắng hết sức.
 - **Một nơi mình nên biết.** Nếu bạn sống ở đâu đó tại Hàn Quốc xứng đáng có một bài hướng dẫn chậm, mình rất muốn nghe.
-- **Hợp tác.** Mình sẵn lòng với cơ quan du lịch, nhà nghỉ nhỏ và nhà sản xuất thực phẩm địa phương thật sự hợp tinh thần của nhật ký này. Mình không nhận liên kết trả tiền hay quảng cáo trá hình.
+- **Hợp tác.** Mình sẵn lòng với cơ quan du lịch, nhà nghỉ nhỏ và nhà sản xuất thực phẩm địa phương thật sự hợp tinh thần của cẩm nang này. Mình không nhận liên kết trả tiền hay quảng cáo trá hình.
 
 ## Điều mình không thể làm
 

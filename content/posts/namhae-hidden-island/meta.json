@@ -1,7 +1,23 @@
 {
   "slug": "namhae-hidden-island",
   "date": "2026-12-04",
+  "updated": "2026-12-04",
   "hero": "assets/img/daraengi.jpg",
   "series": true,
-  "featured": true
+  "featured": true,
+  "guide_type": "research",
+  "verified": "2026-12-04",
+  "sources": [
+    {"key": "darangi", "title": "Korea Heritage Service — Terraced Paddy Fields of Gacheon Village, Namhae (Scenic Site No. 15)"},
+    {"key": "jukbangryeom", "title": "Korea Heritage Service — Jukbangnyeom Fishing Facility at Jijok Strait (Scenic Site No. 71)"},
+    {"key": "yi_noryang", "title": "Korea Heritage Service — Historic Site of Admiral Yi Sun-sin at Gwanneumpo, Namhae (Historic Site No. 232)"},
+    {"key": "chungnyeolsa", "title": "Encyclopedia of Korean Culture — Chungnyeolsa Shrine, Namhae (Historic Site No. 233)"},
+    {"key": "boriam", "title": "Boriam Hermitage — official site"},
+    {"key": "boriam_history", "title": "Encyclopedia of Korean Culture — Boriam Hermitage, Geumsan"},
+    {"key": "german_village", "title": "Namhae German Village — official site and history"},
+    {"key": "paedok_hall", "title": "Namhae German Village — Paedok (guest-worker) Exhibition Hall"},
+    {"key": "horticulture", "title": "Korea Tourism Organization — House N Garden (Horticulture Art Village)"},
+    {"key": "bustago", "title": "Bustago — intercity bus timetables and fares"},
+    {"key": "namhae_tour", "title": "Namhae County — county office and tourism information"}
+  ]
 }

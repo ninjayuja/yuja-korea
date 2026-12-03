@@ -5,7 +5,7 @@ status: published
 hero: assets/img/hero-namhae.jpg
 ---
 
-Trang này, Yuja's Korea, là một nhật ký du lịch cá nhân. Mình giữ nó đơn giản và thu thập càng ít càng tốt.
+Trang này, Yuja's Korea, là một cẩm nang du lịch độc lập. Trang được giữ đơn giản và thu thập càng ít càng tốt.
 
 **Cập nhật lần cuối: 4 tháng 12, 2026.**
 

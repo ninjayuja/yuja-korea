@@ -55,9 +55,19 @@ def page_path(lang: str, kind: str, slug: str = "") -> str:
 
 def rel(from_path: str, to_path: str) -> str:
     """Relative URL from one page path to another (both root-relative)."""
-    depth = len([p for p in from_path.split("/") if p])
-    lead = "../" * depth
-    return lead + to_path if to_path else (lead or "./")
+    from_parts = [p for p in from_path.split("/") if p]
+    to_parts = [p for p in to_path.split("/") if p]
+    common = 0
+    while (common < len(from_parts) and common < len(to_parts)
+           and from_parts[common] == to_parts[common]):
+        common += 1
+    up = len(from_parts) - common
+    tail = "/".join(to_parts[common:])
+    if to_path.endswith("/") and tail:
+        tail += "/"
+    if not tail:
+        return "../" * up if up else "./"
+    return "../" * up + tail
 
 
 def abs_url(path: str) -> str:
@@ -88,6 +98,8 @@ def fmt_date(lang: str, iso: str) -> str:
         return iso
     if lang == "en":
         return f"{d.day} {d.strftime('%B')} {d.year}"
+    if lang == "ko":
+        return f"{d.year}년 {d.month}월 {d.day}일"
     if lang in ("ja", "zh"):
         return f"{d.year}年{d.month}月{d.day}日"
     if lang == "es":
@@ -469,6 +481,7 @@ def footer(lang: str, current: dict[str, str]) -> str:
     </div>
   </div>
   <div class="wrap foot-base">
+    <p class="foot-slogan">{t(lang, 'slogan')}</p>
     <p>© {YEAR} Yuja's Korea. Written in Korea, with care.</p>
     <p>Photography credited in the captions.</p>
   </div>
@@ -487,17 +500,46 @@ def post_card(lang: str, post: dict, from_path: str, big: bool = False) -> str:
     hero = fm.get("hero") or post["meta"].get("hero", "assets/img/hero-namhae.jpg")
     cls = "card card--big" if big else "card"
     minutes = reading_time(lang, tr["body"])
+    badge = guide_badge(lang, post)
     return f"""<article class="{cls}">
   <a class="card-media" href="{rel(from_path, path)}" tabindex="-1" aria-hidden="true">
     <img src="{rel(from_path, hero)}" alt="" loading="lazy">
   </a>
   <div class="card-body">
     <p class="kicker">{category_name(lang, fm.get('category', 'hidden-places'))}</p>
+    {badge}
     <h3 class="card-title"><a href="{rel(from_path, path)}">{html.escape(fm.get('title', post['slug']))}</a></h3>
     <p class="card-deck">{html.escape(fm.get('description', ''))}</p>
     <p class="meta">{fmt_date(lang, post['date'])}<span class="dot">·</span>{t(lang, 'min_read').format(n=minutes)}</p>
   </div>
 </article>"""
+
+
+def guide_badge(lang: str, post: dict) -> str:
+    """Editorial label separating research-based guides from first-hand reviews."""
+    kind = post["meta"].get("guide_type", "research")
+    if kind not in ("research", "visited"):
+        kind = "research"
+    return f'<p class="badge-row"><span class="badge badge--{kind}">{t(lang, "guide_type_" + kind)}</span></p>'
+
+
+def sources_block(lang: str, post: dict) -> str:
+    """Verification date plus the official sources the guide was checked against."""
+    verified = post["meta"].get("verified") or post["meta"].get("updated") or post["date"]
+    entries = []
+    for item in post["meta"].get("sources", []):
+        url = SITE.get("sources", {}).get(item.get("key", ""), item.get("url", ""))
+        if not url:
+            warnings.append(f"post '{post['slug']}' source without url: {item}")
+            continue
+        entries.append(f'<li><a href="{html.escape(url, quote=True)}" target="_blank" rel="noopener">{html.escape(item.get("title", url))}</a></li>')
+    if not entries:
+        return ""
+    note = t(lang, "sources_note").format(date=fmt_date(lang, verified))
+    return (f'<section class="sources" aria-labelledby="sources-title">'
+            f'<h2 id="sources-title">{t(lang, "sources_title")}</h2>'
+            f'<p class="sources-note">{note}</p>'
+            f'<ul>{"".join(entries)}</ul></section>')
 
 
 def reading_time(lang: str, text: str) -> int:
@@ -512,8 +554,7 @@ def jsonld_person() -> dict:
     return {
         "@type": "Person",
         "name": "Yuja",
-        "jobTitle": "Local travel guide",
-        "description": "A Korean local guide writing slow travel notes from Incheon Airport to hidden corners of Korea.",
+        "description": "A Korean local who writes Yuja's Korea, an independent travel guide to Korea beyond the tourist trail.",
         "knowsLanguage": ["ko", "en"],
         "url": abs_url(page_path(DEFAULT, "about")),
     }
@@ -575,6 +616,8 @@ def build_home(lang: str, posts: list[dict]) -> None:
   <div class="hero-copy">
     <p class="kicker">{t(lang, 'hero_kicker')}</p>
     <h1>{t(lang, 'hero_title')}</h1>
+    <p class="hero-slogan">{t(lang, 'hero_slogan2')}</p>
+    {slogan_translation(lang)}
     <p class="hero-deck">{t(lang, 'hero_deck')}</p>
     <div class="hero-actions">
       <a class="btn btn--solid" href="{hero_link}">{t(lang, 'cta_day_one')}</a>
@@ -651,6 +694,12 @@ def build_home(lang: str, posts: list[dict]) -> None:
 """
     doc += footer(lang, current)
     write_page(path, doc)
+
+
+def slogan_translation(lang: str) -> str:
+    """The slogan's faithful translation, shown under the English slogan line."""
+    text = SITE["ui"][lang].get("hero_slogan_tr", "")
+    return f'<p class="hero-translation" lang="{LANG_BY[lang]["html_lang"]}">{text}</p>' if text else ""
 
 
 def build_stories(lang: str, posts: list[dict]) -> None:
@@ -787,9 +836,15 @@ def build_post(lang: str, post: dict, posts: list[dict]) -> None:
         "dateModified": fm.get("updated", post["date"]),
         "inLanguage": LANG_BY[lang]["html_lang"],
         "articleSection": category_name(lang, fm.get("category", "hidden-places")),
+        "genre": t(lang, "guide_type_" + (post["meta"].get("guide_type") or "research")),
+        "isAccessibleForFree": True,
+        "citation": [SITE.get("sources", {}).get(item.get("key", ""), item.get("url", ""))
+                     for item in post["meta"].get("sources", [])
+                     if SITE.get("sources", {}).get(item.get("key", ""), item.get("url", ""))],
         "author": jsonld_person(),
         "publisher": {"@type": "Organization", "name": SITE["site_name"],
-                      "logo": {"@type": "ImageObject", "url": abs_url("assets/img/favicon.svg")}},
+                      "logo": {"@type": "ImageObject", "url": abs_url("assets/img/apple-touch-icon.png"),
+                               "width": 180, "height": 180}},
         "mainEntityOfPage": {"@type": "WebPage", "@id": abs_url(path)},
     }, {
         "@context": "https://schema.org",
@@ -804,6 +859,8 @@ def build_post(lang: str, post: dict, posts: list[dict]) -> None:
                path=path, og_type="article", image=abs_url(hero), alternates=available,
                jsonld=jsonld, preload=hero)
     doc += header(lang, "stories", current)
+    badge = guide_badge(lang, post)
+    verified_chip = (f'<p class="verified-chip">\u2022 {t(lang, "verified_on").format(date=fmt_date(lang, post["meta"].get("verified", post["meta"].get("updated", post["date"]))))}</p>')
     doc += f"""
 <article class="post">
   <div class="wrap post-head">
@@ -811,6 +868,7 @@ def build_post(lang: str, post: dict, posts: list[dict]) -> None:
     <p class="kicker">{kicker}</p>
     <h1>{html.escape(title)}</h1>
     <p class="post-deck">{html.escape(description)}</p>
+    <div class="badge-row">{badge.replace('<p class="badge-row">', '').replace('</p>', '')}{verified_chip.replace('<p class="verified-chip">', '<span class="verified-chip">').replace('</p>', '</span>')}</div>
     <p class="meta post-meta">{t(lang, 'by_author')}<span class="dot">·</span>{fmt_date(lang, post['date'])}<span class="dot">·</span>{t(lang, 'min_read').format(n=minutes)}</p>
   </div>
   <figure class="post-hero wrap">
@@ -821,6 +879,7 @@ def build_post(lang: str, post: dict, posts: list[dict]) -> None:
     {toc}
     <div class="prose">
       {body_html}
+      {sources_block(lang, post)}
     </div>
   </div>
   <!-- AdSense: paste your in-article responsive unit here after approval. -->
@@ -863,6 +922,8 @@ def resolve_tokens(text: str, lang: str, from_path: str, posts: list[dict]) -> s
     text = text.replace("{{year}}", YEAR)
     text = text.replace("{{github}}", SITE["github_url"])
     text = text.replace("{{site}}", SITE["site_name"])
+    text = re.sub(r"\{\{src:([a-z0-9_]+)\}\}",
+                  lambda m: SITE.get("sources", {}).get(m.group(1), ""), text)
     return text
 
 
@@ -912,6 +973,8 @@ def build_sitemap(posts: list[dict]) -> None:
             alternates = [(code, page_path(code, "about")) for code in LANG_BY]
         elif path.endswith("contact/"):
             alternates = [(code, page_path(code, "contact")) for code in LANG_BY]
+        elif path.endswith("privacy/"):
+            alternates = [(code, page_path(code, "privacy")) for code in LANG_BY]
         else:
             alternates = [(code, page_path(code, "home")) for code in LANG_BY]
         entries.append(sitemap_entry(path, lastmod, freq, "0.8", alternates))
@@ -1005,6 +1068,8 @@ def verify() -> list[str]:
     # hreflang targets exist
     for file in html_files:
         text = file.read_text(encoding="utf-8")
+        if 'hreflang="x-default"' not in text and file.relative_to(ROOT).as_posix() != "404.html":
+            errors.append(f"{file.relative_to(ROOT)}: missing hreflang x-default")
         for alt in re.findall(r'hreflang="[^"]+" href="([^"]+)"', text):
             if not alt.startswith(BASE):
                 errors.append(f"{file.relative_to(ROOT)}: hreflang outside base {alt}")
@@ -1013,6 +1078,18 @@ def verify() -> list[str]:
             target = (ROOT / relpath / "index.html") if relpath else ROOT / "index.html"
             if not target.exists():
                 errors.append(f"{file.relative_to(ROOT)}: hreflang target missing {alt}")
+        # JSON-LD must parse, and canonical/og:url must agree
+        for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', text, re.S):
+            try:
+                json.loads(block)
+            except json.JSONDecodeError as exc:
+                errors.append(f"{file.relative_to(ROOT)}: invalid JSON-LD ({exc})")
+        canon = re.search(r'<link rel="canonical" href="([^"]+)">', text)
+        og = re.search(r'<meta property="og:url" content="([^"]+)">', text)
+        if canon and og and canon.group(1) != og.group(1):
+            errors.append(f"{file.relative_to(ROOT)}: canonical and og:url differ")
+        if canon and not canon.group(1).startswith(BASE):
+            errors.append(f"{file.relative_to(ROOT)}: canonical outside base url")
     print(f"Checked {len(html_files)} pages and {checked} local links.")
     return errors
 

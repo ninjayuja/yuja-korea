@@ -1,5 +1,7 @@
-Empecé este diario en un tren nocturno de vuelta desde la costa sur, con una libreta llena de horarios de autobús y el olor de la yuja todavía en las manos. Una amiga me había preguntado, por quinta vez ese año: «¿Adónde voy en Corea que no sea Seúl o Jeju?». Me di cuenta de que siempre respondía en mensajes que desaparecían. Así que lo escribí aquí.
+¡Hola, amigo! Soy Yuja, una local coreana que vive en Corea del Sur. Yuja (유자) es el cidro coreano: una fruta cítrica dorada y aromática, algo distinta del limón, que aquí bebemos como té caliente en los días fríos de invierno. También es el nombre de uno de mis perros. Vivo con dos: Ninja, una American Bully hembra, y Yuja, una Bichón Frisé hembra.
 
-No es una guía para verlo todo. Es una guía para ver bien unos pocos lugares: las terrazas sobre el mar, el templo donde el viento huele a pino, el pueblo donde los mineros que volvieron plantaron rosas alemanas. Sitios donde todavía puedes oírte pensar.
+Me encanta viajar. No he viajado al extranjero tanto como me gustaría, y la barrera del idioma siempre ha sido mi mayor reto, lo que me hizo pensar si quienes sueñan con visitar Corea chocan con el mismo muro. Hay tantos lugares hermosos en este país, pero el idioma y un transporte desconocido pueden mantener al visitante dentro de las rutas de siempre.
 
-Toma el autobús lento. Sáltate el punto de fotos lleno de gente. Cómete la sopa sin menú en inglés. Corea te lo devuelve, te lo prometo.
+Así que este sitio es mi manera de enseñar a mis amigos extranjeros el país que quiero: pueblos costeros tranquilos en Namhae, campo entre montañas y ríos, calles antiguas, mercados tradicionales y la comida cotidiana que los coreanos comemos de verdad. Comparto rutas y precios prácticos, la historia y las historias de cada lugar, y esas pequeñas cosas que aquí son de lo más normal y para un visitante no tienen nada de familiar.
+
+Esto es una guía, no un diario. Cuando una página se basa en investigación y no en una visita mía, lo dice, y cada tarifa, horario y hora de apertura se comprueba con una fuente oficial y se fecha. Empieza en el aeropuerto de Incheon o baja directo a la costa sur.

@@ -6,6 +6,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/"/>
@@ -18,6 +19,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/stories/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/stories/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/stories/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/stories/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/stories/"/>
@@ -30,6 +32,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/about/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/about/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/about/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/about/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/about/"/>
@@ -42,6 +45,7 @@
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/contact/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/contact/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/contact/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/contact/"/>
@@ -53,7 +57,21 @@
     <lastmod>2026-12-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ninjayuja.github.io/yuja-korea/vi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ninjayuja.github.io/yuja-korea/privacy/"/>
+  </url>
+  <url>
+    <loc>https://ninjayuja.github.io/yuja-korea/ko/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/"/>
@@ -61,11 +79,64 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ninjayuja.github.io/yuja-korea/"/>
   </url>
   <url>
+    <loc>https://ninjayuja.github.io/yuja-korea/ko/stories/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/stories/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/stories/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/stories/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/stories/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/stories/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ninjayuja.github.io/yuja-korea/vi/stories/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ninjayuja.github.io/yuja-korea/stories/"/>
+  </url>
+  <url>
+    <loc>https://ninjayuja.github.io/yuja-korea/ko/about/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/about/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/about/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ninjayuja.github.io/yuja-korea/vi/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ninjayuja.github.io/yuja-korea/about/"/>
+  </url>
+  <url>
+    <loc>https://ninjayuja.github.io/yuja-korea/ko/contact/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ninjayuja.github.io/yuja-korea/vi/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ninjayuja.github.io/yuja-korea/contact/"/>
+  </url>
+  <url>
+    <loc>https://ninjayuja.github.io/yuja-korea/ko/privacy/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ninjayuja.github.io/yuja-korea/vi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ninjayuja.github.io/yuja-korea/privacy/"/>
+  </url>
+  <url>
     <loc>https://ninjayuja.github.io/yuja-korea/ja/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/"/>
@@ -78,6 +149,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/stories/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/stories/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/stories/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/stories/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/stories/"/>
@@ -90,6 +162,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/about/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/about/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/about/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/about/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/about/"/>
@@ -102,6 +175,7 @@
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/contact/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/contact/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/contact/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/contact/"/>
@@ -113,12 +187,13 @@
     <lastmod>2026-12-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://ninjayuja.github.io/yuja-korea/vi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ninjayuja.github.io/yuja-korea/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ninjayuja.github.io/yuja-korea/vi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ninjayuja.github.io/yuja-korea/privacy/"/>
   </url>
   <url>
     <loc>https://ninjayuja.github.io/yuja-korea/zh/</loc>
@@ -126,6 +201,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/"/>
@@ -138,6 +214,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/stories/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/stories/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/stories/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/stories/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/stories/"/>
@@ -150,6 +227,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/about/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/about/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/about/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/about/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/about/"/>
@@ -162,6 +240,7 @@
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/contact/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/contact/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/contact/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/contact/"/>
@@ -173,12 +252,13 @@
     <lastmod>2026-12-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://ninjayuja.github.io/yuja-korea/vi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ninjayuja.github.io/yuja-korea/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ninjayuja.github.io/yuja-korea/vi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ninjayuja.github.io/yuja-korea/privacy/"/>
   </url>
   <url>
     <loc>https://ninjayuja.github.io/yuja-korea/es/</loc>
@@ -186,6 +266,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/"/>
@@ -198,6 +279,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/stories/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/stories/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/stories/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/stories/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/stories/"/>
@@ -210,6 +292,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/about/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/about/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/about/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/about/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/about/"/>
@@ -222,6 +305,7 @@
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/contact/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/contact/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/contact/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/contact/"/>
@@ -233,12 +317,13 @@
     <lastmod>2026-12-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://ninjayuja.github.io/yuja-korea/vi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ninjayuja.github.io/yuja-korea/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ninjayuja.github.io/yuja-korea/vi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ninjayuja.github.io/yuja-korea/privacy/"/>
   </url>
   <url>
     <loc>https://ninjayuja.github.io/yuja-korea/vi/</loc>
@@ -246,6 +331,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/"/>
@@ -258,6 +344,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/stories/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/stories/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/stories/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/stories/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/stories/"/>
@@ -270,6 +357,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/about/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/about/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/about/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/about/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/about/"/>
@@ -282,6 +370,7 @@
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/contact/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/contact/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/contact/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/contact/"/>
@@ -293,12 +382,13 @@
     <lastmod>2026-12-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://ninjayuja.github.io/yuja-korea/vi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ninjayuja.github.io/yuja-korea/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ninjayuja.github.io/yuja-korea/vi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ninjayuja.github.io/yuja-korea/privacy/"/>
   </url>
   <url>
     <loc>https://ninjayuja.github.io/yuja-korea/stories/incheon-airport-day-one/</loc>
@@ -306,6 +396,20 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/stories/incheon-airport-day-one/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/stories/incheon-airport-day-one/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/stories/incheon-airport-day-one/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/stories/incheon-airport-day-one/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/stories/incheon-airport-day-one/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ninjayuja.github.io/yuja-korea/vi/stories/incheon-airport-day-one/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ninjayuja.github.io/yuja-korea/stories/incheon-airport-day-one/"/>
+  </url>
+  <url>
+    <loc>https://ninjayuja.github.io/yuja-korea/ko/stories/incheon-airport-day-one/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/stories/incheon-airport-day-one/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/stories/incheon-airport-day-one/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/stories/incheon-airport-day-one/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/stories/incheon-airport-day-one/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/stories/incheon-airport-day-one/"/>
@@ -318,6 +422,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/stories/incheon-airport-day-one/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/stories/incheon-airport-day-one/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/stories/incheon-airport-day-one/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/stories/incheon-airport-day-one/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/stories/incheon-airport-day-one/"/>
@@ -330,6 +435,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/stories/incheon-airport-day-one/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/stories/incheon-airport-day-one/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/stories/incheon-airport-day-one/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/stories/incheon-airport-day-one/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/stories/incheon-airport-day-one/"/>
@@ -342,6 +448,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/stories/incheon-airport-day-one/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/stories/incheon-airport-day-one/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/stories/incheon-airport-day-one/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/stories/incheon-airport-day-one/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/stories/incheon-airport-day-one/"/>
@@ -354,6 +461,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/stories/incheon-airport-day-one/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/stories/incheon-airport-day-one/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/stories/incheon-airport-day-one/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/stories/incheon-airport-day-one/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/stories/incheon-airport-day-one/"/>
@@ -366,6 +474,20 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/stories/namhae-hidden-island/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/stories/namhae-hidden-island/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/stories/namhae-hidden-island/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/stories/namhae-hidden-island/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/stories/namhae-hidden-island/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ninjayuja.github.io/yuja-korea/vi/stories/namhae-hidden-island/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ninjayuja.github.io/yuja-korea/stories/namhae-hidden-island/"/>
+  </url>
+  <url>
+    <loc>https://ninjayuja.github.io/yuja-korea/ko/stories/namhae-hidden-island/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/stories/namhae-hidden-island/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/stories/namhae-hidden-island/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/stories/namhae-hidden-island/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/stories/namhae-hidden-island/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/stories/namhae-hidden-island/"/>
@@ -378,6 +500,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/stories/namhae-hidden-island/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/stories/namhae-hidden-island/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/stories/namhae-hidden-island/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/stories/namhae-hidden-island/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/stories/namhae-hidden-island/"/>
@@ -390,6 +513,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/stories/namhae-hidden-island/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/stories/namhae-hidden-island/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/stories/namhae-hidden-island/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/stories/namhae-hidden-island/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/stories/namhae-hidden-island/"/>
@@ -402,6 +526,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/stories/namhae-hidden-island/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/stories/namhae-hidden-island/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/stories/namhae-hidden-island/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/stories/namhae-hidden-island/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/stories/namhae-hidden-island/"/>
@@ -414,6 +539,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ninjayuja.github.io/yuja-korea/stories/namhae-hidden-island/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ninjayuja.github.io/yuja-korea/ko/stories/namhae-hidden-island/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ninjayuja.github.io/yuja-korea/ja/stories/namhae-hidden-island/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ninjayuja.github.io/yuja-korea/zh/stories/namhae-hidden-island/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ninjayuja.github.io/yuja-korea/es/stories/namhae-hidden-island/"/>

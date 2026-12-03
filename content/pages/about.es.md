@@ -1,48 +1,51 @@
 ---
 title: "Sobre Yuja"
-description: "Soy Yuja: coreana, viajera lenta y humana de dos perros pequeños. Por esto escribo sobre la Corea que no cabe en una postal."
+description: "¡Hola, amigo! Soy Yuja, una local coreana. Por qué creé esta guía, qué espero que haga por tu viaje y los dos perros con los que vivo."
 status: published
 hero: assets/img/yuja.jpg
 ---
 
-Annyeonghaseyo. Soy Yuja.
+🍋 ¡Bienvenido a Yuja's Korea!
 
-Soy coreana, vivo en Corea y he pasado buena parte de mi vida adulta dando rodeos: autobuses de costa, caminos de montaña, mercados de pueblo, el último tren a casa. No soy guía turística profesional y no pretendo serlo. Soy la amiga a la que escribes cuando aterrizas en Incheon y preguntas: «¿Y adónde debería ir de verdad?».
+## Descubre la Corea que conozco y quiero
 
-Este diario es mi respuesta a esa pregunta, escrita como es debido.
+¡Hola, amigo! Soy Yuja, una local coreana que vive en Corea del Sur.
 
-## ¿Por qué «Yuja»?
+¿Has oído hablar del yuja? Es una fruta cítrica dorada y aromática, algo distinta del limón. En Corea nos encanta beber té de yuja caliente, sobre todo en los días fríos de invierno.
 
-Yuja (유자) es el cítrico coreano: una fruta pequeña, nudosa, intensamente aromática, que madura a finales de otoño. Mi bichón frisé se llama Yuja porque es pequeña, redonda e imposible de ignorar. Mi american bully se llama Ninja porque se mueve por la casa como una sombra muy pesada y aparece en silencio en el peor momento posible.
+Pero el nombre Yuja tiene otro significado especial para mí. ¡También es el nombre de uno de mis perros! Vivo con dos perros maravillosos: Ninja, una American Bully hembra, y Yuja, una Bichón Frisé hembra.
 
-Ellos supervisan lo que escribo. Ninja duerme bajo el escritorio; Yuja se sienta en la silla de detrás y suspira cuando llevo demasiado tiempo delante del ordenador. Si ves pelo de perro en una frase, ya sabes por qué.
+## 🌿 Por qué creé este sitio
 
-El nombre también le sienta bien a esto de viajar. La yuja no es una fruta ruidosa. Hay que ir despacio para notarla, y entonces la encuentras en el té, en el pan, en los adobos y en el makgeolli. Me pasa lo mismo con los lugares tranquilos de Corea: no se anuncian.
+Me encanta viajar.
 
-## De qué escribo
+Aunque no he viajado al extranjero tanto como me gustaría, siempre he soñado con recorrer distintos países. Uno de mis mayores retos ha sido la barrera del idioma.
 
-Escribo sobre la Corea que no cabe en una postal:
+Y eso me hizo pensar.
 
-- **Lugares escondidos**: islas, pueblos de montaña, pequeños puertos, los rincones que los coreanos guardan para sus fines de semana.
-- **Historia en la que puedes estar de pie**: un estrecho donde hubo una batalla, un pueblo construido por mineros que volvieron, un templo en un acantilado.
-- **Comida que pertenece a un lugar**: anchoas de un estrecho de mareas, espinaca criada con viento marino, yuja recogida a unos kilómetros.
-- **La ruta práctica**: el tren exacto, el autobús que solo pasa dos veces al día, la tarifa, la última salida, la tarjeta que funciona o no.
-- **Notas honestas de alojamiento**: dónde dormir sin coche, qué lado de la isla hace las mañanas más fáciles.
+¿Y si quienes sueñan con visitar Corea se enfrentan a las mismas dificultades? Hay tantos lugares hermosos en mi país, pero las barreras del idioma y un sistema de transporte desconocido pueden dificultar que los viajeros internacionales salgan de los destinos turísticos de siempre.
 
-Escribo en cinco idiomas porque a Corea llega gente de todas partes y porque una buena ruta no sirve de nada si no puedes leerla. Cada idioma está escrito para sus lectores, no sustituido palabra por palabra por una máquina.
+Gracias a los avances de la IA, ahora tengo la oportunidad de superar parte de esas barreras y por fin perseguir un sueño que tengo desde hace mucho: enseñar a mis amigos extranjeros el país que quiero.
 
-## Cómo viajo
+## 🇰🇷 Corea tiene mucho más
 
-Despacio, y con un plan que tenga huecos.
+Myeongdong es emocionante y Jeonju es preciosa. Pero Corea tiene mucho más que sus destinos turísticos famosos.
 
-Creo en un lugar al día, no en cinco. Creo en comer donde el menú es corto. Creo en tomar el autobús aunque el taxi sea más fácil, porque el autobús te enseña cómo funciona de verdad un lugar. Creo en mirar la última salida antes de empezar a caminar. Y creo que la mejor parte de un viaje suele ser la hora que no habías planeado.
+Imagina pueblos costeros tranquilos en Namhae, campo apacible entre montañas y ríos, calles antiguas llenas de historia, mercados tradicionales y la deliciosa comida cotidiana que adoran los coreanos. Algunos de los lugares más memorables no están en todas las guías de viaje.
 
-También creo en decirte cuándo algo no merece la pena. Si un lugar está masificado, es caro o simplemente no es tan bonito como en las fotos, lo diré. Las vacaciones son tuyas, no mías.
+Quiero presentarte estos destinos menos conocidos y ayudarte a vivir Corea más allá de la ruta turística típica. Compartiré consejos prácticos sobre cómo llegar, qué comer, dónde dormir y la historia fascinante que hay detrás de cada lugar. También te explicaré esas pequeñas cosas que a los coreanos nos parecen de lo más normal y a los visitantes extranjeros no les resultan familiares.
 
-## Una pequeña promesa
+## ✈️ Nuestro viaje empieza en el aeropuerto de Incheon
 
-Los precios y horarios en Corea cambian. Los compruebo cuando escribo y fecho cada guía para que sepas cuándo miré por última vez. Si algo está desactualizado, [dímelo]({{contact}}): ayuda al siguiente viajero y me ayuda a mantener esto honesto.
+¿Es tu primera vez en Corea? ¿No hablas coreano? ¡No pasa nada!
 
-El sitio es nuevo. Con el tiempo cubrirá más de la costa sur, la costa este, las montañas y las islas. Por ahora, empieza por las dos guías que le daría a cualquier amigo: [tu primer día en el aeropuerto de Incheon]({{post:incheon-airport-day-one}}) y [Namhae, la isla de la yuja y los acantilados]({{post:namhae-hidden-island}}).
+Soy una coreana corriente a la que le encanta viajar, y entiendo lo difícil que puede ser recorrer un país cuando no hablas el idioma. Desde el momento en que llegas al aeropuerto de Incheon hasta el día que vuelves a casa, compartiré consejos útiles como si fuera una amiga local que viaja a tu lado.
 
-Sígueme despacio. Vamos.
+Espero que los paisajes hermosos, las tradiciones ricas, la comida deliciosa y las historias cotidianas de mi país se conviertan también en recuerdos maravillosos para ti.
+
+Entonces, ¿empezamos el viaje? No hay prisa. Sígueme y descubramos Corea, una joya escondida a la vez.
+
+¡Bienvenido a Corea, amigo! Exploremos Corea juntos. 🍋🇰🇷
+
+Con cariño desde Corea,
+Yuja

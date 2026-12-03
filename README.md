@@ -1,25 +1,25 @@
 # Yuja's Korea
 
-*From Incheon Airport to every hidden corner of Korea — follow me slowly, let's go.*
+*Beyond the Tourist Trail. Discover the real Korea with a local friend.*
 
-A fast, dependency-free, five-language travel journal. Static HTML built with a small Python script — no frameworks, no JavaScript, no external fonts.
+An independent, six-language travel guide to Korea — from Incheon Airport to every corner of the country. Static HTML built with a small Python script: no frameworks, no JavaScript, no external fonts.
 
-**Site URL (once GitHub Pages is enabled):** https://ninjayuja.github.io/yuja-korea/
-**Languages:** English (root), 日本語 (`/ja/`), 繁體中文 (`/zh/`), Español (`/es/`), Tiếng Việt (`/vi/`)
+**Site URL:** https://ninjayuja.github.io/yuja-korea/
+**Languages:** English (root), 한국어 (`/ko/`), 日本語 (`/ja/`), 繁體中文 (`/zh/`), Español (`/es/`), Tiếng Việt (`/vi/`)
 
 ## What is here
 
 ```
 index.html                  ← built English home (GitHub Pages serves the repo root)
-stories/ about/ privacy/ contact/ ja/ zh/ es/ vi/
+stories/ about/ privacy/ contact/ ko/ ja/ zh/ es/ vi/
 sitemap.xml  robots.txt  404.html  .nojekyll
 assets/css/style.css
 assets/img/*.jpg  favicon.svg
-content/posts/<slug>/       meta.json + en.md ja.md zh.md es.md vi.md
+content/posts/<slug>/       meta.json + en.md ko.md ja.md zh.md es.md vi.md
 content/pages/              about, privacy, contact and home intro, per language
-site.json                   brand, base URL, UI strings, categories
+site.json                   brand, base URL, slogan, UI strings, categories, official source registry
 build.py                    builds every page, sitemap and robots.txt, then verifies links
-add_post.py                 scaffolds a new post in all five languages
+add_post.py                 scaffolds a new post in all six languages
 ```
 
 The generated pages live in the repository root so GitHub Pages can serve `main` / `(root)`.
@@ -34,7 +34,7 @@ python3 -m http.server 8000
 # open http://localhost:8000
 ```
 
-`build.py` has no third-party dependencies (Python 3.9+). It prints a warning list, checks every local `href`/`src` and every `hreflang` target, and exits non-zero if anything is broken.
+`build.py` has no third-party dependencies (Python 3.9+). It prints a warning list, checks every local `href`/`src`, every `hreflang` target and `x-default`, parses every JSON-LD block, compares `canonical` with `og:url`, and exits non-zero if anything is broken.
 
 ## Adding a post
 
@@ -52,10 +52,10 @@ python3 add_post.py new \
   --draft-ko ~/drafts/namhae-winter.ko.md
 ```
 
-This creates drafts in all five languages (`status: draft`) and saves the Korean draft as `source.ko.md`. Drafts are **never** built, so you can work without publishing half a page.
+This creates drafts in all six languages (`status: draft`) and saves the Korean draft as `source.ko.md`. Drafts are **never** built, so you can work without publishing half a page.
 
 1. Translate each file in `content/posts/<slug>/<lang>.md`, in natural language — not word-for-word.
-2. Set `status: "published"` in the languages that are ready (or run `python3 add_post.py publish <slug> --langs en,ja`).
+2. Set `status: "published"` in the languages that are ready (or run `python3 add_post.py publish <slug> --langs en,ko`).
 3. Run `python3 build.py`.
 4. Commit and push.
 
@@ -83,6 +83,26 @@ updated: 2026-12-10
 ---
 ```
 
+`meta.json` carries the editorial metadata that is not per language:
+
+```json
+{
+  "slug": "namhae-in-winter",
+  "date": "2026-12-10",
+  "updated": "2026-12-10",
+  "hero": "assets/img/daraengi.jpg",
+  "guide_type": "research",
+  "verified": "2026-12-10",
+  "sources": [
+    {"key": "darangi", "title": "Korea Heritage Service — Terraced Paddy Fields of Gacheon Village"}
+  ]
+}
+```
+
+- `guide_type` is `research` (research-based guide) or `visited` (first-hand visit review). The badge appears on cards and article headers in every language. **Never** mark a page `visited` unless the visit actually happened.
+- `verified` is the date every fare, timetable, opening hour and historical claim was last checked. It is printed in the article header and in the sources block.
+- `sources` lists the official sources; `key` points at a URL in `site.json` → `sources`, so a domain or deep-link change is made in one place.
+
 Inside the body you can use normal Markdown (headings, lists, tables, blockquotes, images) plus these tokens, which are resolved per language:
 
 | Token | Becomes |
@@ -90,6 +110,7 @@ Inside the body you can use normal Markdown (headings, lists, tables, blockquote
 | `{{post:slug}}` | link to that post in the current language |
 | `{{about}}` `{{stories}}` `{{contact}}` `{{privacy}}` `{{home}}` | link to that page |
 | `{{asset:file.jpg}}` | relative path to `assets/img/file.jpg` |
+| `{{src:key}}` | the official URL registered under `site.json` → `sources[key]` |
 | `{{github}}` `{{year}}` `{{site}}` | site metadata |
 
 ## Deploying (GitHub Pages)
@@ -108,9 +129,10 @@ Inside the body you can use normal Markdown (headings, lists, tables, blockquote
 Already in place:
 
 - per-language `<title>`, meta description, canonical, Open Graph and Twitter cards;
-- reciprocal `hreflang` for all five languages plus `x-default`;
+- reciprocal `hreflang` for all six languages plus `x-default`;
 - JSON-LD: `WebSite`, `Person`, `AboutPage`, `BlogPosting`, `BreadcrumbList`, `CollectionPage`;
 - `sitemap.xml` with `xhtml:link` alternates, `robots.txt`, `.nojekyll`, custom `404.html`;
+- guide-type badges and dated verification blocks with links to official sources, plus `citation` in the article JSON-LD;
 - About, Contact and Privacy pages (AdSense expects all three), original long-form content;
 - clean, mobile-first layout with no pop-ups, no auto-playing media, no clutter.
 
@@ -149,10 +171,15 @@ All photographs are licensed, credited in the page captions and stored locally (
 
 If you replace an image, update the caption/credit in the post front matter and this table.
 
-## Editorial notes
+## Editorial rules
 
-- Prices, fares and timetables were checked in **December 2026** against official sources (AREX, Seoul Climate Card, KORAIL, terminal timetables, Namhae county tourism). They change; re-check before each major update and bump the `updated` date.
-- The two starter guides are intentionally long and practical. Future posts can be shorter field notes.
+1. Only publish content the site owner has approved; never invent personal experiences, conversations, personality traits or dog behaviour.
+2. Ninja is a female American Bully; Yuja is a female Bichon Frise. They are never both described as small dogs.
+3. Fares, entry rules, bus and train times, opening hours and historical facts must be checked against official sources, with the verification date and clickable source links shown in the article (all six languages).
+4. Research-based guides and first-hand visit reviews are labelled differently (`guide_type`), everywhere.
+5. When a claim cannot be verified, remove it or say plainly that the listing is inconsistent — do not smooth it over.
+
+Prices, fares and timetables were checked on **4 December 2026** (AREX, Seoul Metropolitan Government, K-ETA/e-Arrival Card, Korea Heritage Service, Korea Tourism Organization, German Village, Bustago). They change; re-check before each major update and bump `updated` and `verified`.
 - Category names are translated in `site.json` → `categories`.
 
 ## Licence

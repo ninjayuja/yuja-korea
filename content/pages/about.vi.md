@@ -1,48 +1,51 @@
 ---
 title: "Về Yuja"
-description: "Mình là Yuja — người Hàn Quốc, kẻ đi chậm, và là người bạn đồng hành của hai chú chó nhỏ. Đây là lý do mình viết về nước Hàn ngoài những tấm bưu thiếp."
+description: "Chào bạn! Mình là Yuja, một người Hàn Quốc địa phương. Vì sao mình làm cẩm nang này, mình mong nó giúp gì cho chuyến đi của bạn, và hai chú chó sống cùng mình."
 status: published
 hero: assets/img/yuja.jpg
 ---
 
-Annyeonghaseyo. Mình là Yuja.
+🍋 Chào mừng đến với Yuja's Korea!
 
-Mình là người Hàn Quốc, sống ở Hàn Quốc, và phần lớn tuổi trưởng thành đã đi đường vòng: xe buýt ven biển, đường núi, chợ làng, chuyến tàu cuối về nhà. Mình không phải hướng dẫn viên chuyên nghiệp và cũng không giả vờ là. Mình là người bạn bạn nhắn khi vừa hạ cánh ở Incheon: “Thật ra mình nên đi đâu?”
+## Khám phá Hàn Quốc mà mình biết và yêu
 
-Cuốn nhật ký này là câu trả lời cho câu hỏi đó, viết ra tử tế.
+Chào bạn! Mình là Yuja, một người Hàn Quốc đang sống ở Hàn Quốc.
 
-## Vì sao là “Yuja”?
+Bạn đã nghe đến quả yuja chưa? Đó là một loại quả có múi vàng óng, thơm, hơi khác chanh. Ở Hàn Quốc, người ta thích uống trà yuja nóng, nhất là những ngày đông lạnh.
 
-Yuja (유자) là quả thanh yên Hàn Quốc — nhỏ, sần sùi, thơm nồng, chín vào cuối thu. Chú chó Bichon Frise của mình tên Yuja vì cô ấy nhỏ, tròn và không thể bỏ qua. Chú American Bully tên Ninja vì cậu ấy di chuyển trong nhà như một cái bóng rất nặng và xuất hiện im lặng đúng lúc khó xử nhất.
+Nhưng cái tên Yuja còn có ý nghĩa đặc biệt khác với mình. Đó cũng là tên một trong những chú chó mình yêu quý! Mình sống cùng hai chú chó tuyệt vời: Ninja, một bé American Bully cái, và Yuja, một bé Bichon Frise cái.
 
-Hai đứa giám sát việc mình viết. Ninja ngủ dưới bàn; Yuja ngồi trên ghế sau lưng và thở dài khi mình ngồi máy tính quá lâu. Nếu bạn thấy lông chó trong một câu văn, giờ thì bạn biết vì sao.
+## 🌿 Vì sao mình làm trang web này
 
-Cái tên cũng hợp với việc viết về du lịch. Yuja không phải loại quả ồn ào. Bạn phải chậm lại mới nhận ra, rồi thấy nó trong trà, trong bánh, trong nước ướp và trong rượu makgeolli. Mình cũng thấy vậy với những nơi yên tĩnh của Hàn Quốc. Chúng không tự giới thiệu.
+Mình yêu du lịch.
 
-## Mình viết về điều gì
+Dù chưa được ra nước ngoài nhiều như mong muốn, mình luôn mơ khám phá những đất nước khác nhau. Một trong những thử thách lớn nhất của mình là rào cản ngôn ngữ.
 
-Mình viết về nước Hàn không vừa với một tấm bưu thiếp:
+Và điều đó khiến mình nghĩ.
 
-- **Những nơi khuất lối** — đảo, làng trên núi, bến cá nhỏ, những chỗ người Hàn giữ cho cuối tuần của chính họ.
-- **Lịch sử bạn có thể đứng vào** — eo biển nơi từng có hải chiến, làng do thợ mỏ trở về xây, chùa trên vách đá.
-- **Món ăn thuộc về một vùng đất** — cá cơm từ eo thủy triều, rau chân vịt trồng trong gió biển, yuja hái cách vài cây số.
-- **Lộ trình thực tế** — đúng chuyến tàu, chuyến xe buýt chỉ chạy hai lần một ngày, giá vé, chuyến cuối, loại thẻ dùng được hay không.
-- **Ghi chú chỗ ở thật lòng** — ngủ đâu khi không có xe, ở phía nào của đảo thì buổi sáng dễ hơn.
+Nếu những người mơ đến Hàn Quốc cũng gặp khó khăn như vậy thì sao? Đất nước mình có rất nhiều nơi đẹp, nhưng rào cản ngôn ngữ và hệ thống giao thông xa lạ có thể khiến du khách quốc tế khó ra khỏi những điểm du lịch quen thuộc.
 
-Mình viết bằng năm thứ tiếng vì Hàn Quốc đón người từ khắp nơi, và vì một lộ trình hay mà không đọc được thì vô ích. Mỗi ngôn ngữ được viết cho người đọc ngôn ngữ đó, không phải máy thay từng chữ.
+Nhờ tiến bộ của AI, giờ mình có cơ hội vượt qua một phần rào cản ấy và theo đuổi giấc mơ mình đã ấp ủ từ lâu: đưa bạn bè quốc tế đi thăm đất nước mình yêu.
 
-## Mình đi như thế nào
+## 🇰🇷 Hàn Quốc còn nhiều hơn thế
 
-Chậm, và với một kế hoạch có chỗ trống.
+Myeongdong náo nhiệt, Jeonju xinh đẹp. Nhưng Hàn Quốc còn nhiều hơn những điểm du lịch nổi tiếng.
 
-Một ngày một nơi, không phải năm. Ăn ở nơi menu ngắn. Đi xe buýt dù taxi dễ hơn, vì xe buýt cho bạn thấy một nơi vận hành thật sự ra sao. Xem chuyến cuối trước khi bắt đầu đi bộ. Và tin rằng phần hay nhất của chuyến đi thường là giờ bạn không hề lên kế hoạch.
+Hãy tưởng tượng những làng chài yên tĩnh ở Namhae, vùng quê thanh bình giữa núi và sông, những con phố cũ đầy lịch sử, chợ truyền thống và món ăn thường ngày ngon lành mà người Hàn yêu thích. Những nơi đáng nhớ nhất đôi khi không nằm trong mọi cuốn cẩm nang du lịch.
 
-Mình cũng tin vào việc nói cho bạn biết khi một nơi không đáng. Nếu đông quá, đắt quá, hay đơn giản là không đẹp như trong ảnh, mình sẽ nói. Đó là kỳ nghỉ của bạn, không phải của mình.
+Mình muốn giới thiệu với bạn những điểm ít người biết ấy và giúp bạn trải nghiệm Hàn Quốc vượt ra ngoài tuyến du lịch điển hình. Mình sẽ chia sẻ mẹo thực tế về cách đến, ăn gì, ở đâu, cùng lịch sử và câu chuyện thú vị phía sau mỗi nơi. Mình cũng sẽ giải thích những điều nhỏ nhặt rất bình thường với người Hàn nhưng xa lạ với du khách quốc tế.
 
-## Một lời hứa nhỏ
+## ✈️ Hành trình bắt đầu ở sân bay Incheon
 
-Giá cả và giờ tàu xe ở Hàn Quốc thay đổi. Mình kiểm tra khi viết và ghi ngày kiểm tra trên mỗi bài, để bạn biết lần cuối mình xem. Nếu thấy thông tin cũ, hãy [báo cho mình]({{contact}}) — điều đó giúp người đi sau và giúp mình giữ mọi thứ thật lòng.
+Đây là lần đầu bạn đến Hàn Quốc? Bạn không nói tiếng Hàn? Không sao cả!
 
-Trang này còn mới. Thời gian tới sẽ có thêm bờ biển phía nam, phía đông, núi và đảo. Bây giờ, hãy bắt đầu với hai bài mình sẽ đưa cho bất kỳ người bạn nào: [ngày đầu ở sân bay Incheon]({{post:incheon-airport-day-one}}) và [Namhae, hòn đảo của yuja và vách đá]({{post:namhae-hidden-island}}).
+Mình chỉ là một người Hàn bình thường thích du lịch, và mình hiểu việc khám phá một đất nước khi không biết tiếng khó đến mức nào. Từ lúc bạn đến sân bay Incheon đến ngày bạn về nhà, mình sẽ chia sẻ những mẹo hữu ích như thể một người bạn địa phương cùng đi bên cạnh.
 
-Đi chậm cùng mình nhé. Lên đường thôi.
+Mình hy vọng phong cảnh đẹp, truyền thống phong phú, món ăn ngon và những câu chuyện thường ngày của đất nước mình cũng sẽ trở thành ký ức tuyệt vời của bạn.
+
+Vậy mình bắt đầu hành trình nhé? Không cần vội. Hãy đi theo mình, và cùng khám phá Hàn Quốc, từng viên ngọc ẩn một.
+
+Chào mừng đến Hàn Quốc, bạn! Cùng khám phá Hàn Quốc nhé. 🍋🇰🇷
+
+Với tình yêu từ Hàn Quốc,
+Yuja

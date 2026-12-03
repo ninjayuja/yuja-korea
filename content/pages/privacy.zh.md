@@ -5,7 +5,7 @@ status: published
 hero: assets/img/hero-namhae.jpg
 ---
 
-這個網站「Yuja's Korea」是一本個人旅行手帖。我盡量簡單，也盡量少收集資料。
+這個網站「Yuja's Korea」是一份獨立的旅行指南。我們盡量簡單，也盡量少收集資料。
 
 **最後更新：2026 年 12 月 4 日。**
 
