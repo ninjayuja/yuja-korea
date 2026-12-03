@@ -862,7 +862,14 @@
     "horticulture": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=75676",
     "namhae_tour": "https://www.namhae.go.kr/",
     "gyeongnam_darangi": "https://tour.gyeongnam.go.kr/",
-    "visitkorea": "https://english.visitkorea.or.kr/"
+    "visitkorea": "https://english.visitkorea.or.kr/",
+    "incheon_bridge3": "https://www.incheon.go.kr/IC010205/view?curPage=212&repSeq=DOM_0000000013947381",
+    "yeongjong_gu": "https://www.yeongjong.go.kr/main/content/view.do?sn=205",
+    "yeongjong_tour": "https://www.yeongjong.go.kr/tour/regional_tour/yongyoo/view.do?trspt_sn=119",
+    "khoa_tide": "http://www.khoa.go.kr/swtc/main.do",
+    "mudflat_safety": "https://www.meis.go.kr/mes/mudFlat/experience/view1.do",
+    "encykorea_yeongjong_bridge": "https://encykorea.aks.ac.kr/Article/E0068289",
+    "encykorea_incheon_bridge": "https://encykorea.aks.ac.kr/Article/E0081070"
   },
   "sections": [
     {

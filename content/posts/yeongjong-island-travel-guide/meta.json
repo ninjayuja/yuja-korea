@@ -1,0 +1,238 @@
+{
+  "slug": "yeongjong-island-travel-guide",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "hero": "assets/img/yeongjong/yeongjong-hero-sunset-plane.jpg",
+  "guide_type": "visited",
+  "verified": "2026-12-04",
+  "sections": [
+    "explore-korea",
+    "hidden-korea",
+    "dont-miss-korea",
+    "plan-your-trip"
+  ],
+  "durations": [
+    "airport-transit",
+    "day-trip",
+    "1n2d"
+  ],
+  "styles": [
+    "solo",
+    "couple",
+    "family",
+    "public-transit",
+    "nature-healing"
+  ],
+  "sources": [
+    {
+      "key": "yeongjong_gu",
+      "title": "인천광역시 영종구청 — 일반현황 (2026. 7. 1. 중구에서 분구)"
+    },
+    {
+      "key": "incheon_bridge3",
+      "title": "인천광역시 — 제3연륙교 공식 명칭 '청라하늘대교' 확정 (2026. 1. 14.)"
+    },
+    {
+      "key": "arex_fare",
+      "title": "공항철도(AREX) — 일반열차 역간 기준운임"
+    },
+    {
+      "key": "yeongjong_tour",
+      "title": "인천광역시 영종구청 — 용유권 을왕리해수욕장 (교통편 안내)"
+    },
+    {
+      "key": "khoa_tide",
+      "title": "국립해양조사원 — 스마트 조석예보(물때)"
+    },
+    {
+      "key": "mudflat_safety",
+      "title": "해양환경정보포털 — 올바른 갯벌체험(안전수칙)"
+    },
+    {
+      "key": "encykorea_yeongjong_bridge",
+      "title": "한국민족문화대백과사전 — 영종대교"
+    },
+    {
+      "key": "encykorea_incheon_bridge",
+      "title": "한국민족문화대백과사전 — 인천대교"
+    }
+  ],
+  "sns": {
+    "threads": "",
+    "instagram": "",
+    "pinterest": "",
+    "hashtags": [
+      "Yeongjong Island",
+      "Incheon Airport",
+      "Korea travel",
+      "Incheon",
+      "Korea sunset",
+      "Yeongjongdo",
+      "Korea layover",
+      "Visit Korea"
+    ],
+    "share_image": "assets/img/yeongjong/yeongjong-hero-sunset-plane.jpg"
+  },
+  "facts": {
+    "last_modified": "2026-12-04",
+    "verified": "2026-12-04",
+    "difficulty": "easy",
+    "best_season": {
+      "en": "Any season — winter for early sunsets, summer for the water",
+      "ko": "사계절 — 겨울은 노을이 이르고, 여름은 바다가 가깝습니다",
+      "ja": "四季 — 冬は夕日が早く、夏は海が近い",
+      "zh": "四季皆宜——冬天日落早，夏天適合親水",
+      "es": "Cualquier estación: en invierno el atardecer llega pronto, en verano el mar está cerca",
+      "vi": "Mọi mùa — đông hoàng hôn sớm, hè gần biển hơn"
+    },
+    "solo_dining": {
+      "en": "Easy — cafés, restaurants and convenience stores cluster around Unseo Station",
+      "ko": "가능 — 운서역 주변에 카페·식당·편의점이 모여 있습니다",
+      "ja": "可能 — 雲西駅周辺にカフェ・食堂・コンビニが集まっています",
+      "zh": "方便——雲西站周邊聚集咖啡廳、餐廳與便利商店",
+      "es": "Fácil: alrededor de la estación de Unseo hay cafeterías, restaurantes y tiendas de conveniencia",
+      "vi": "Dễ — quanh ga Unseo có quán cà phê, quán ăn và cửa hàng tiện lợi"
+    },
+    "cost": {
+      "items": [
+        {
+          "key": "transit",
+          "value": "₩2,400",
+          "note": {
+            "en": "AREX all-stop, Terminal 1 return to Unseo",
+            "ko": "공항철도 일반열차, 1터미널~운서 왕복",
+            "ja": "空港鉄道各駅停車、第1ターミナル〜雲西の往復",
+            "zh": "機場鐵道普通車，第一航廈往返雲西",
+            "es": "AREX lento, ida y vuelta Terminal 1–Unseo",
+            "vi": "AREX thường, khứ hồi Nhà ga 1 – Unseo"
+          }
+        },
+        {
+          "key": "food",
+          "value": "₩15,000–30,000",
+          "note": {
+            "en": "a meal and a café by the sea",
+            "ko": "한 끼와 바다 카페 한 잔",
+            "ja": "食事一回と海のカフェ一杯",
+            "zh": "一餐與海邊咖啡一杯",
+            "es": "una comida y un café junto al mar",
+            "vi": "một bữa ăn và một ly cà phê ven biển"
+          }
+        },
+        {
+          "key": "total",
+          "value": "₩20,000–35,000",
+          "note": {
+            "en": "a day trip, per person, excluding lodging",
+            "ko": "당일치기 1인 기준, 숙박 제외",
+            "ja": "日帰り・1人分・宿泊費別",
+            "zh": "一日遊每人，不含住宿",
+            "es": "excursión de un día, por persona, sin alojamiento",
+            "vi": "đi trong ngày, mỗi người, chưa gồm chỗ ở"
+          }
+        }
+      ],
+      "note": {
+        "en": "Transit fare is the official AREX all-stop fare (2026). Food is an estimate at 2026 prices; lodging is not included.",
+        "ko": "교통비는 2026년 공항철도 일반열차 공식 운임입니다. 식비는 2026년 물가 기준 추정이며 숙박비는 포함하지 않았습니다.",
+        "ja": "交通費は2026年の空港鉄道各駅停車の公式運賃です。食費は2026年の物価による概算で、宿泊費は含みません。",
+        "zh": "交通費為 2026 年機場鐵道普通車官方票價。餐費依 2026 年物價估算，不含住宿。",
+        "es": "La tarifa de transporte es la oficial del AREX lento (2026). La comida es una estimación a precios de 2026; no incluye alojamiento.",
+        "vi": "Giá vé là giá chính thức của AREX thường (2026). Chi phí ăn uống là ước tính theo giá 2026, chưa gồm chỗ ở."
+      }
+    },
+    "hours": {
+      "en": "Beaches and tidal flats are open all day. Check the AREX timetable for the day's first and last trains.",
+      "ko": "해변과 갯벌은 상시 개방. 공항철도 일반열차는 첫차·막차 시각을 시각표에서 확인하세요.",
+      "ja": "海辺と干潟は終日開放。空港鉄道各駅停車の始発・終電は時刻表で確認を。",
+      "zh": "海邊與潮間帶全天開放。機場鐵道普通車的首班與末班時間請查時刻表。",
+      "es": "Playas y marismas abiertas todo el día. Consulta el horario del AREX para el primer y el último tren.",
+      "vi": "Bãi biển và bãi bồi mở cả ngày. Xem thời gian tàu AREX đầu và cuối ngày trong bảng giờ."
+    },
+    "closed": {
+      "en": "None",
+      "ko": "없음",
+      "ja": "なし",
+      "zh": "無",
+      "es": "Ninguno",
+      "vi": "Không"
+    },
+    "notes": [
+      {
+        "en": "AREX all-stop, Terminal 1 to Unseo: ₩1,200 by transit card, about 7 minutes (Terminal 2: ₩1,800, about 14 minutes). The Express does not stop at Unseo.",
+        "ko": "공항철도 일반열차 1터미널→운서역 1,200원(교통카드), 약 7분. 2터미널은 1,800원, 약 14분. 직통열차는 운서역에 서지 않습니다.",
+        "ja": "空港鉄道各駅停車、第1ターミナル→雲西は1,200ウォン（交通カード）・約7分。第2は1,800ウォン・約14分。直通列車は雲西に停まりません。",
+        "zh": "機場鐵道普通車第一航廈→雲西 1,200 韓元（交通卡），約 7 分鐘；第二航廈 1,800 韓元，約 14 分鐘。直達車不停雲西。",
+        "es": "AREX lento, Terminal 1–Unseo: 1.200 KRW con tarjeta, unos 7 minutos (Terminal 2: 1.800 KRW, unos 14). El exprés no para en Unseo.",
+        "vi": "AREX thường, Nhà ga 1 – Unseo: 1.200 KRW bằng thẻ, khoảng 7 phút (Nhà ga 2: 1.800 KRW, khoảng 14 phút). Tàu tốc hành không dừng ở Unseo."
+      },
+      {
+        "en": "Never walk onto the tidal flats without checking the tide. The safe window is about two hours either side of low tide, and you must not cross a tidal channel (갯골).",
+        "ko": "물때를 확인하지 않고 갯벌에 들어가지 마세요. 안전한 시간은 간조 2시간 전부터 2시간 후까지이고, 갯골은 건너면 안 됩니다.",
+        "ja": "潮を確認せずに干潟へ入らないでください。安全なのは干潮の2時間前から2時間後までで、潮の水路（갯골）は渡ってはいけません。",
+        "zh": "沒有確認潮汐就不要走進潮間帶。安全時段是乾潮前後各兩小時，且不可跨越潮溝（갯골）。",
+        "es": "No entres en la marisma sin mirar la marea. La franja segura va de dos horas antes a dos horas después de la bajamar, y no se debe cruzar un canal de marea (갯골).",
+        "vi": "Đừng bước xuống bãi bồi mà không xem thủy triều. Khung an toàn là khoảng hai giờ trước và sau chân triều, và không được băng qua rãnh triều (갯골)."
+      },
+      {
+        "en": "Sunset on 4 December 2026 in Incheon was 17:16. Winter sunsets come early and summer ones late — check the day you go.",
+        "ko": "2026년 12월 4일 인천 일몰은 17:16이었습니다. 겨울에는 이르고 여름에는 늦으니 방문 당일 확인하세요.",
+        "ja": "2026年12月4日の仁川の日の入りは17:16でした。冬は早く、夏は遅いので当日に確認を。",
+        "zh": "2026 年 12 月 4 日仁川日落為 17:16。冬天早、夏天晚，出發當天請確認。",
+        "es": "El 4 de diciembre de 2026 el atardecer en Incheon fue a las 17:16. En invierno llega pronto y en verano tarde: compruébalo el día de tu visita.",
+        "vi": "Ngày 4 tháng 12 năm 2026, hoàng hôn ở Incheon là 17:16. Mùa đông sớm, mùa hè muộn — hãy kiểm tra ngày bạn đi."
+      },
+      {
+        "en": "Bus 306 runs from Terminal 1 to Eurwangni and Wangsan beaches; from the airport railway station you can also take bus 7 or 306.",
+        "ko": "306번 좌석버스가 1터미널에서 을왕리·왕산해수욕장까지 갑니다. 공항철도 인천공항역에서는 7번·306번을 이용합니다.",
+        "ja": "306番の座席バスが第1ターミナルから乙旺里・王山海水浴場まで行きます。空港鉄道の仁川空港駅では7番・306番を利用します。",
+        "zh": "306 號座席巴士從第一航廈開往乙旺里、王山海水浴場；機場鐵道仁川機場站也可搭 7 號或 306 號。",
+        "es": "El autobús 306 va de la Terminal 1 a las playas de Eurwangni y Wangsan; desde la estación del aeropuerto también puedes tomar el 7 o el 306.",
+        "vi": "Xe buýt 306 chạy từ Nhà ga 1 đến bãi Eurwangni và Wangsan; từ ga sân bay cũng có thể đi xe 7 hoặc 306."
+      }
+    ],
+    "map": {
+      "url": "https://map.naver.com/p/search/%EC%98%81%EC%A2%85%EB%8F%84",
+      "label": {
+        "en": "Yeongjongdo (영종도) on Naver Map",
+        "ko": "네이버 지도에서 영종도",
+        "ja": "Naver Map で永宗島",
+        "zh": "在 Naver Map 看永宗島",
+        "es": "Yeongjongdo (영종도) en Naver Map",
+        "vi": "Yeongjongdo (영종도) trên Naver Map"
+      }
+    },
+    "related": [
+      "incheon-airport-day-one"
+    ]
+  },
+  "copy_card": {
+    "address": "인천광역시 영종구 흰바위로59번길 26 운서역",
+    "address_note": {
+      "en": "Unseo Station. Yeongjong-gu Office: 인천광역시 영종구 하늘중앙로 201.",
+      "ko": "운서역. 영종구청은 인천광역시 영종구 하늘중앙로 201입니다.",
+      "ja": "雲西駅。永宗区庁は仁川広域市 永宗区 ハヌル中央路 201。",
+      "zh": "雲西站。永宗區廳：인천광역시 영종구 하늘중앙로 201。",
+      "es": "Estación de Unseo. Oficina de Yeongjong-gu: 인천광역시 영종구 하늘중앙로 201.",
+      "vi": "Ga Unseo. Văn phòng quận Yeongjong: 인천광역시 영종구 하늘중앙로 201."
+    },
+    "phrases": [
+      {
+        "kind": "taxi",
+        "ko": "운서역으로 가주세요"
+      },
+      {
+        "kind": "taxi",
+        "ko": "을왕리해수욕장으로 가주세요"
+      },
+      {
+        "kind": "ticket",
+        "ko": "공항철도 운서역 가는 표 한 장 주세요"
+      },
+      {
+        "kind": "ask",
+        "ko": "을왕리해수욕장 가는 버스는 어디서 타요?"
+      }
+    ]
+  }
+}

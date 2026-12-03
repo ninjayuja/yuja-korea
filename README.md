@@ -37,9 +37,9 @@ The menu and every category page come from `site.json` → `sections`. Each sect
 |---|---|---|---|
 | 01 | Start Here | `/start-here/` | Incheon Airport, day one |
 | 02 | Plan Your Trip | `/plan-your-trip/` | the filter hub (all published guides, by length and style) |
-| 03 | Explore Korea | `/explore-korea/` | Namhae |
-| 04 | Hidden Korea | `/hidden-korea/` | Namhae |
-| 05 | Don't Miss Korea | `/dont-miss-korea/` | — coming soon |
+| 03 | Explore Korea | `/explore-korea/` | Namhae, Yeongjong Island |
+| 04 | Hidden Korea | `/hidden-korea/` | Namhae, Yeongjong Island |
+| 05 | Don't Miss Korea | `/dont-miss-korea/` | Yeongjong Island |
 | 06 | Taste Korea | `/taste-korea/` | — coming soon |
 | 07 | Korea by Season | `/korea-by-season/` | — coming soon |
 | 08 | Travel Essentials | `/travel-essentials/` | Incheon Airport, day one |
@@ -253,6 +253,11 @@ All photographs are licensed, credited in the page captions and stored locally (
 | `german-village.jpg` | [View of German Village in Namhae](https://commons.wikimedia.org/wiki/File:View_of_German_Village_in_Namhae,_South_Korea.jpg) | Choi2451 | CC0 |
 | `yuja.jpg` | [Yuzu oranges](https://commons.wikimedia.org/wiki/File:Yuzu_oranges_(6459456959).jpg) | Nikita (Russian Federation) | CC BY 2.0 |
 | `hero-namhae.jpg` | [Namhae Island](https://commons.wikimedia.org/wiki/File:Namhae_Island.jpg) | Live Studio | KOGL Type 1 (공공누리 제1유형) |
+| `yeongjong/yeongjong-hero-sunset-plane.jpg` | [In For Landing](https://commons.wikimedia.org/wiki/File:In_For_Landing_(191942727).jpeg) | Mathew Schwartz | CC BY 3.0 |
+| `yeongjong/yeongjong-airport-aerial.jpg` | [Aerial View of Incheon International Airport](https://commons.wikimedia.org/wiki/File:202403_Aerial_View_of_Incheon_International_Airport.jpg) | MNXANL | CC BY-SA 4.0 |
+| `yeongjong/cheongna-haneul-bridge.jpg` | [The 3rd Landing Bridge (Incheon)](https://commons.wikimedia.org/wiki/File:The_3rd_Landing_Bridge(Incheon)_(Highest_bridge_observatory_on_sea).jpg) | Lee Jeong-woo / Ministry of Culture, Sports and Tourism | CC BY-SA 4.0 |
+| `yeongjong/yeongjong-tidal-flat-sunset.jpg` | [Flying Home For The Night](https://commons.wikimedia.org/wiki/File:Flying_Home_For_The_Night_(191807175).jpeg) | Mathew Schwartz | CC BY 3.0 |
+| `yeongjong/yeongjong-airport-morning.jpg` | [Sunrise Of](https://commons.wikimedia.org/wiki/File:Sunrise_Of_(52125222).jpeg) | Yanfeng Zhao | CC BY 3.0 |
 
 If you replace an image, update the caption/credit in the post front matter and this table.
 
