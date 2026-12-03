@@ -1,6 +1,6 @@
 ---
 title: "About Yuja"
-description: "Hi, my friend! I'm Yuja, a Korean local. Why I created this guide, what I hope it does for your trip, and the two dogs who share my life."
+description: "Hi, friends! It's Yuja. 🍋 A Korean local. Why I created this guide, what I hope it does for your trip, and the two dogs who share my life."
 status: published
 hero: assets/img/yuja.jpg
 ---
@@ -9,7 +9,7 @@ hero: assets/img/yuja.jpg
 
 ## Discover the Korea I Know and Love
 
-Hi, my friend! I'm Yuja, a Korean local living in South Korea.
+Hi, friends! It's Yuja. 🍋 I'm a Korean local living in South Korea.
 
 Have you ever heard of yuja? It's a fragrant, golden-yellow citrus fruit, a little different from a lemon. In Korea, we love drinking warm yuja tea, especially on cold winter days.
 
@@ -47,5 +47,4 @@ So, shall we begin our journey? There's no need to rush. Follow me, and let's di
 
 Welcome to Korea, my friend! Let's explore Korea together. 🍋🇰🇷
 
-With love from Korea,
-Yuja
+With love from Korea, Yuja 🍋

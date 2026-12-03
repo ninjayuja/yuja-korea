@@ -8,15 +8,214 @@
   "guide_type": "research",
   "verified": "2026-12-04",
   "sources": [
-    {"key": "keta", "title": "K-ETA — Korea Electronic Travel Authorization (Ministry of Justice)"},
-    {"key": "keta_notice", "title": "Notice on the extension of the K-ETA temporary exemption (until 31 December 2027)"},
-    {"key": "earrival", "title": "e-Arrival Card — official guide (Ministry of Justice)"},
-    {"key": "arex_express", "title": "Airport Railroad (AREX) — Express train service and fares"},
-    {"key": "arex_fare", "title": "Airport Railroad (AREX) — All-stop train fare table"},
-    {"key": "climate_card", "title": "Seoul Metropolitan Government — Climate Card short-term pass"},
-    {"key": "incheon_taxi", "title": "Incheon Airport — Taxi guide and fares"},
-    {"key": "seoul_taxi", "title": "Seoul Metropolitan Government — Seoul taxi fares"},
-    {"key": "korail", "title": "Korail — trains and booking"},
-    {"key": "srt", "title": "SRT — Super Rapid Train booking"}
-  ]
+    {
+      "key": "keta",
+      "title": "K-ETA — Korea Electronic Travel Authorization (Ministry of Justice)"
+    },
+    {
+      "key": "keta_notice",
+      "title": "Notice on the extension of the K-ETA temporary exemption (until 31 December 2027)"
+    },
+    {
+      "key": "earrival",
+      "title": "e-Arrival Card — official guide (Ministry of Justice)"
+    },
+    {
+      "key": "arex_express",
+      "title": "Airport Railroad (AREX) — Express train service and fares"
+    },
+    {
+      "key": "arex_fare",
+      "title": "Airport Railroad (AREX) — All-stop train fare table"
+    },
+    {
+      "key": "climate_card",
+      "title": "Seoul Metropolitan Government — Climate Card short-term pass"
+    },
+    {
+      "key": "incheon_taxi",
+      "title": "Incheon Airport — Taxi guide and fares"
+    },
+    {
+      "key": "seoul_taxi",
+      "title": "Seoul Metropolitan Government — Seoul taxi fares"
+    },
+    {
+      "key": "korail",
+      "title": "Korail — trains and booking"
+    },
+    {
+      "key": "srt",
+      "title": "SRT — Super Rapid Train booking"
+    }
+  ],
+  "sections": [
+    "start-here",
+    "travel-essentials"
+  ],
+  "durations": [
+    "airport-transit",
+    "half-day"
+  ],
+  "styles": [
+    "solo",
+    "family",
+    "budget",
+    "public-transit"
+  ],
+  "sns": {
+    "threads": "",
+    "instagram": "",
+    "pinterest": "",
+    "hashtags": [
+      "Korea travel",
+      "Incheon Airport",
+      "Seoul",
+      "AREX",
+      "first day in Korea"
+    ],
+    "share_image": "assets/img/airport-sunrise.jpg"
+  },
+  "facts": {
+    "last_modified": "2026-12-04",
+    "verified": "2026-12-04",
+    "difficulty": "easy",
+    "best_season": {
+      "en": "Any season — this is an arrival guide",
+      "ko": "사계절 — 도착 안내라 계절을 가리지 않습니다",
+      "ja": "四季を通じて（到着ガイドのため季節を問いません）",
+      "zh": "四季皆可——這是抵達指南",
+      "es": "Cualquier estación: es una guía de llegada",
+      "vi": "Mọi mùa — đây là hướng dẫn nhập cảnh"
+    },
+    "solo_dining": {
+      "en": "Easy — gukbap counters and market stalls are made for one",
+      "ko": "가능 — 국밥집 카운터와 시장 노점은 혼자 가도 자연스럽습니다",
+      "ja": "可能 — クッパ屋のカウンターや市場の屋台は一人でも自然です",
+      "zh": "可以——湯飯店的吧台與市場攤位一個人也很自然",
+      "es": "Fácil: los mostradores de gukbap y los puestos de mercado son para uno",
+      "vi": "Dễ — quầy gukbap và quán chợ vốn dành cho một người"
+    },
+    "cost": {
+      "items": [
+        {
+          "key": "transit",
+          "value": "₩4,750–13,000",
+          "note": {
+            "en": "AREX all-stop or Express, one way to Seoul",
+            "ko": "공항철도 일반열차 또는 직통열차, 서울까지 편도",
+            "ja": "空港鉄道の各駅停車または直通、ソウルまで片道",
+            "zh": "機場鐵道普通車或直達車，到首爾單程",
+            "es": "AREX todo-paradas o Express, solo ida a Seúl",
+            "vi": "AREX thường hoặc Express, một chiều đến Seoul"
+          }
+        },
+        {
+          "key": "food",
+          "value": "₩10,000–15,000",
+          "note": {
+            "en": "one simple dinner",
+            "ko": "간단한 저녁 한 끼",
+            "ja": "簡単な夕食一回",
+            "zh": "一頓簡單晚餐",
+            "es": "una cena sencilla",
+            "vi": "một bữa tối giản dị"
+          }
+        },
+        {
+          "key": "total",
+          "value": "₩30,000–45,000",
+          "note": {
+            "en": "first day, per person, excluding hotel",
+            "ko": "첫날 1인 기준, 숙박 제외",
+            "ja": "初日・1人分・宿泊費別",
+            "zh": "第一天每人，不含住宿",
+            "es": "primer día, por persona, sin hotel",
+            "vi": "ngày đầu, mỗi người, chưa gồm khách sạn"
+          }
+        }
+      ],
+      "note": {
+        "en": "Based on the fares and prices in the guide (2026). A T-money card is a further ₩2,500–4,000.",
+        "ko": "이 가이드에 적은 2026년 운임·물가 기준입니다. 티머니 카드는 2,500~4,000원이 더 듭니다.",
+        "ja": "ガイドに記載した2026年の運賃・価格が基準です。T-moneyカードは別に2,500〜4,000ウォン。",
+        "zh": "依指南中的 2026 年票價與物價估算。T-money 卡另需 ₩2,500–4,000。",
+        "es": "Según las tarifas y precios de la guía (2026). La tarjeta T-money cuesta ₩2,500–4,000 más.",
+        "vi": "Dựa trên giá và vé năm 2026 trong bài. Thẻ T-money thêm ₩2,500–4,000."
+      }
+    },
+    "hours": {
+      "en": "Airport open 24 hours. Last AREX Express from T1 at 22:48; last all-stop reaching Seoul Station at 23:38.",
+      "ko": "공항은 24시간. T1 기준 직통열차 막차 22:48, 서울역까지 가는 일반열차 막차 23:38.",
+      "ja": "空港は24時間。T1発の直通最終は22:48、ソウル駅までの各駅停車の最終は23:38。",
+      "zh": "機場 24 小時開放。T1 直達車末班 22:48，到首爾站的普通車末班 23:38。",
+      "es": "Aeropuerto 24 horas. Último Express desde T1 a las 22:48; último todo-paradas a Seúl a las 23:38.",
+      "vi": "Sân bay mở 24 giờ. Express cuối từ T1 lúc 22:48; tàu thường cuối đến Seoul lúc 23:38."
+    },
+    "closed": {
+      "en": "None. Some SIM counters near gate A close around 22:00.",
+      "ko": "없음. A 게이트 근처 유심 카운터는 22:00 무렵 닫습니다.",
+      "ja": "なし。Aゲート付近のSIMカウンターは22:00頃に閉まります。",
+      "zh": "無。A 登機門附近的 SIM 櫃檯約 22:00 關閉。",
+      "es": "Ninguno. Algunos mostradores de SIM cerca de la puerta A cierran sobre las 22:00.",
+      "vi": "Không. Một số quầy SIM gần cổng A đóng khoảng 22:00."
+    },
+    "notes": [
+      {
+        "en": "The Express has its own gates and does not take T-money — buy a ticket first.",
+        "ko": "직통열차는 개찰구가 따로 있고 티머니가 되지 않습니다. 표를 먼저 사세요.",
+        "ja": "直通列車は改札が別でT-moneyが使えません。先に切符を買ってください。",
+        "zh": "直達車有獨立閘門，不能用 T-money——請先買票。",
+        "es": "El Express tiene sus propias puertas y no acepta T-money: compra el billete primero.",
+        "vi": "Tàu Express có cổng riêng và không nhận T-money — hãy mua vé trước."
+      },
+      {
+        "en": "Landing after midnight, a metered taxi (₩65,000–75,000 to central Seoul) is the realistic option.",
+        "ko": "자정 이후 도착이라면 서울 도심까지 미터 택시(65,000~75,000원)가 현실적입니다.",
+        "ja": "深夜0時以降の到着なら、市内中心部までメーター制タクシー（65,000〜75,000ウォン）が現実的です。",
+        "zh": "午夜後抵達，搭跳表計程車（到首爾市中心 ₩65,000–75,000）最實際。",
+        "es": "Si aterrizas después de medianoche, un taxi con taxímetro (₩65.000–75.000 al centro) es lo realista.",
+        "vi": "Hạ cánh sau nửa đêm thì taxi tính đồng hồ (₩65,000–75,000 vào trung tâm) là hợp lý."
+      }
+    ],
+    "map": {
+      "url": "https://map.naver.com/p/search/%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD%20%EC%A0%9C1%EC%97%AC%EA%B0%9D%ED%84%B0%EB%AF%B8%EB%84%90",
+      "label": {
+        "en": "Incheon Airport Terminal 1",
+        "ko": "인천국제공항 제1여객터미널",
+        "ja": "仁川空港第1旅客ターミナル",
+        "zh": "仁川機場第一航廈",
+        "es": "Aeropuerto de Incheon, Terminal 1",
+        "vi": "Sân bay Incheon, Nhà ga 1"
+      }
+    },
+    "related": [
+      "namhae-hidden-island"
+    ]
+  },
+  "copy_card": {
+    "address": "인천광역시 영종구 공항로 272 인천국제공항 제1여객터미널",
+    "address_note": {
+      "en": "Terminal 1. Terminal 2 is 인천광역시 영종구 제2터미널대로 446.",
+      "ko": "제1여객터미널. 제2여객터미널은 인천광역시 영종구 제2터미널대로 446입니다.",
+      "ja": "第1旅客ターミナル。第2は仁川広域市 永宗区 第2ターミナル大路 446。",
+      "zh": "第一航廈。第二航廈是 인천광역시 영종구 제2터미널대로 446。",
+      "es": "Terminal 1. La Terminal 2 está en 인천광역시 영종구 제2터미널대로 446.",
+      "vi": "Nhà ga 1. Nhà ga 2 ở 인천광역시 영종구 제2터미널대로 446."
+    },
+    "phrases": [
+      {
+        "kind": "taxi",
+        "ko": "인천공항 제1여객터미널로 가주세요"
+      },
+      {
+        "kind": "ticket",
+        "ko": "공항철도 서울역행 표 한 장 주세요"
+      },
+      {
+        "kind": "ask",
+        "ko": "여기서 공항철도는 어느 쪽이에요?"
+      }
+    ]
+  }
 }

@@ -1,4 +1,4 @@
-Chào bạn! Mình là Yuja, một người Hàn Quốc đang sống ở Hàn Quốc. Yuja (유자) là quả thanh yên Hàn Quốc — một loại quả có múi vàng óng, thơm, hơi khác chanh, và ở Hàn Quốc người ta pha trà nóng uống vào những ngày đông lạnh. Đó cũng là tên một trong hai chú chó của mình. Mình sống cùng hai bé: Ninja, một bé American Bully cái, và Yuja, một bé Bichon Frise cái.
+Chào các bạn! Mình là Yuja. 🍋 Mình sống ở Hàn Quốc. Yuja (유자) là quả thanh yên Hàn Quốc — một loại quả có múi vàng óng, thơm, hơi khác chanh, và ở Hàn Quốc người ta pha trà nóng uống vào những ngày đông lạnh. Đó cũng là tên một trong hai chú chó của mình. Mình sống cùng hai bé: Ninja, một bé American Bully cái, và Yuja, một bé Bichon Frise cái.
 
 Mình thích du lịch. Mình chưa được ra nước ngoài nhiều như mong muốn, và rào cản ngôn ngữ luôn là thử thách lớn nhất — điều đó khiến mình tự hỏi liệu những người mơ đến Hàn Quốc có gặp đúng bức tường ấy không. Đất nước này có bao nhiêu nơi đẹp, nhưng ngôn ngữ và hệ thống giao thông xa lạ có thể khiến du khách chỉ quanh quẩn trong những tuyến quen thuộc.
 

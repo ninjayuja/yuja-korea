@@ -1,4 +1,4 @@
-¡Hola, amigo! Soy Yuja, una local coreana que vive en Corea del Sur. Yuja (유자) es el cidro coreano: una fruta cítrica dorada y aromática, algo distinta del limón, que aquí bebemos como té caliente en los días fríos de invierno. También es el nombre de uno de mis perros. Vivo con dos: Ninja, una American Bully hembra, y Yuja, una Bichón Frisé hembra.
+¡Hola, amigos! Soy Yuja. 🍋 Soy una local coreana que vive en Corea del Sur. Yuja (유자) es el cidro coreano: una fruta cítrica dorada y aromática, algo distinta del limón, que aquí bebemos como té caliente en los días fríos de invierno. También es el nombre de uno de mis perros. Vivo con dos: Ninja, una American Bully hembra, y Yuja, una Bichón Frisé hembra.
 
 Me encanta viajar. No he viajado al extranjero tanto como me gustaría, y la barrera del idioma siempre ha sido mi mayor reto, lo que me hizo pensar si quienes sueñan con visitar Corea chocan con el mismo muro. Hay tantos lugares hermosos en este país, pero el idioma y un transporte desconocido pueden mantener al visitante dentro de las rutas de siempre.
 

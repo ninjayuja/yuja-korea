@@ -1,8 +1,13 @@
 #!/usr/bin/env python3
 """Add and manage posts for Yuja's Korea.
 
-The site publishes five languages: en, ja, zh, es, vi. New posts are created
+The site publishes six languages: en, ko, ja, zh, es, vi. New posts are created
 as drafts in every language, filled in, then published. Drafts are never built.
+
+Each post also carries the V1.0 editorial metadata in meta.json: which of the
+ten sections it belongs to, its trip durations and travel styles (used by the
+filters), its structured travel facts (season, difficulty, cost, hours), the
+Korean address/phrase copy card, and its SNS hashtags.
 
 Examples
 --------
@@ -44,6 +49,9 @@ SITE = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
 LANGS = [lang["code"] for lang in SITE["languages"]]
 DEFAULT = SITE["default_language"]
 CATEGORIES = set(SITE.get("categories", {}))
+SECTIONS = {s["key"] for s in SITE.get("sections", [])}
+DURATIONS = {d["key"] for d in SITE.get("durations", [])}
+STYLES = {s["key"] for s in SITE.get("styles", [])}
 POSTS = CONTENT / "posts"
 
 FRONT_MATTER_KEYS = ["title", "description", "lang", "category", "status",
@@ -107,6 +115,17 @@ def cmd_new(args: argparse.Namespace) -> int:
         "guide_type": "research",
         "verified": post_date,
         "sources": [],
+        "sections": args.section or ["start-here"],
+        "durations": args.duration or [],
+        "styles": args.style or [],
+        "facts": {"last_modified": post_date, "verified": post_date},
+        "sns": {
+            "threads": "",
+            "instagram": "",
+            "pinterest": "",
+            "hashtags": args.hashtag or [],
+            "share_image": args.share_image or hero,
+        },
     }
     if args.title_ko:
         meta["title_ko"] = args.title_ko
@@ -148,8 +167,10 @@ def cmd_new(args: argparse.Namespace) -> int:
     print("\nNext:")
     print(f"  1. Write each language in content/posts/{slug}/<lang>.md")
     print(f"  2. python3 add_post.py publish {slug}")
-    print("  3. python3 build.py")
-    print("  4. git add -A && git commit -m 'Add post: %s' && git push" % slug)
+    print(f"  3. Fill meta.json: facts (season, difficulty, solo dining, cost, hours,")
+    print( "     map, related), copy_card (Korean address + phrases), sources")
+    print("  4. python3 build.py")
+    print("  5. git add -A && git commit -m 'Add post: %s' && git push" % slug)
     return 0
 
 
@@ -226,6 +247,14 @@ def main() -> int:
                      help=f"one of: {', '.join(sorted(CATEGORIES))}")
     new.add_argument("--series", action="store_true", help="mark as part of the Follow Me Slowly series")
     new.add_argument("--draft-ko", help="path to a Korean draft to save as source.ko.md")
+    new.add_argument("--section", action="append", choices=sorted(SECTIONS),
+                     help="one of the ten sections (repeatable). Default: start-here")
+    new.add_argument("--duration", action="append", choices=sorted(DURATIONS),
+                     help="trip length key for the filters (repeatable)")
+    new.add_argument("--style", action="append", choices=sorted(STYLES),
+                     help="travel style key for the filters (repeatable)")
+    new.add_argument("--hashtag", action="append", help="SNS hashtag (repeatable)")
+    new.add_argument("--share-image", help="image for social sharing (default: --hero)")
     new.set_defaults(func=cmd_new)
 
     status = sub.add_parser("status", help="show translation status of every post")

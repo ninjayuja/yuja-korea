@@ -18,6 +18,7 @@ import shutil
 import sys
 from datetime import date
 from pathlib import Path
+from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parent
 CONTENT = ROOT / "content"
@@ -27,6 +28,12 @@ LANG_BY = {lang["code"]: lang for lang in LANGS}
 DEFAULT = SITE["default_language"]
 UI = SITE["ui"]
 CATS = SITE["categories"]
+SECTIONS = SITE.get("sections", [])
+SECTION_BY = {s["key"]: s for s in SECTIONS}
+DURATIONS = SITE.get("durations", [])
+STYLES = SITE.get("styles", [])
+DUR_BY = {d["key"]: d for d in DURATIONS}
+STYLE_BY = {s["key"]: s for s in STYLES}
 BASE = SITE["base_url"].rstrip("/")
 YEAR = SITE.get("established", "2026")
 
@@ -48,9 +55,37 @@ def page_path(lang: str, kind: str, slug: str = "") -> str:
         return prefix
     if kind in ("stories", "about", "privacy", "contact"):
         return f"{prefix}{kind}/"
+    if kind == "section":
+        return f"{prefix}{slug}/"
     if kind == "post":
         return f"{prefix}stories/{slug}/"
     raise ValueError(kind)
+
+
+def loc(value, lang: str) -> str:
+    """Read a site.json string that may be a plain string or a per-language map."""
+    if isinstance(value, dict):
+        return value.get(lang) or value.get(DEFAULT) or ""
+    return "" if value is None else str(value)
+
+
+def section_path(lang: str, key: str) -> str:
+    """Category page for a section; 'about' lives on the existing /about/ page."""
+    sec = SECTION_BY.get(key, {})
+    slug = sec.get("path", key)
+    if slug == "about":
+        return page_path(lang, "about")
+    return page_path(lang, "section", slug)
+
+
+def dur_label(lang: str, key: str) -> str:
+    item = DUR_BY.get(key)
+    return loc(item["label"], lang) if item else key.replace("-", " ")
+
+
+def style_label(lang: str, key: str) -> str:
+    item = STYLE_BY.get(key)
+    return loc(item["label"], lang) if item else key.replace("-", " ")
 
 
 def rel(from_path: str, to_path: str) -> str:
@@ -340,9 +375,28 @@ def markdown(body: str) -> tuple[str, list[dict]]:
 LEMON_SVG = """<svg class="lemon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 29c-6.6 0-12-5.2-12-11.7C4 10.7 9.4 5.5 16 5.5s12 5.2 12 11.8C28 23.8 22.6 29 16 29Z" fill="#E9A83B"/><path d="M16 5.5c.3-2.2 1.9-3.9 4.2-4.2-.2 2.2-1.7 3.9-4.2 4.2Z" fill="#5E7F6E"/><path d="M16 8.6c-3.9 1.9-6 5.2-6 9.1 0 1.1.2 2.2.5 3.2" fill="none" stroke="#F6D79A" stroke-width="1.6" stroke-linecap="round"/></svg>"""
 
 
+def analytics_head() -> str:
+    """Search Console verification and a GA4 tag, injected only when configured in site.json."""
+    out = []
+    sc = str(SITE.get("search_console_verification", "")).strip()
+    ga = str(SITE.get("ga4_id", "")).strip()
+    if sc:
+        out.append(f'<meta name="google-site-verification" content="{html.escape(sc, quote=True)}">')
+    if ga:
+        out.append(
+            f'<script async src="https://www.googletagmanager.com/gtag/js?id={html.escape(ga, quote=True)}"></script>\n'
+            '<script>window.dataLayer=window.dataLayer||[];'
+            'function gtag(){dataLayer.push(arguments);}'
+            'gtag("js",new Date());'
+            f'gtag("config","{html.escape(ga, quote=True)}");</script>'
+        )
+    return "\n".join(out)
+
+
 def head(*, lang: str, title: str, description: str, path: str, og_type: str,
          image: str, alternates: list[tuple[str, str]], jsonld: list[dict] | None,
-         preload: str = "", noindex: bool = False) -> str:
+         preload: str = "", noindex: bool = False,
+         article_tags: list[str] | None = None) -> str:
     lang_info = LANG_BY[lang]
     canonical = abs_url(path)
     img = image if image.startswith("http") else abs_url(image)
@@ -360,10 +414,17 @@ def head(*, lang: str, title: str, description: str, path: str, og_type: str,
     ld = ""
     if jsonld:
         for block in jsonld:
+            block = {k: v for k, v in block.items() if v is not None}
             ld += ('<script type="application/ld+json">'
                    + json.dumps(block, ensure_ascii=False, separators=(",", ":"))
                    + "</script>\n")
     pre = f'<link rel="preload" as="image" href="{rel(path, preload)}" fetchpriority="high">' if preload else ""
+    tags = ""
+    for tag in article_tags or []:
+        tags += f'<meta property="article:tag" content="{html.escape(tag, quote=True)}">\n'
+    analytics = analytics_head()
+    if analytics:
+        analytics += "\n"
     return f"""<!doctype html>
 <html lang="{lang_info['html_lang']}">
 <head>
@@ -389,10 +450,11 @@ def head(*, lang: str, title: str, description: str, path: str, og_type: str,
 <meta name="twitter:title" content="{html.escape(title)}">
 <meta name="twitter:description" content="{html.escape(description)}">
 <meta name="twitter:image" content="{html.escape(img)}">
-<link rel="icon" href="{rel(path, 'assets/img/favicon.svg')}" type="image/svg+xml">
+{tags}{analytics}<link rel="icon" href="{rel(path, 'assets/img/favicon.svg')}" type="image/svg+xml">
 <link rel="icon" href="{rel(path, 'assets/img/favicon-32.png')}" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="{rel(path, 'assets/img/apple-touch-icon.png')}">
 <link rel="stylesheet" href="{rel(path, 'assets/css/style.css')}">
+<script src="{rel(path, 'assets/js/site.js')}" defer></script>
 {pre}
 {ld}</head>
 <body>
@@ -417,11 +479,28 @@ def language_bar(lang: str, current: dict[str, str]) -> str:
 
 def header(lang: str, kind: str, current: dict[str, str]) -> str:
     home = page_path(lang, "home")
+    here = current["_path"]
 
-    def nav(kind_key: str, path: str, label: str) -> str:
+    def nav(kind_key: str, path: str, label: str, cls: str = "") -> str:
         active = ' aria-current="page"' if kind == kind_key else ""
-        return f'<a href="{rel(current["_path"], path)}"{active}>{label}</a>'
+        extra = f' class="{cls}"' if cls else ""
+        return f'<a href="{rel(here, path)}"{extra}{active}>{label}</a>'
 
+    items = []
+    for sec in SECTIONS:
+        key = sec["key"]
+        active = ' aria-current="page"' if kind == key else ""
+        items.append(
+            f'<li class="menu-item"><a href="{rel(here, section_path(lang, key))}"{active}>'
+            f'<span class="menu-num">{sec["num"]}</span>'
+            f'<span class="menu-body"><span class="menu-name">{html.escape(loc(sec["title"], lang))}</span>'
+            f'<span class="menu-dec">{html.escape(loc(sec["deck"], lang))}</span></span>'
+            '</a></li>'
+        )
+    menu_items = "\n        ".join(items)
+    chevron = ('<svg class="menu-chev" viewBox="0 0 12 8" aria-hidden="true" focusable="false">'
+               '<path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" '
+               'stroke-linecap="round"/></svg>')
     return f"""<div class="topbar">
   <div class="wrap topbar-in">
     <span class="topbar-tag">{t(lang, 'tagline')}</span>
@@ -430,14 +509,33 @@ def header(lang: str, kind: str, current: dict[str, str]) -> str:
 </div>
 <header class="site-head">
   <div class="wrap head-in">
-    <a class="brand" href="{rel(current['_path'], home)}">
+    <a class="brand" href="{rel(here, home)}">
       {LEMON_SVG}<span class="brand-text">Yuja's Korea</span>
     </a>
     <nav class="main-nav" aria-label="Primary">
-      {nav('home', home, t(lang, 'nav_home'))}
-      {nav('stories', page_path(lang, 'stories'), t(lang, 'nav_stories'))}
-      {nav('about', page_path(lang, 'about'), t(lang, 'nav_about'))}
-      {nav('contact', page_path(lang, 'contact'), t(lang, 'nav_contact'))}
+      {nav('stories', page_path(lang, 'stories'), t(lang, 'nav_stories'), 'nav-link')}
+      <details class="menu-drawer">
+        <summary class="menu-toggle">
+          <span>{t(lang, 'nav_menu')}</span>{chevron}
+        </summary>
+        <div class="menu-panel">
+          <div class="wrap menu-panel-in">
+            <div class="menu-head">
+              <p class="kicker">{t(lang, 'sections_kicker')}</p>
+              <p class="menu-title">{t(lang, 'menu_title')}</p>
+              <p class="menu-sub">{t(lang, 'menu_deck')}</p>
+            </div>
+            <ol class="menu-grid">
+        {menu_items}
+            </ol>
+            <div class="menu-foot">
+              <a class="link-arrow" href="{rel(here, page_path(lang, 'stories'))}">{t(lang, 'nav_all_guides')} <span aria-hidden="true">→</span></a>
+              <a class="link-arrow" href="{rel(here, page_path(lang, 'contact'))}">{t(lang, 'nav_contact')} <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </div>
+      </details>
+      {nav('about', page_path(lang, 'about'), t(lang, 'nav_about'), 'nav-link')}
     </nav>
   </div>
 </header>
@@ -452,6 +550,11 @@ def footer(lang: str, current: dict[str, str]) -> str:
         f'lang="{info["html_lang"]}" hreflang="{info["html_lang"]}">{info["name"]}</a>'
         for info in LANGS
     )
+    foot_sections = "".join(
+        f'<a href="{rel(current["_path"], section_path(lang, sec["key"]))}">'
+        f'{html.escape(loc(sec["title"], lang))}</a>'
+        for sec in SECTIONS
+    )
     return f"""</main>
 <footer class="site-foot">
   <div class="wrap foot-grid">
@@ -462,12 +565,11 @@ def footer(lang: str, current: dict[str, str]) -> str:
       <p>{t(lang, 'footer_blurb')}</p>
       <p class="foot-est">Est. {YEAR} · Incheon → everywhere</p>
     </div>
-    <nav class="foot-col" aria-label="{t(lang, 'footer_explore')}">
+    <nav class="foot-col foot-col--sections" aria-label="{t(lang, 'footer_explore')}">
       <h2>{t(lang, 'footer_explore')}</h2>
-      <a href="{rel(current['_path'], home)}">{t(lang, 'nav_home')}</a>
-      <a href="{rel(current['_path'], page_path(lang, 'stories'))}">{t(lang, 'nav_stories')}</a>
-      <a href="{rel(current['_path'], page_path(lang, 'about'))}">{t(lang, 'nav_about')}</a>
-      <a href="{rel(current['_path'], page_path(lang, 'contact'))}">{t(lang, 'nav_contact')}</a>
+      <div class="foot-section-links">
+        {foot_sections}
+      </div>
     </nav>
     <nav class="foot-col" aria-label="{t(lang, 'footer_languages')}">
       <h2>{t(lang, 'footer_languages')}</h2>
@@ -482,6 +584,7 @@ def footer(lang: str, current: dict[str, str]) -> str:
   </div>
   <div class="wrap foot-base">
     <p class="foot-slogan">{t(lang, 'slogan')}</p>
+    <p class="foot-slogan foot-slogan--sub">{t(lang, 'slogan_secondary')}</p>
     <p>© {YEAR} Yuja's Korea. Written in Korea, with care.</p>
     <p>Photography credited in the captions.</p>
   </div>
@@ -491,17 +594,30 @@ def footer(lang: str, current: dict[str, str]) -> str:
 """
 
 
+def post_tags(lang: str, post: dict, limit: int = 3) -> str:
+    tags = [dur_label(lang, k) for k in post["meta"].get("durations", [])[:1]]
+    tags += [style_label(lang, k) for k in post["meta"].get("styles", [])[:limit - 1]]
+    tags = [x for x in tags if x]
+    if not tags:
+        return ""
+    return '<p class="card-tags">' + "".join(f"<span>{html.escape(x)}</span>" for x in tags) + "</p>"
+
+
 def post_card(lang: str, post: dict, from_path: str, big: bool = False) -> str:
     tr = post["tr"].get(lang) or post["tr"].get(DEFAULT)
     if not tr:
         return ""
     fm = tr["fm"]
+    meta = post["meta"]
     path = page_path(lang, "post", post["slug"])
-    hero = fm.get("hero") or post["meta"].get("hero", "assets/img/hero-namhae.jpg")
+    hero = fm.get("hero") or meta.get("hero", "assets/img/hero-namhae.jpg")
     cls = "card card--big" if big else "card"
     minutes = reading_time(lang, tr["body"])
     badge = guide_badge(lang, post)
-    return f"""<article class="{cls}">
+    datasets = (f' data-card data-durations="{" ".join(meta.get("durations", []))}"'
+                f' data-styles="{" ".join(meta.get("styles", []))}"'
+                f' data-sections="{" ".join(meta.get("sections", []))}"')
+    return f"""<article class="{cls}"{datasets}>
   <a class="card-media" href="{rel(from_path, path)}" tabindex="-1" aria-hidden="true">
     <img src="{rel(from_path, hero)}" alt="" loading="lazy">
   </a>
@@ -510,6 +626,7 @@ def post_card(lang: str, post: dict, from_path: str, big: bool = False) -> str:
     {badge}
     <h3 class="card-title"><a href="{rel(from_path, path)}">{html.escape(fm.get('title', post['slug']))}</a></h3>
     <p class="card-deck">{html.escape(fm.get('description', ''))}</p>
+    {post_tags(lang, post)}
     <p class="meta">{fmt_date(lang, post['date'])}<span class="dot">·</span>{t(lang, 'min_read').format(n=minutes)}</p>
   </div>
 </article>"""
@@ -540,6 +657,214 @@ def sources_block(lang: str, post: dict) -> str:
             f'<h2 id="sources-title">{t(lang, "sources_title")}</h2>'
             f'<p class="sources-note">{note}</p>'
             f'<ul>{"".join(entries)}</ul></section>')
+
+
+# --------------------------------------------------------------------------
+# V1.0 components: sections, filters, travel facts, copy card, sharing
+# --------------------------------------------------------------------------
+
+def section_grid(lang: str, from_path: str) -> str:
+    """The ten sections as a numbered grid (home page and menu)."""
+    items = "".join(
+        f'<li><a href="{rel(from_path, section_path(lang, sec["key"]))}">'
+        f'<span class="sg-num">{sec["num"]}</span>'
+        f'<span class="sg-name">{html.escape(loc(sec["title"], lang))}</span>'
+        f'<span class="sg-dec">{html.escape(loc(sec["deck"], lang))}</span></a></li>'
+        for sec in SECTIONS
+    )
+    return f'<ol class="section-grid">{items}</ol>'
+
+
+def filter_block(lang: str, total: int) -> str:
+    """Duration and style filters. Works without JS (all cards stay visible)."""
+    def chips(kind: str, rows: list[dict]) -> str:
+        out = [f'<button type="button" class="chip is-on" data-filter-key="{kind}" '
+               f'data-filter-value="" aria-pressed="true">{t(lang, "filter_all")}</button>']
+        for row in rows:
+            out.append(f'<button type="button" class="chip" data-filter-key="{kind}" '
+                       f'data-filter-value="{row["key"]}" aria-pressed="false">'
+                       f'{html.escape(loc(row["label"], lang))}</button>')
+        return "".join(out)
+
+    return f"""<form class="filter" data-filter>
+  <div class="filter-head">
+    <p class="kicker">{t(lang, 'filter_kicker')}</p>
+    <p class="filter-status" role="status" aria-live="polite" data-filter-count data-template="{html.escape(t(lang, 'filter_count'), quote=True)}">{t(lang, 'filter_count').format(n=total)}</p>
+  </div>
+  <div class="filter-group">
+    <p class="filter-label">{t(lang, 'filter_duration')}</p>
+    <div class="chip-row">{chips('duration', DURATIONS)}</div>
+  </div>
+  <div class="filter-group">
+    <p class="filter-label">{t(lang, 'filter_style')}</p>
+    <div class="chip-row">{chips('style', STYLES)}</div>
+  </div>
+  <div class="filter-foot">
+    <button type="button" class="filter-reset" data-filter-reset>{t(lang, 'filter_clear')}</button>
+    <p class="filter-note">{t(lang, 'filter_note')}</p>
+  </div>
+</form>"""
+
+
+def filtered_grid(lang: str, posts: list[dict], from_path: str) -> str:
+    cards = "\n".join(post_card(lang, p, from_path) for p in posts if p["tr"].get(lang))
+    return (f'<div class="card-grid card-grid--three" data-filter-grid>\n{cards}\n</div>\n'
+            f'<p class="filter-empty" data-filter-empty hidden>{t(lang, "filter_empty")}</p>')
+
+
+def fact_rows(lang: str, post: dict) -> list[tuple[str, str]]:
+    facts = post["meta"].get("facts") or {}
+    rows: list[tuple[str, str]] = []
+    durations = post["meta"].get("durations", [])
+    if durations:
+        rows.append((t(lang, "fact_duration"),
+                     " · ".join(dur_label(lang, k) for k in durations)))
+    if facts.get("best_season"):
+        rows.append((t(lang, "fact_season"), loc(facts["best_season"], lang)))
+    difficulty = facts.get("difficulty")
+    if difficulty:
+        rows.append((t(lang, "fact_difficulty"), t(lang, "difficulty_" + str(difficulty))))
+    if facts.get("solo_dining"):
+        rows.append((t(lang, "fact_solo"), loc(facts["solo_dining"], lang)))
+    if facts.get("hours"):
+        rows.append((t(lang, "fact_hours"), loc(facts["hours"], lang)))
+    if facts.get("closed"):
+        rows.append((t(lang, "fact_closed"), loc(facts["closed"], lang)))
+    return rows
+
+
+def facts_block(lang: str, post: dict) -> str:
+    """Structured travel facts from meta.json: season, difficulty, cost, hours, map."""
+    facts = post["meta"].get("facts") or {}
+    rows = fact_rows(lang, post)
+    if not rows and not (facts.get("cost") or facts.get("notes") or facts.get("map")):
+        return ""
+
+    rows_html = "".join(
+        f'<div class="fact-row"><dt>{html.escape(k)}</dt><dd>{html.escape(v)}</dd></div>'
+        for k, v in rows
+    )
+    notes = [loc(n, lang) for n in facts.get("notes", [])]
+    notes = [n for n in notes if n]
+    notes_html = ""
+    if notes:
+        items = "".join(f"<li>{html.escape(n)}</li>" for n in notes)
+        notes_html = (f'<div class="fact-notes"><p class="fact-sub">{t(lang, "fact_notes")}</p>'
+                      f"<ul>{items}</ul></div>")
+
+    cost_html = ""
+    cost = facts.get("cost") or {}
+    if cost.get("items"):
+        lines = []
+        for item in cost["items"]:
+            key = item.get("key", "")
+            label = t(lang, "fact_cost_" + key)
+            note = loc(item.get("note"), lang)
+            cls = ' class="is-total"' if key == "total" else ""
+            note_html = f'<small>{html.escape(note)}</small>' if note else ""
+            lines.append(f'<li{cls}><span class="cost-label">{html.escape(label)}</span>'
+                         f'<b>{html.escape(str(item.get("value", "")))}</b>{note_html}</li>')
+        cost_note = loc(cost.get("note"), lang)
+        cost_html = (f'<div class="cost-box"><p class="fact-sub">{t(lang, "fact_cost")}</p>'
+                     f'<ul class="cost-list">{"".join(lines)}</ul>'
+                     + (f'<p class="cost-note">{html.escape(cost_note)}</p>' if cost_note else "")
+                     + "</div>")
+
+    map_html = ""
+    map_info = facts.get("map") or {}
+    if map_info.get("url"):
+        map_name = loc(map_info.get("label"), lang)
+        map_html = (f'<a class="link-arrow fact-map" href="{html.escape(map_info["url"], quote=True)}" '
+                    f'target="_blank" rel="noopener"><span>{t(lang, "fact_map")}'
+                    + (f' · {html.escape(map_name)}' if map_name else "")
+                    + ' <span aria-hidden="true">→</span></span></a>')
+
+    verified = facts.get("verified") or post["meta"].get("verified") or post["date"]
+    modified = facts.get("last_modified") or post["meta"].get("updated") or post["date"]
+    meta_line = (f'{t(lang, "fact_verified")} {fmt_date(lang, str(verified))}'
+                 f'<span class="dot">·</span>{t(lang, "fact_updated")} {fmt_date(lang, str(modified))}')
+
+    return f"""<section class="facts" aria-labelledby="facts-title-{post['slug']}">
+  <p class="kicker" id="facts-title-{post['slug']}">{t(lang, 'facts_title')}</p>
+  <dl class="fact-list">{rows_html}</dl>
+  {cost_html}
+  {notes_html}
+  {map_html}
+  <p class="fact-verified">{meta_line}</p>
+</section>"""
+
+
+def copy_card_block(lang: str, post: dict) -> str:
+    """Korean address and phrases with one-click copy buttons."""
+    card = post["meta"].get("copy_card") or {}
+    address = card.get("address", "")
+    phrases = card.get("phrases") or []
+    if not address and not phrases:
+        return ""
+    slug = post["slug"]
+    items = []
+
+    def item(idx: int, label: str, text: str, note: str = "") -> str:
+        target = f"copy-{slug}-{idx}"
+        hint = f'<p class="copy-hint">{html.escape(note)}</p>' if note else ""
+        return f"""<div class="copy-item">
+    <p class="copy-label">{html.escape(label)}</p>
+    <p class="copy-text" id="{target}" lang="ko">{html.escape(text)}</p>
+    <button type="button" class="copy-btn" data-copy="{html.escape(text, quote=True)}"
+      data-copied="{html.escape(t(lang, 'copy_copied'), quote=True)}"
+      data-failed="{html.escape(t(lang, 'copy_failed'), quote=True)}"
+      aria-describedby="{target}"><span class="copy-icon" aria-hidden="true">⧉</span><span data-copy-label>{t(lang, 'copy_button')}</span></button>
+    {hint}
+  </div>"""
+
+    if address:
+        items.append(item(1, t(lang, "copy_address"), address, loc(card.get("address_note"), lang)))
+    for i, phrase in enumerate(phrases, start=2):
+        kind = str(phrase.get("kind", "ask"))
+        items.append(item(i, t(lang, "copy_" + kind), str(phrase.get("ko", ""))))
+
+    return f"""<section class="copy-card" aria-labelledby="copy-title-{slug}">
+  <p class="kicker" id="copy-title-{slug}">{t(lang, 'copy_title')}</p>
+  <p class="copy-note">{t(lang, 'copy_note')}</p>
+  {"".join(items)}
+  <p class="visually-hidden" role="status" aria-live="polite" data-copy-status></p>
+</section>"""
+
+
+def share_row(lang: str, post: dict, path: str) -> str:
+    """Sharing metadata from meta.json > sns, rendered as intent links and hashtags."""
+    sns = post["meta"].get("sns") or {}
+    if not sns:
+        return ""
+    tr = post["tr"].get(lang) or post["tr"].get(DEFAULT)
+    title = tr["fm"].get("title", post["slug"]) if tr else post["slug"]
+    url = abs_url(path)
+    share_image = sns.get("share_image") or post["meta"].get("hero", "assets/img/hero-namhae.jpg")
+    hashtags = sns.get("hashtags") or []
+    tags_inline = " ".join("#" + re.sub(r"\s+", "", str(tag)) for tag in hashtags)
+    text = " ".join(part for part in (title, tags_inline) if part)
+    links = [
+        f'<a class="share-link" href="https://www.threads.net/intent/post?text={quote(text + " " + url)}" '
+        f'target="_blank" rel="noopener">{t(lang, "share_threads")}</a>',
+        f'<a class="share-link" href="https://www.pinterest.com/pin/create/button/?url={quote(url)}'
+        f'&amp;media={quote(abs_url(share_image))}&amp;description={quote(text)}" '
+        f'target="_blank" rel="noopener">{t(lang, "share_pinterest")}</a>',
+        f'<a class="share-link" href="https://twitter.com/intent/tweet?text={quote(title)}&amp;url={quote(url)}" '
+        f'target="_blank" rel="noopener">{t(lang, "share_x")}</a>',
+    ]
+    instagram = str(sns.get("instagram", "")).strip()
+    if instagram:
+        links.append(f'<a class="share-link" href="{html.escape(instagram, quote=True)}" '
+                     f'target="_blank" rel="noopener">{t(lang, "share_instagram")}</a>')
+    tag_html = ""
+    if hashtags:
+        tag_html = f'<p class="share-tags"><span>{t(lang, "share_hashtags")}</span>' + "".join(
+            f'<em>#{html.escape(str(tag))}</em>' for tag in hashtags) + "</p>"
+    return f"""<section class="share-row wrap" aria-labelledby="share-title-{post['slug']}">
+  <p class="kicker" id="share-title-{post['slug']}">{t(lang, 'share_title')}</p>
+  <div class="share-links">{"".join(links)}</div>
+  {tag_html}
+</section>"""
 
 
 def reading_time(lang: str, text: str) -> int:
@@ -641,6 +966,15 @@ def build_home(lang: str, posts: list[dict]) -> None:
   </div>
 </section>
 
+<section class="section section--map wrap">
+  <div class="section-head">
+    <p class="kicker">{t(lang, 'sections_kicker')}</p>
+    <h2>{t(lang, 'menu_title')}</h2>
+    <p>{t(lang, 'menu_deck')}</p>
+  </div>
+  {section_grid(lang, path)}
+</section>
+
 <section class="panorama" aria-label="Namhae from above">
   <img src="{rel(path, 'assets/img/hero-namhae.jpg')}" alt="Aerial view of Namhae island, its green hills and small harbour meeting the sea" loading="lazy">
   <div class="panorama-overlay wrap">
@@ -702,22 +1036,42 @@ def slogan_translation(lang: str) -> str:
     return f'<p class="hero-translation" lang="{LANG_BY[lang]["html_lang"]}">{text}</p>' if text else ""
 
 
+def collection_jsonld(lang: str, path: str, name: str, description: str,
+                      posts: list[dict]) -> dict:
+    listed = [x for x in posts if x["tr"].get(lang)]
+    block = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": name,
+        "url": abs_url(path),
+        "description": description,
+        "inLanguage": LANG_BY[lang]["html_lang"],
+        "isPartOf": {"@type": "WebSite", "name": SITE["site_name"], "url": abs_url(page_path(lang, "home"))},
+    }
+    if listed:
+        block["mainEntity"] = {
+            "@type": "ItemList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": i, "name": p["tr"][lang]["fm"].get("title", p["slug"]),
+                 "url": abs_url(page_path(lang, "post", p["slug"]))}
+                for i, p in enumerate(listed, start=1)
+            ],
+        }
+    return block
+
+
 def build_stories(lang: str, posts: list[dict]) -> None:
     path = page_path(lang, "stories")
     current = {"_path": path}
     for info in LANGS:
         current[info["code"]] = page_path(info["code"], "stories")
     available = [p for p in posts if p["tr"].get(lang)]
-    cards = "\n".join(post_card(lang, p, path) for p in available)
     title = f"{t(lang, 'stories_title')} — {SITE['site_name']}"
     doc = head(lang=lang, title=title, description=t(lang, "stories_deck"),
                path=path, og_type="website", image=abs_url("assets/img/hero-namhae.jpg"),
                alternates=base_alternates(lang, "stories"),
-               jsonld=[{
-                   "@context": "https://schema.org", "@type": "CollectionPage",
-                   "name": t(lang, "stories_title"), "url": abs_url(path),
-                   "inLanguage": LANG_BY[lang]["html_lang"],
-               }])
+               jsonld=[collection_jsonld(lang, path, t(lang, "stories_title"),
+                                         t(lang, "stories_deck"), available)])
     doc += header(lang, "stories", current)
     doc += f"""
 <section class="section page-head wrap">
@@ -725,8 +1079,86 @@ def build_stories(lang: str, posts: list[dict]) -> None:
   <h1>{t(lang, 'stories_title')}</h1>
   <p class="page-deck">{t(lang, 'stories_deck')}</p>
 </section>
-<section class="section wrap">
-  <div class="card-grid card-grid--three">{cards}</div>
+<section class="section wrap section--filter">
+  {filter_block(lang, len(available))}
+  {filtered_grid(lang, available, path)}
+</section>
+"""
+    doc += footer(lang, current)
+    write_page(path, doc)
+
+
+def build_section(lang: str, key: str, posts: list[dict]) -> None:
+    """One of the ten category pages. Empty sections state their purpose honestly."""
+    sec = SECTION_BY.get(key)
+    if not sec or sec.get("path") == "about":
+        return
+    path = section_path(lang, key)
+    current = {"_path": path}
+    for info in LANGS:
+        current[info["code"]] = section_path(info["code"], key)
+    title = loc(sec["title"], lang)
+    deck = loc(sec["deck"], lang)
+    purpose = loc(sec["purpose"], lang)
+    available = [p for p in posts if p["tr"].get(lang)]
+    matching = [p for p in available if key in (p["meta"].get("sections") or [])]
+    is_plan = key == "plan-your-trip"
+    listed = available if is_plan else matching
+
+    doc = head(lang=lang, title=f"{title} — {SITE['site_name']}", description=deck or purpose,
+               path=path, og_type="website", image=abs_url("assets/img/hero-namhae.jpg"),
+               alternates=base_alternates(lang, "section", sec["path"]),
+               jsonld=[collection_jsonld(lang, path, title, purpose, listed)])
+    doc += header(lang, key, current)
+    doc += f"""
+<section class="section page-head wrap">
+  <p class="kicker">{t(lang, 'sections_kicker')} <span class="kicker-sep">·</span>{sec['num']}</p>
+  <h1>{html.escape(title)}</h1>
+  <p class="page-deck">{html.escape(deck)}</p>
+</section>
+"""
+    if listed:
+        if is_plan:
+            doc += f"""<section class="section wrap section--filter">
+  <p class="section-note">{html.escape(purpose)}</p>
+  {filter_block(lang, len(listed))}
+  <p class="notice notice--soft">{t(lang, 'section_plan_note')}</p>
+  {filtered_grid(lang, listed, path)}
+</section>
+"""
+        else:
+            doc += f"""<section class="section wrap">
+  <p class="section-note">{html.escape(purpose)}</p>
+  <p class="filter-status filter-status--inline">{t(lang, 'section_count').format(n=len(listed))}</p>
+  <div class="card-grid card-grid--three">
+    {''.join(post_card(lang, p, path) for p in listed)}
+  </div>
+</section>
+"""
+    else:
+        index = [s["key"] for s in SECTIONS].index(key)
+        keys = [s["key"] for s in SECTIONS]
+        nearby = [keys[(index + i) % len(keys)] for i in range(1, 4)]
+        nearby = [k for k in nearby if k != key][:3]
+        elsewhere = "".join(
+            f'<li><a href="{rel(path, section_path(lang, k))}">'
+            f'<span class="menu-num">{SECTION_BY[k]["num"]}</span>'
+            f'{html.escape(loc(SECTION_BY[k]["title"], lang))}</a></li>'
+            for k in nearby
+        )
+        doc += f"""<section class="section wrap">
+  <div class="empty-state">
+    <p class="empty-purpose">{html.escape(purpose)}</p>
+    <div class="empty-notice">
+      <p class="empty-title">{t(lang, 'section_coming_title')}</p>
+      <p>{t(lang, 'section_coming_text')}</p>
+    </div>
+    <div class="empty-elsewhere">
+      <p class="filter-label">{t(lang, 'section_elsewhere')}</p>
+      <ul>{elsewhere}</ul>
+    </div>
+    <a class="link-arrow" href="{rel(path, page_path(lang, 'stories'))}">{t(lang, 'section_all_guides')} <span aria-hidden="true">→</span></a>
+  </div>
 </section>
 """
     doc += footer(lang, current)
@@ -797,6 +1229,10 @@ def build_post(lang: str, post: dict, posts: list[dict]) -> None:
     hero = fm.get("hero") or post["meta"].get("hero", "assets/img/hero-namhae.jpg")
     title = fm.get("title", post["slug"])
     description = fm.get("description", "")
+    facts = post["meta"].get("facts") or {}
+    primary = (post["meta"].get("sections") or ["start-here"])[0]
+    primary_sec = SECTION_BY.get(primary) or {}
+    date_modified = str(facts.get("last_modified") or fm.get("updated", post["date"]))
     minutes = reading_time(lang, body)
     # tokens: links to other pages/posts in the same language
     body = resolve_tokens(body, lang, path, posts)
@@ -806,12 +1242,21 @@ def build_post(lang: str, post: dict, posts: list[dict]) -> None:
         items = "".join(f'<li><a href="#{h["id"]}">{inline(h["text"])}</a></li>' for h in headings if h["level"] == 2)
         toc = (f'<aside class="toc" aria-label="{t(lang, "in_story")}">'
                f'<p class="toc-title">{t(lang, "in_story")}</p><ol>{items}</ol></aside>')
-    related = [p for p in posts if p["slug"] != post["slug"] and p["tr"].get(lang)][:2]
+    related_wanted = facts.get("related") or []
+    by_slug = {p["slug"]: p for p in posts}
+    related = [by_slug[s] for s in related_wanted
+               if s in by_slug and s != post["slug"] and by_slug[s]["tr"].get(lang)]
+    if not related:
+        related = [p for p in posts if p["slug"] != post["slug"] and p["tr"].get(lang)][:2]
     related_html = "".join(post_card(lang, p, path) for p in related)
+    crumb_sec_name = (loc(primary_sec["title"], lang) if primary_sec.get("title")
+                      else t(lang, "breadcrumb_stories"))
+    crumb_sec_path = section_path(lang, primary) if primary_sec else page_path(lang, "stories")
+    crumb_sec_href = rel(path, crumb_sec_path)
     crumbs = f"""<nav class="crumbs" aria-label="Breadcrumb">
       <a href="{rel(path, page_path(lang, 'home'))}">{t(lang, 'breadcrumb_home')}</a>
       <span aria-hidden="true">/</span>
-      <a href="{rel(path, page_path(lang, 'stories'))}">{t(lang, 'breadcrumb_stories')}</a>
+      <a href="{crumb_sec_href}">{html.escape(crumb_sec_name)}</a>
       <span aria-hidden="true">/</span>
       <span aria-current="page">{html.escape(title)}</span>
     </nav>"""
@@ -833,9 +1278,10 @@ def build_post(lang: str, post: dict, posts: list[dict]) -> None:
         "description": description,
         "image": [abs_url(hero)],
         "datePublished": post["date"],
-        "dateModified": fm.get("updated", post["date"]),
+        "dateModified": date_modified,
         "inLanguage": LANG_BY[lang]["html_lang"],
-        "articleSection": category_name(lang, fm.get("category", "hidden-places")),
+        "articleSection": loc(primary_sec["title"], lang) if primary_sec else category_name(lang, fm.get("category", "hidden-places")),
+        "keywords": ", ".join(str(x) for x in (post["meta"].get("sns") or {}).get("hashtags", [])) or None,
         "genre": t(lang, "guide_type_" + (post["meta"].get("guide_type") or "research")),
         "isAccessibleForFree": True,
         "citation": [SITE.get("sources", {}).get(item.get("key", ""), item.get("url", ""))
@@ -851,14 +1297,15 @@ def build_post(lang: str, post: dict, posts: list[dict]) -> None:
         "@type": "BreadcrumbList",
         "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": t(lang, "breadcrumb_home"), "item": abs_url(page_path(lang, "home"))},
-            {"@type": "ListItem", "position": 2, "name": t(lang, "breadcrumb_stories"), "item": abs_url(page_path(lang, "stories"))},
+            {"@type": "ListItem", "position": 2, "name": crumb_sec_name, "item": abs_url(crumb_sec_path)},
             {"@type": "ListItem", "position": 3, "name": title, "item": abs_url(path)},
         ],
     }]
     doc = head(lang=lang, title=f"{title} — {SITE['site_name']}", description=description,
                path=path, og_type="article", image=abs_url(hero), alternates=available,
-               jsonld=jsonld, preload=hero)
-    doc += header(lang, "stories", current)
+               jsonld=jsonld, preload=hero,
+               article_tags=[str(x) for x in (post["meta"].get("sns") or {}).get("hashtags", [])])
+    doc += header(lang, primary if primary_sec else "stories", current)
     badge = guide_badge(lang, post)
     verified_chip = (f'<p class="verified-chip">\u2022 {t(lang, "verified_on").format(date=fmt_date(lang, post["meta"].get("verified", post["meta"].get("updated", post["date"]))))}</p>')
     doc += f"""
@@ -875,14 +1322,20 @@ def build_post(lang: str, post: dict, posts: list[dict]) -> None:
     <img src="{rel(path, hero)}" alt="{alt}" fetchpriority="high">
     {cap_html}
   </figure>
+  <aside class="wrap trip-tools">
+    {facts_block(lang, post)}
+    {copy_card_block(lang, post)}
+  </aside>
   <div class="wrap post-body">
     {toc}
     <div class="prose">
       {body_html}
+      <p class="post-signoff">{t(lang, 'signoff')}</p>
       {sources_block(lang, post)}
     </div>
   </div>
   <!-- AdSense: paste your in-article responsive unit here after approval. -->
+  {share_row(lang, post, path)}
   <aside class="wrap author-box">
     <div class="author-mark">{LEMON_SVG}</div>
     <div>
@@ -919,6 +1372,9 @@ def resolve_tokens(text: str, lang: str, from_path: str, posts: list[dict]) -> s
         else page_path(DEFAULT, "post", m.group(1))
     ), text)
     text = re.sub(r"\{\{asset:([^}]+)\}\}", lambda m: rel(from_path, "assets/img/" + m.group(1).strip()), text)
+    text = re.sub(r"\{\{section:([a-z0-9-]+)\}\}",
+                  lambda m: rel(from_path, section_path(lang, m.group(1))) if m.group(1) in SECTION_BY else m.group(0),
+                  text)
     text = text.replace("{{year}}", YEAR)
     text = text.replace("{{github}}", SITE["github_url"])
     text = text.replace("{{site}}", SITE["site_name"])
@@ -956,33 +1412,31 @@ def build_404() -> None:
 # --------------------------------------------------------------------------
 
 def build_sitemap(posts: list[dict]) -> None:
-    urls: list[tuple[str, str, str]] = []  # path, lastmod, changefreq
-    for lang in LANG_BY:
-        urls.append((page_path(lang, "home"), date.today().isoformat(), "weekly"))
-        urls.append((page_path(lang, "stories"), date.today().isoformat(), "weekly"))
-        urls.append((page_path(lang, "about"), date.today().isoformat(), "monthly"))
-        urls.append((page_path(lang, "contact"), date.today().isoformat(), "yearly"))
-        urls.append((page_path(lang, "privacy"), date.today().isoformat(), "yearly"))
-    entries = []
-    for path, lastmod, freq in urls:
-        if path in ("",) or path in (f"{l['dir']}/" for l in LANGS):
-            alternates = [(code, page_path(code, "home")) for code in LANG_BY]
-        elif path.endswith("stories/"):
-            alternates = [(code, page_path(code, "stories")) for code in LANG_BY]
-        elif path.endswith("about/"):
-            alternates = [(code, page_path(code, "about")) for code in LANG_BY]
-        elif path.endswith("contact/"):
-            alternates = [(code, page_path(code, "contact")) for code in LANG_BY]
-        elif path.endswith("privacy/"):
-            alternates = [(code, page_path(code, "privacy")) for code in LANG_BY]
-        else:
-            alternates = [(code, page_path(code, "home")) for code in LANG_BY]
-        entries.append(sitemap_entry(path, lastmod, freq, "0.8", alternates))
+    today = date.today().isoformat()
+    entries: list[str] = []
+    groups: list[tuple] = [
+        (lambda code: page_path(code, "home"), today, "weekly", "1.0"),
+        (lambda code: page_path(code, "stories"), today, "weekly", "0.8"),
+    ]
+    for sec in SECTIONS:
+        if sec.get("path") == "about":
+            continue  # the about page is added below as a content page
+        groups.append((lambda code, k=sec["key"]: section_path(code, k), today, "monthly", "0.7"))
+    groups += [
+        (lambda code: page_path(code, "about"), today, "monthly", "0.6"),
+        (lambda code: page_path(code, "contact"), today, "yearly", "0.4"),
+        (lambda code: page_path(code, "privacy"), today, "yearly", "0.3"),
+    ]
+    for fn, lastmod, freq, prio in groups:
+        alternates = [(code, fn(code)) for code in LANG_BY]
+        for code in LANG_BY:
+            entries.append(sitemap_entry(fn(code), lastmod, freq, prio, alternates))
     for post in posts:
-        lastmod = post["meta"].get("updated", post["date"])
+        lastmod = (post["meta"].get("facts") or {}).get("last_modified") \
+            or post["meta"].get("updated", post["date"])
         alts = [(code, page_path(code, "post", post["slug"])) for code in LANG_BY if post["tr"].get(code)]
         for code in post["tr"]:
-            entries.append(sitemap_entry(page_path(code, "post", post["slug"]), lastmod, "monthly", "0.7", alts))
+            entries.append(sitemap_entry(page_path(code, "post", post["slug"]), str(lastmod), "monthly", "0.9", alts))
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
            'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
@@ -1030,7 +1484,8 @@ def clean_stale() -> None:
             print(f"  removed stale {stale}")
     manifest.write_text(json.dumps(sorted(written), indent=1), encoding="utf-8")
     # prune empty directories that we just emptied (never source dirs)
-    for folder in ["stories", "about", "privacy", "contact", "ja", "zh", "es", "vi"]:
+    section_dirs = [s["path"] for s in SECTIONS if s.get("path") != "about"]
+    for folder in ["stories", "about", "privacy", "contact", "ko", "ja", "zh", "es", "vi"] + section_dirs:
         for sub in sorted((ROOT / folder).glob("**/")):
             try:
                 sub.rmdir()
@@ -1090,6 +1545,33 @@ def verify() -> list[str]:
             errors.append(f"{file.relative_to(ROOT)}: canonical and og:url differ")
         if canon and not canon.group(1).startswith(BASE):
             errors.append(f"{file.relative_to(ROOT)}: canonical outside base url")
+    # V1.0 structure: every section page exists in every language, ten menu links per page,
+    # every copy button carries text and every filter chip points at a known duration/style.
+    for lang in LANG_BY:
+        for sec in SECTIONS:
+            target = out_file(section_path(lang, sec["key"]))
+            if not target.exists():
+                errors.append(f"missing section page {section_path(lang, sec['key'])}")
+    for file in html_files:
+        text = file.read_text(encoding="utf-8")
+        if file.relative_to(ROOT).as_posix() != "404.html" and text.count('class="menu-item"') != len(SECTIONS):
+            errors.append(f"{file.relative_to(ROOT)}: menu has {text.count('class=\"menu-item\"')} of {len(SECTIONS)} sections")
+        for copy_text in re.findall(r'<button[^>]*class="copy-btn"[^>]*data-copy="([^"]*)"', text):
+            if not copy_text.strip():
+                errors.append(f"{file.relative_to(ROOT)}: copy button without text")
+        for kind, value in re.findall(r'data-filter-key="([a-z]+)" data-filter-value="([^"]*)"', text):
+            if not value:
+                continue
+            known = DUR_BY if kind == "duration" else STYLE_BY if kind == "style" else {}
+            if value not in known:
+                errors.append(f"{file.relative_to(ROOT)}: unknown {kind} filter value {value}")
+        for card in re.findall(r'data-card data-durations="([^"]*)" data-styles="([^"]*)"', text):
+            for value in card[0].split():
+                if value not in DUR_BY:
+                    errors.append(f"{file.relative_to(ROOT)}: card has unknown duration {value}")
+            for value in card[1].split():
+                if value not in STYLE_BY:
+                    errors.append(f"{file.relative_to(ROOT)}: card has unknown style {value}")
     print(f"Checked {len(html_files)} pages and {checked} local links.")
     return errors
 
@@ -1110,6 +1592,8 @@ def main() -> int:
     for lang in LANG_BY:
         build_home(lang, posts)
         build_stories(lang, posts)
+        for sec in SECTIONS:
+            build_section(lang, sec["key"], posts)
         build_content_page(lang, "about", "about", posts)
         build_content_page(lang, "privacy", "privacy", posts)
         build_content_page(lang, "contact", "contact", posts)

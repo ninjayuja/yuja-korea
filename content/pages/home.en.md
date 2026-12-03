@@ -1,4 +1,4 @@
-Hi, my friend! I'm Yuja, a Korean local living in South Korea. Yuja (유자) is the Korean citron — a fragrant, golden-yellow fruit, a little different from a lemon, and in Korea we drink it as warm tea on cold winter days. It is also the name of one of my dogs. I share my life with two: Ninja, a female American Bully, and Yuja, a female Bichon Frise.
+Hi, friends! It's Yuja. 🍋 I'm a Korean local living in South Korea. Yuja (유자) is the Korean citron — a fragrant, golden-yellow fruit, a little different from a lemon, and in Korea we drink it as warm tea on cold winter days. It is also the name of one of my dogs. I share my life with two: Ninja, a female American Bully, and Yuja, a female Bichon Frise.
 
 I love travelling. I have not travelled abroad as much as I would like, and the language barrier has always been my biggest challenge — which made me wonder whether people who dream of visiting Korea run into the same wall. There are so many beautiful places in this country, yet language and unfamiliar transport can keep visitors inside the usual tourist routes.
 

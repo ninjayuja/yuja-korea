@@ -37,8 +37,9 @@
 <link rel="icon" href="../../assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="../../assets/css/style.css">
+<script src="../../assets/js/site.js" defer></script>
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"여행 가이드","url":"https://ninjayuja.github.io/yuja-korea/ko/stories/","inLanguage":"ko"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"여행 가이드","url":"https://ninjayuja.github.io/yuja-korea/ko/stories/","description":"운임·시간표·운영 시간을 공식 출처로 확인하고 확인일을 밝힌 자료 조사 가이드입니다.","inLanguage":"ko","isPartOf":{"@type":"WebSite","name":"Yuja's Korea","url":"https://ninjayuja.github.io/yuja-korea/ko/"},"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"인천공항에서 시작하는 한국 첫날: 무리 없이 도착하는 순서","url":"https://ninjayuja.github.io/yuja-korea/ko/stories/incheon-airport-day-one/"},{"@type":"ListItem","position":2,"name":"남해: 유자와 바다 절벽, 그리고 역사가 있는 남쪽 섬","url":"https://ninjayuja.github.io/yuja-korea/ko/stories/namhae-hidden-island/"}]}}</script>
 </head>
 <body>
 <a class="skip" href="#main">본문으로</a>
@@ -54,10 +55,38 @@
       <svg class="lemon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 29c-6.6 0-12-5.2-12-11.7C4 10.7 9.4 5.5 16 5.5s12 5.2 12 11.8C28 23.8 22.6 29 16 29Z" fill="#E9A83B"/><path d="M16 5.5c.3-2.2 1.9-3.9 4.2-4.2-.2 2.2-1.7 3.9-4.2 4.2Z" fill="#5E7F6E"/><path d="M16 8.6c-3.9 1.9-6 5.2-6 9.1 0 1.1.2 2.2.5 3.2" fill="none" stroke="#F6D79A" stroke-width="1.6" stroke-linecap="round"/></svg><span class="brand-text">Yuja's Korea</span>
     </a>
     <nav class="main-nav" aria-label="Primary">
-      <a href="../">홈</a>
-      <a href="./" aria-current="page">가이드</a>
-      <a href="../about/">유자 소개</a>
-      <a href="../contact/">문의</a>
+      <a href="./" class="nav-link" aria-current="page">가이드</a>
+      <details class="menu-drawer">
+        <summary class="menu-toggle">
+          <span>메뉴</span><svg class="menu-chev" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </summary>
+        <div class="menu-panel">
+          <div class="wrap menu-panel-in">
+            <div class="menu-head">
+              <p class="kicker">가이드</p>
+              <p class="menu-title">열 가지 길</p>
+              <p class="menu-sub">이 사이트의 모든 글을 열 개의 섹션으로.</p>
+            </div>
+            <ol class="menu-grid">
+        <li class="menu-item"><a href="../start-here/"><span class="menu-num">01</span><span class="menu-body"><span class="menu-name">여기서 시작</span><span class="menu-dec">한국에 닿은 첫 시간을 순서대로: 공항, 교통카드, 열차, 휴대폰.</span></span></a></li>
+        <li class="menu-item"><a href="../plan-your-trip/"><span class="menu-num">02</span><span class="menu-body"><span class="menu-name">여행 계획</span><span class="menu-dec">여행 기간, 여행 스타일, 계절, 그리고 하루에 드는 실제 비용.</span></span></a></li>
+        <li class="menu-item"><a href="../explore-korea/"><span class="menu-num">03</span><span class="menu-body"><span class="menu-name">한국 둘러보기</span><span class="menu-dec">갈 만한 곳을 정확한 버스, 요금, 시간과 함께.</span></span></a></li>
+        <li class="menu-item"><a href="../hidden-korea/"><span class="menu-num">04</span><span class="menu-body"><span class="menu-name">숨은 한국</span><span class="menu-dec">조용한 해안, 사람이 사는 마을, 한국인이 아껴두는 곳.</span></span></a></li>
+        <li class="menu-item"><a href="../dont-miss-korea/"><span class="menu-num">05</span><span class="menu-body"><span class="menu-name">놓치면 아쉬운 한국</span><span class="menu-dec">유명한 데는 이유가 있는 몇 가지.</span></span></a></li>
+        <li class="menu-item"><a href="../taste-korea/"><span class="menu-num">06</span><span class="menu-body"><span class="menu-name">한국의 맛</span><span class="menu-dec">무엇을 먹고, 어디서 왔고, 어떻게 주문하는지.</span></span></a></li>
+        <li class="menu-item"><a href="../korea-by-season/"><span class="menu-num">07</span><span class="menu-body"><span class="menu-name">계절로 보는 한국</span><span class="menu-dec">봄꽃, 여름 바다, 가을 산, 겨울 국밥.</span></span></a></li>
+        <li class="menu-item"><a href="../travel-essentials/"><span class="menu-num">08</span><span class="menu-body"><span class="menu-name">여행 준비물</span><span class="menu-dec">교통카드, 유심, 앱, 요금 — 하루를 좌우하는 작은 것들.</span></span></a></li>
+        <li class="menu-item"><a href="../yujas-diary/"><span class="menu-num">09</span><span class="menu-body"><span class="menu-name">유자의 일기</span><span class="menu-dec">가이드 사이의 메모: 눈에 들어온 것, 달라진 것, 다음에 확인할 것.</span></span></a></li>
+        <li class="menu-item"><a href="../about/"><span class="menu-num">10</span><span class="menu-body"><span class="menu-name">유자 소개</span><span class="menu-dec">누가, 왜 쓰는지.</span></span></a></li>
+            </ol>
+            <div class="menu-foot">
+              <a class="link-arrow" href="./">모든 가이드 <span aria-hidden="true">→</span></a>
+              <a class="link-arrow" href="../contact/">문의 <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </div>
+      </details>
+      <a href="../about/" class="nav-link">유자 소개</a>
     </nav>
   </div>
 </header>
@@ -68,8 +97,27 @@
   <h1>여행 가이드</h1>
   <p class="page-deck">운임·시간표·운영 시간을 공식 출처로 확인하고 확인일을 밝힌 자료 조사 가이드입니다.</p>
 </section>
-<section class="section wrap">
-  <div class="card-grid card-grid--three"><article class="card">
+<section class="section wrap section--filter">
+  <form class="filter" data-filter>
+  <div class="filter-head">
+    <p class="kicker">내 여행 찾기</p>
+    <p class="filter-status" role="status" aria-live="polite" data-filter-count data-template="{n}편">2편</p>
+  </div>
+  <div class="filter-group">
+    <p class="filter-label">여행 기간</p>
+    <div class="chip-row"><button type="button" class="chip is-on" data-filter-key="duration" data-filter-value="" aria-pressed="true">전체</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="airport-transit" aria-pressed="false">공항 환승</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="half-day" aria-pressed="false">반나절</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="day-trip" aria-pressed="false">당일치기</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="1n2d" aria-pressed="false">1박 2일</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="2n3d" aria-pressed="false">2박 3일</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="3n4d" aria-pressed="false">3박 4일</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="4n5d" aria-pressed="false">4박 5일</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="5n6d" aria-pressed="false">5박 6일</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="6n7d" aria-pressed="false">6박 7일(1주일)</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="8-10-days" aria-pressed="false">8~10일</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="2-weeks" aria-pressed="false">2주</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="3-weeks" aria-pressed="false">3주</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="1-month" aria-pressed="false">1개월</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="long-term" aria-pressed="false">장기 체류</button></div>
+  </div>
+  <div class="filter-group">
+    <p class="filter-label">여행 스타일</p>
+    <div class="chip-row"><button type="button" class="chip is-on" data-filter-key="style" data-filter-value="" aria-pressed="true">전체</button><button type="button" class="chip" data-filter-key="style" data-filter-value="solo" aria-pressed="false">혼자</button><button type="button" class="chip" data-filter-key="style" data-filter-value="couple" aria-pressed="false">커플</button><button type="button" class="chip" data-filter-key="style" data-filter-value="family" aria-pressed="false">가족(아이 동반)</button><button type="button" class="chip" data-filter-key="style" data-filter-value="with-parents" aria-pressed="false">부모님과 함께</button><button type="button" class="chip" data-filter-key="style" data-filter-value="with-friends" aria-pressed="false">친구와 함께</button><button type="button" class="chip" data-filter-key="style" data-filter-value="budget" aria-pressed="false">알뜰</button><button type="button" class="chip" data-filter-key="style" data-filter-value="luxury" aria-pressed="false">럭셔리</button><button type="button" class="chip" data-filter-key="style" data-filter-value="public-transit" aria-pressed="false">대중교통만</button><button type="button" class="chip" data-filter-key="style" data-filter-value="rental-car" aria-pressed="false">렌터카</button><button type="button" class="chip" data-filter-key="style" data-filter-value="foodie" aria-pressed="false">미식</button><button type="button" class="chip" data-filter-key="style" data-filter-value="history-culture" aria-pressed="false">역사·문화</button><button type="button" class="chip" data-filter-key="style" data-filter-value="pet-friendly" aria-pressed="false">반려동물 동반</button><button type="button" class="chip" data-filter-key="style" data-filter-value="k-drama" aria-pressed="false">K-드라마 촬영지</button><button type="button" class="chip" data-filter-key="style" data-filter-value="nature-healing" aria-pressed="false">자연·힐링</button></div>
+  </div>
+  <div class="filter-foot">
+    <button type="button" class="filter-reset" data-filter-reset>필터 지우기</button>
+    <p class="filter-note">기간 하나, 스타일 하나를 고르세요. 둘 다 목록을 좁힙니다.</p>
+  </div>
+</form>
+  <div class="card-grid card-grid--three" data-filter-grid>
+<article class="card" data-card data-durations="airport-transit half-day" data-styles="solo family budget public-transit" data-sections="start-here travel-essentials">
   <a class="card-media" href="incheon-airport-day-one/" tabindex="-1" aria-hidden="true">
     <img src="../../assets/img/airport-sunrise.jpg" alt="" loading="lazy">
   </a>
@@ -78,10 +126,11 @@
     <p class="badge-row"><span class="badge badge--research">자료 조사 가이드</span></p>
     <h3 class="card-title"><a href="incheon-airport-day-one/">인천공항에서 시작하는 한국 첫날: 무리 없이 도착하는 순서</a></h3>
     <p class="card-deck">한국 도착은 시험이 아니라 한숨이어야 합니다. 입국 규정(K-ETA·전자입국신고서)부터 공항철도 운임, 티머니와 기후동행카드, 유심, 지도 앱, 택시, 서울을 빠져나가는 방법까지 순서대로 정리했습니다.</p>
+    <p class="card-tags"><span>공항 환승</span><span>혼자</span><span>가족(아이 동반)</span></p>
     <p class="meta">2026년 12월 4일<span class="dot">·</span>7분</p>
   </div>
 </article>
-<article class="card">
+<article class="card" data-card data-durations="1n2d 2n3d" data-styles="couple family public-transit foodie history-culture nature-healing" data-sections="explore-korea hidden-korea">
   <a class="card-media" href="namhae-hidden-island/" tabindex="-1" aria-hidden="true">
     <img src="../../assets/img/daraengi.jpg" alt="" loading="lazy">
   </a>
@@ -90,9 +139,12 @@
     <p class="badge-row"><span class="badge badge--research">자료 조사 가이드</span></p>
     <h3 class="card-title"><a href="namhae-hidden-island/">남해: 유자와 바다 절벽, 그리고 역사가 있는 남쪽 섬</a></h3>
     <p class="card-deck">제주 줄을 서지 않아도 됩니다. 남해에는 바다 위 다랭이논, 벼랑의 사찰, 독일에서 돌아온 광부들이 세운 마을, 이순신의 마지막 해전이 있습니다. 버스와 요금, 운영 시간까지 정확하게.</p>
+    <p class="card-tags"><span>1박 2일</span><span>커플</span><span>가족(아이 동반)</span></p>
     <p class="meta">2026년 12월 4일<span class="dot">·</span>8분</p>
   </div>
-</article></div>
+</article>
+</div>
+<p class="filter-empty" data-filter-empty hidden>두 조건에 모두 맞는 가이드가 아직 없습니다. 하나만 골라 보세요.</p>
 </section>
 </main>
 <footer class="site-foot">
@@ -104,12 +156,11 @@
       <p>인천공항부터 대한민국 구석구석까지, 독립 여행 가이드. 집에는 닌자(아메리칸 불리)와 유자(비숑 프리제)가 있습니다.</p>
       <p class="foot-est">Est. 2026 · Incheon → everywhere</p>
     </div>
-    <nav class="foot-col" aria-label="둘러보기">
+    <nav class="foot-col foot-col--sections" aria-label="둘러보기">
       <h2>둘러보기</h2>
-      <a href="../">홈</a>
-      <a href="./">가이드</a>
-      <a href="../about/">유자 소개</a>
-      <a href="../contact/">문의</a>
+      <div class="foot-section-links">
+        <a href="../start-here/">여기서 시작</a><a href="../plan-your-trip/">여행 계획</a><a href="../explore-korea/">한국 둘러보기</a><a href="../hidden-korea/">숨은 한국</a><a href="../dont-miss-korea/">놓치면 아쉬운 한국</a><a href="../taste-korea/">한국의 맛</a><a href="../korea-by-season/">계절로 보는 한국</a><a href="../travel-essentials/">여행 준비물</a><a href="../yujas-diary/">유자의 일기</a><a href="../about/">유자 소개</a>
+      </div>
     </nav>
     <nav class="foot-col" aria-label="언어">
       <h2>언어</h2>
@@ -124,6 +175,7 @@
   </div>
   <div class="wrap foot-base">
     <p class="foot-slogan">관광지의 그 너머로. 한국인 친구와 함께 진짜 한국을 만나보세요.</p>
+    <p class="foot-slogan foot-slogan--sub">인천공항에서 한국의 숨은 구석구석까지.</p>
     <p>© 2026 Yuja's Korea. Written in Korea, with care.</p>
     <p>Photography credited in the captions.</p>
   </div>

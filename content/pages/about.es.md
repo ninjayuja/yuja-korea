@@ -1,6 +1,6 @@
 ---
 title: "Sobre Yuja"
-description: "¡Hola, amigo! Soy Yuja, una local coreana. Por qué creé esta guía, qué espero que haga por tu viaje y los dos perros con los que vivo."
+description: "¡Hola, amigos! Soy Yuja. 🍋 Una local coreana. Por qué creé esta guía, qué espero que haga por tu viaje y los dos perros con los que vivo."
 status: published
 hero: assets/img/yuja.jpg
 ---
@@ -9,7 +9,7 @@ hero: assets/img/yuja.jpg
 
 ## Descubre la Corea que conozco y quiero
 
-¡Hola, amigo! Soy Yuja, una local coreana que vive en Corea del Sur.
+¡Hola, amigos! Soy Yuja. 🍋 Soy una local coreana que vive en Corea del Sur.
 
 ¿Has oído hablar del yuja? Es una fruta cítrica dorada y aromática, algo distinta del limón. En Corea nos encanta beber té de yuja caliente, sobre todo en los días fríos de invierno.
 
@@ -47,5 +47,4 @@ Entonces, ¿empezamos el viaje? No hay prisa. Sígueme y descubramos Corea, una 
 
 ¡Bienvenido a Corea, amigo! Exploremos Corea juntos. 🍋🇰🇷
 
-Con cariño desde Corea,
-Yuja
+Con cariño desde Corea, Yuja 🍋

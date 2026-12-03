@@ -37,6 +37,7 @@
 <link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/css/style.css">
+<script src="../assets/js/site.js" defer></script>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Privacy Policy","url":"https://ninjayuja.github.io/yuja-korea/privacy/","description":"What this website collects, how cookies and advertising work, and how to contact us about your data.","inLanguage":"en"}</script>
 </head>
@@ -54,10 +55,38 @@
       <svg class="lemon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 29c-6.6 0-12-5.2-12-11.7C4 10.7 9.4 5.5 16 5.5s12 5.2 12 11.8C28 23.8 22.6 29 16 29Z" fill="#E9A83B"/><path d="M16 5.5c.3-2.2 1.9-3.9 4.2-4.2-.2 2.2-1.7 3.9-4.2 4.2Z" fill="#5E7F6E"/><path d="M16 8.6c-3.9 1.9-6 5.2-6 9.1 0 1.1.2 2.2.5 3.2" fill="none" stroke="#F6D79A" stroke-width="1.6" stroke-linecap="round"/></svg><span class="brand-text">Yuja's Korea</span>
     </a>
     <nav class="main-nav" aria-label="Primary">
-      <a href="../">Home</a>
-      <a href="../stories/">Guides</a>
-      <a href="../about/">About Yuja</a>
-      <a href="../contact/">Contact</a>
+      <a href="../stories/" class="nav-link">Guides</a>
+      <details class="menu-drawer">
+        <summary class="menu-toggle">
+          <span>Menu</span><svg class="menu-chev" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </summary>
+        <div class="menu-panel">
+          <div class="wrap menu-panel-in">
+            <div class="menu-head">
+              <p class="kicker">The guide</p>
+              <p class="menu-title">Ten ways in</p>
+              <p class="menu-sub">Everything on the site, in ten sections.</p>
+            </div>
+            <ol class="menu-grid">
+        <li class="menu-item"><a href="../start-here/"><span class="menu-num">01</span><span class="menu-body"><span class="menu-name">Start Here</span><span class="menu-dec">Your first hours in Korea, in order: the airport, the card, the train, the phone.</span></span></a></li>
+        <li class="menu-item"><a href="../plan-your-trip/"><span class="menu-num">02</span><span class="menu-body"><span class="menu-name">Plan Your Trip</span><span class="menu-dec">Trip length, travel style, season — and what a day really costs.</span></span></a></li>
+        <li class="menu-item"><a href="../explore-korea/"><span class="menu-num">03</span><span class="menu-body"><span class="menu-name">Explore Korea</span><span class="menu-dec">The places worth the trip, with exact buses, fares and hours.</span></span></a></li>
+        <li class="menu-item"><a href="../hidden-korea/"><span class="menu-num">04</span><span class="menu-body"><span class="menu-name">Hidden Korea</span><span class="menu-dec">Quiet coasts, working villages, and the places Koreans keep to themselves.</span></span></a></li>
+        <li class="menu-item"><a href="../dont-miss-korea/"><span class="menu-num">05</span><span class="menu-body"><span class="menu-name">Don&#x27;t Miss Korea</span><span class="menu-dec">The handful of things that are famous for a reason.</span></span></a></li>
+        <li class="menu-item"><a href="../taste-korea/"><span class="menu-num">06</span><span class="menu-body"><span class="menu-name">Taste Korea</span><span class="menu-dec">What to eat, where it comes from, and how to order it.</span></span></a></li>
+        <li class="menu-item"><a href="../korea-by-season/"><span class="menu-num">07</span><span class="menu-body"><span class="menu-name">Korea by Season</span><span class="menu-dec">Spring blossom, summer coast, autumn mountains, winter soup.</span></span></a></li>
+        <li class="menu-item"><a href="../travel-essentials/"><span class="menu-num">08</span><span class="menu-body"><span class="menu-name">Travel Essentials</span><span class="menu-dec">Cards, SIMs, apps and fares — the small things that decide the day.</span></span></a></li>
+        <li class="menu-item"><a href="../yujas-diary/"><span class="menu-num">09</span><span class="menu-body"><span class="menu-name">Yuja&#x27;s Diary</span><span class="menu-dec">Notes between guides: what I noticed, what changed, what I am checking next.</span></span></a></li>
+        <li class="menu-item"><a href="../about/"><span class="menu-num">10</span><span class="menu-body"><span class="menu-name">About Yuja</span><span class="menu-dec">Who writes this, and why.</span></span></a></li>
+            </ol>
+            <div class="menu-foot">
+              <a class="link-arrow" href="../stories/">All guides <span aria-hidden="true">→</span></a>
+              <a class="link-arrow" href="../contact/">Contact <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </div>
+      </details>
+      <a href="../about/" class="nav-link">About Yuja</a>
     </nav>
   </div>
 </header>
@@ -102,12 +131,11 @@
       <p>An independent travel guide to Korea, from Incheon Airport to every corner. At home: Ninja (American Bully) and Yuja (Bichon Frise).</p>
       <p class="foot-est">Est. 2026 · Incheon → everywhere</p>
     </div>
-    <nav class="foot-col" aria-label="Explore">
+    <nav class="foot-col foot-col--sections" aria-label="Explore">
       <h2>Explore</h2>
-      <a href="../">Home</a>
-      <a href="../stories/">Guides</a>
-      <a href="../about/">About Yuja</a>
-      <a href="../contact/">Contact</a>
+      <div class="foot-section-links">
+        <a href="../start-here/">Start Here</a><a href="../plan-your-trip/">Plan Your Trip</a><a href="../explore-korea/">Explore Korea</a><a href="../hidden-korea/">Hidden Korea</a><a href="../dont-miss-korea/">Don&#x27;t Miss Korea</a><a href="../taste-korea/">Taste Korea</a><a href="../korea-by-season/">Korea by Season</a><a href="../travel-essentials/">Travel Essentials</a><a href="../yujas-diary/">Yuja&#x27;s Diary</a><a href="../about/">About Yuja</a>
+      </div>
     </nav>
     <nav class="foot-col" aria-label="Read in">
       <h2>Read in</h2>
@@ -122,6 +150,7 @@
   </div>
   <div class="wrap foot-base">
     <p class="foot-slogan">Beyond the Tourist Trail. Discover the real Korea with a local friend.</p>
+    <p class="foot-slogan foot-slogan--sub">From Incheon Airport to every hidden corner of Korea.</p>
     <p>© 2026 Yuja's Korea. Written in Korea, with care.</p>
     <p>Photography credited in the captions.</p>
   </div>

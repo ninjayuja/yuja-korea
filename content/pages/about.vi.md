@@ -1,6 +1,6 @@
 ---
 title: "Về Yuja"
-description: "Chào bạn! Mình là Yuja, một người Hàn Quốc địa phương. Vì sao mình làm cẩm nang này, mình mong nó giúp gì cho chuyến đi của bạn, và hai chú chó sống cùng mình."
+description: "Chào các bạn! Mình là Yuja. 🍋 Một người Hàn Quốc địa phương. Vì sao mình làm cẩm nang này, mình mong nó giúp gì cho chuyến đi của bạn, và hai chú chó sống cùng mình."
 status: published
 hero: assets/img/yuja.jpg
 ---
@@ -9,7 +9,7 @@ hero: assets/img/yuja.jpg
 
 ## Khám phá Hàn Quốc mà mình biết và yêu
 
-Chào bạn! Mình là Yuja, một người Hàn Quốc đang sống ở Hàn Quốc.
+Chào các bạn! Mình là Yuja. 🍋 Mình sống ở Hàn Quốc.
 
 Bạn đã nghe đến quả yuja chưa? Đó là một loại quả có múi vàng óng, thơm, hơi khác chanh. Ở Hàn Quốc, người ta thích uống trà yuja nóng, nhất là những ngày đông lạnh.
 
@@ -47,5 +47,4 @@ Vậy mình bắt đầu hành trình nhé? Không cần vội. Hãy đi theo m�
 
 Chào mừng đến Hàn Quốc, bạn! Cùng khám phá Hàn Quốc nhé. 🍋🇰🇷
 
-Với tình yêu từ Hàn Quốc,
-Yuja
+Với tình yêu từ Hàn Quốc, Yuja 🍋

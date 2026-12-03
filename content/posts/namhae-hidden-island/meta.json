@@ -8,16 +8,232 @@
   "guide_type": "research",
   "verified": "2026-12-04",
   "sources": [
-    {"key": "darangi", "title": "Korea Heritage Service — Terraced Paddy Fields of Gacheon Village, Namhae (Scenic Site No. 15)"},
-    {"key": "jukbangryeom", "title": "Korea Heritage Service — Jukbangnyeom Fishing Facility at Jijok Strait (Scenic Site No. 71)"},
-    {"key": "yi_noryang", "title": "Korea Heritage Service — Historic Site of Admiral Yi Sun-sin at Gwanneumpo, Namhae (Historic Site No. 232)"},
-    {"key": "chungnyeolsa", "title": "Encyclopedia of Korean Culture — Chungnyeolsa Shrine, Namhae (Historic Site No. 233)"},
-    {"key": "boriam", "title": "Boriam Hermitage — official site"},
-    {"key": "boriam_history", "title": "Encyclopedia of Korean Culture — Boriam Hermitage, Geumsan"},
-    {"key": "german_village", "title": "Namhae German Village — official site and history"},
-    {"key": "paedok_hall", "title": "Namhae German Village — Paedok (guest-worker) Exhibition Hall"},
-    {"key": "horticulture", "title": "Korea Tourism Organization — House N Garden (Horticulture Art Village)"},
-    {"key": "bustago", "title": "Bustago — intercity bus timetables and fares"},
-    {"key": "namhae_tour", "title": "Namhae County — county office and tourism information"}
-  ]
+    {
+      "key": "darangi",
+      "title": "Korea Heritage Service — Terraced Paddy Fields of Gacheon Village, Namhae (Scenic Site No. 15)"
+    },
+    {
+      "key": "jukbangryeom",
+      "title": "Korea Heritage Service — Jukbangnyeom Fishing Facility at Jijok Strait (Scenic Site No. 71)"
+    },
+    {
+      "key": "yi_noryang",
+      "title": "Korea Heritage Service — Historic Site of Admiral Yi Sun-sin at Gwanneumpo, Namhae (Historic Site No. 232)"
+    },
+    {
+      "key": "chungnyeolsa",
+      "title": "Encyclopedia of Korean Culture — Chungnyeolsa Shrine, Namhae (Historic Site No. 233)"
+    },
+    {
+      "key": "boriam",
+      "title": "Boriam Hermitage — official site"
+    },
+    {
+      "key": "boriam_history",
+      "title": "Encyclopedia of Korean Culture — Boriam Hermitage, Geumsan"
+    },
+    {
+      "key": "german_village",
+      "title": "Namhae German Village — official site and history"
+    },
+    {
+      "key": "paedok_hall",
+      "title": "Namhae German Village — Paedok (guest-worker) Exhibition Hall"
+    },
+    {
+      "key": "horticulture",
+      "title": "Korea Tourism Organization — House N Garden (Horticulture Art Village)"
+    },
+    {
+      "key": "bustago",
+      "title": "Bustago — intercity bus timetables and fares"
+    },
+    {
+      "key": "namhae_tour",
+      "title": "Namhae County — county office and tourism information"
+    }
+  ],
+  "sections": [
+    "explore-korea",
+    "hidden-korea"
+  ],
+  "durations": [
+    "1n2d",
+    "2n3d"
+  ],
+  "styles": [
+    "couple",
+    "family",
+    "public-transit",
+    "foodie",
+    "history-culture",
+    "nature-healing"
+  ],
+  "sns": {
+    "threads": "",
+    "instagram": "",
+    "pinterest": "",
+    "hashtags": [
+      "Namhae",
+      "Korea hidden gems",
+      "남해 여행",
+      "Daraengi",
+      "Korean islands"
+    ],
+    "share_image": "assets/img/daraengi.jpg"
+  },
+  "facts": {
+    "last_modified": "2026-12-04",
+    "verified": "2026-12-04",
+    "difficulty": "moderate",
+    "best_season": {
+      "en": "Late spring to autumn; anchovies land May–July and yuja ripens in late autumn",
+      "ko": "늦봄부터 가을. 멸치 철은 5~7월, 유자는 늦가을에 익습니다",
+      "ja": "晩春から秋。カタクチイワシは5〜7月、ユジャは晩秋に熟します",
+      "zh": "晚春到秋天。丁香魚產季 5–7 月，柚子晚秋成熟",
+      "es": "De finales de primavera a otoño; las anchoas llegan de mayo a julio y el yuja madura en otoño",
+      "vi": "Cuối xuân đến thu; cá cơm vào tháng 5–7, yuja chín cuối thu"
+    },
+    "solo_dining": {
+      "en": "Yes — myeolchi-ssambap sets are served for one (₩12,000–18,000)",
+      "ko": "가능 — 멸치쌈밥 1인 세트가 있습니다(12,000~18,000원)",
+      "ja": "可能 — メルチサンバプの一人前セットがあります（12,000〜18,000ウォン）",
+      "zh": "可以——有單人 멸치쌈밥 套餐（₩12,000–18,000）",
+      "es": "Sí: hay sets individuales de myeolchi-ssambap (₩12.000–18.000)",
+      "vi": "Được — có suất myeolchi-ssambap cho một người (₩12,000–18,000)"
+    },
+    "cost": {
+      "items": [
+        {
+          "key": "transit",
+          "value": "₩84,000",
+          "note": {
+            "en": "Seoul → Namhae return, standard bus",
+            "ko": "서울→남해 왕복, 일반 버스",
+            "ja": "ソウル→南海 往復、一般バス",
+            "zh": "首爾→南海來回，普通巴士",
+            "es": "Seúl → Namhae ida y vuelta, autobús estándar",
+            "vi": "Seoul → Namhae khứ hồi, xe thường"
+          }
+        },
+        {
+          "key": "food",
+          "value": "₩35,000–50,000",
+          "note": {
+            "en": "two days of meals",
+            "ko": "이틀치 식사",
+            "ja": "二日分の食事",
+            "zh": "兩天的餐食",
+            "es": "comidas de dos días",
+            "vi": "ăn uống hai ngày"
+          }
+        },
+        {
+          "key": "lodging",
+          "value": "₩80,000–150,000",
+          "note": {
+            "en": "one night, double room",
+            "ko": "1박, 2인실",
+            "ja": "1泊・ダブルルーム",
+            "zh": "一晚，雙人房",
+            "es": "una noche, habitación doble",
+            "vi": "một đêm, phòng đôi"
+          }
+        },
+        {
+          "key": "total",
+          "value": "₩200,000–290,000",
+          "note": {
+            "en": "2 days 1 night, per person, excluding flights",
+            "ko": "1박 2일 1인 기준, 항공권 제외",
+            "ja": "1泊2日・1人分・航空券別",
+            "zh": "兩天一夜每人，不含機票",
+            "es": "2 días y 1 noche, por persona, sin vuelos",
+            "vi": "2 ngày 1 đêm, mỗi người, chưa gồm vé máy bay"
+          }
+        }
+      ],
+      "note": {
+        "en": "Built from the fares and prices in the guide (2026). County buses add ₩1,000 a ride.",
+        "ko": "이 가이드의 2026년 운임·물가 기준입니다. 군내버스는 한 번에 1,000원입니다.",
+        "ja": "ガイドの2026年の運賃・価格が基準です。郡内バスは1回1,000ウォン。",
+        "zh": "依指南中的 2026 年票價與物價估算。郡內公車一趟 ₩1,000。",
+        "es": "Con las tarifas y precios de la guía (2026). Los buses del condado cuestan ₩1,000 por trayecto.",
+        "vi": "Dựa trên giá và vé năm 2026 trong bài. Xe buýt huyện ₩1,000 mỗi lượt."
+      }
+    },
+    "hours": {
+      "en": "Boriam 03:30–20:00; Paedok Exhibition Hall 09:00–18:00; Daraengi village open all day, no fee.",
+      "ko": "보리암 03:30~20:00, 파독전시관 09:00~18:00, 다랭이마을은 종일 개방·입장료 없음.",
+      "ja": "保利庵 03:30〜20:00、派独展示館 09:00〜18:00、タランジ村は終日開放・入場無料。",
+      "zh": "普利庵 03:30–20:00；派德展示館 09:00–18:00；多來吉村全天開放，不收費。",
+      "es": "Boriam 03:30–20:00; sala Paedok 09:00–18:00; Daraengi abre todo el día, sin entrada.",
+      "vi": "Boriam 03:30–20:00; nhà trưng bày Paedok 09:00–18:00; làng Daraengi mở cả ngày, miễn phí."
+    },
+    "closed": {
+      "en": "Paedok Hall on Tuesdays; many small restaurants close between lunch and dinner, some on Mondays.",
+      "ko": "파독전시관 화요일 휴무. 작은 식당은 점심·저녁 사이에 닫고, 일부는 월요일에도 쉽니다.",
+      "ja": "派独展示館は火曜休み。小さな食堂は昼と夜の間に閉まり、月曜休みの店もあります。",
+      "zh": "派德展示館週二休；許多小餐廳午晚餐之間休息，有些週一也休。",
+      "es": "La sala Paedok cierra los martes; muchos restaurantes pequeños cierran entre comidas y algunos los lunes.",
+      "vi": "Nhà Paedok nghỉ thứ Ba; nhiều quán nhỏ đóng giữa trưa và tối, một số nghỉ thứ Hai."
+    },
+    "notes": [
+      {
+        "en": "County buses are a flat ₩1,000 but infrequent — ask for the return time before you set off.",
+        "ko": "군내버스는 1,000원 정액이지만 드물게 다닙니다. 떠나기 전에 돌아오는 시간을 물어두세요.",
+        "ja": "郡内バスは1,000ウォン均一ですが本数が少なめ。出発前に帰りの時間を確認してください。",
+        "zh": "郡內公車一律 ₩1,000，但班次少——出發前先問回程時間。",
+        "es": "Los buses del condado cuestan ₩1,000 fijos pero pasan poco: pregunta la hora de vuelta antes de salir.",
+        "vi": "Xe buýt huyện giá ₩1,000 nhưng ít chuyến — hỏi giờ về trước khi đi."
+      },
+      {
+        "en": "Daraengi is a working village: the terraces are crops, not a photo set. Do not walk on them.",
+        "ko": "다랭이는 사람이 사는 마을입니다. 다랭이논은 사진 배경이 아니라 농작물이니 밟지 마세요.",
+        "ja": "タランジは暮らしの村です。棚田は写真の背景ではなく農作物なので、踏み入れないでください。",
+        "zh": "多來吉是有人生活的村子：梯田是農作物，不是布景，請勿踩踏。",
+        "es": "Daraengi es un pueblo vivo: las terrazas son cultivos, no un decorado. No las pises.",
+        "vi": "Daraengi là làng đang sống: ruộng bậc thang là hoa màu, không phải phông ảnh. Đừng giẫm lên."
+      }
+    ],
+    "map": {
+      "url": "https://map.naver.com/p/search/%EB%82%A8%ED%95%B4%20%EA%B0%80%EC%B2%9C%20%EB%8B%A4%EB%9E%AD%EC%9D%B4%EB%A7%88%EC%9D%84",
+      "label": {
+        "en": "Gacheon Daraengi Village, Namhae",
+        "ko": "남해 가천 다랭이마을",
+        "ja": "南海 嘉川タランジ村",
+        "zh": "南海 加川多來吉村",
+        "es": "Aldea Gacheon Daraengi, Namhae",
+        "vi": "Làng Gacheon Daraengi, Namhae"
+      }
+    },
+    "related": [
+      "incheon-airport-day-one"
+    ]
+  },
+  "copy_card": {
+    "address": "경상남도 남해군 남면 남면로679번길 21 가천 다랭이마을",
+    "address_note": {
+      "en": "Parking and the tourist desk: 경상남도 남해군 남면 남면로 702.",
+      "ko": "주차장과 관광안내소는 경상남도 남해군 남면 남면로 702입니다.",
+      "ja": "駐車場と案内所は 慶尚南道 南海郡 南面 南面路 702。",
+      "zh": "停車場與旅遊服務台：경상남도 남해군 남면 남면로 702。",
+      "es": "Aparcamiento y oficina de turismo: 경상남도 남해군 남면 남면로 702.",
+      "vi": "Bãi đỗ xe và quầy thông tin: 경상남도 남해군 남면 남면로 702."
+    },
+    "phrases": [
+      {
+        "kind": "taxi",
+        "ko": "가천 다랭이마을 제1주차장으로 가주세요"
+      },
+      {
+        "kind": "order",
+        "ko": "멸치쌈밥 한 명분 주세요"
+      },
+      {
+        "kind": "ask",
+        "ko": "보리암 가는 버스는 어디서 타요?"
+      }
+    ]
+  }
 }

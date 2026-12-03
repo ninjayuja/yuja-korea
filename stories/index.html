@@ -37,8 +37,9 @@
 <link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/css/style.css">
+<script src="../assets/js/site.js" defer></script>
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Travel guides","url":"https://ninjayuja.github.io/yuja-korea/stories/","inLanguage":"en"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Travel guides","url":"https://ninjayuja.github.io/yuja-korea/stories/","description":"Research-based guides with exact fares, timetables and opening hours, checked against official sources and dated.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Yuja's Korea","url":"https://ninjayuja.github.io/yuja-korea/"},"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start at Incheon Airport: Your Stress-Free Day One in Korea","url":"https://ninjayuja.github.io/yuja-korea/stories/incheon-airport-day-one/"},{"@type":"ListItem","position":2,"name":"Namhae: Korea's Hidden Southern Island of Yuja, Sea Cliffs and History","url":"https://ninjayuja.github.io/yuja-korea/stories/namhae-hidden-island/"}]}}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -54,10 +55,38 @@
       <svg class="lemon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 29c-6.6 0-12-5.2-12-11.7C4 10.7 9.4 5.5 16 5.5s12 5.2 12 11.8C28 23.8 22.6 29 16 29Z" fill="#E9A83B"/><path d="M16 5.5c.3-2.2 1.9-3.9 4.2-4.2-.2 2.2-1.7 3.9-4.2 4.2Z" fill="#5E7F6E"/><path d="M16 8.6c-3.9 1.9-6 5.2-6 9.1 0 1.1.2 2.2.5 3.2" fill="none" stroke="#F6D79A" stroke-width="1.6" stroke-linecap="round"/></svg><span class="brand-text">Yuja's Korea</span>
     </a>
     <nav class="main-nav" aria-label="Primary">
-      <a href="../">Home</a>
-      <a href="./" aria-current="page">Guides</a>
-      <a href="../about/">About Yuja</a>
-      <a href="../contact/">Contact</a>
+      <a href="./" class="nav-link" aria-current="page">Guides</a>
+      <details class="menu-drawer">
+        <summary class="menu-toggle">
+          <span>Menu</span><svg class="menu-chev" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </summary>
+        <div class="menu-panel">
+          <div class="wrap menu-panel-in">
+            <div class="menu-head">
+              <p class="kicker">The guide</p>
+              <p class="menu-title">Ten ways in</p>
+              <p class="menu-sub">Everything on the site, in ten sections.</p>
+            </div>
+            <ol class="menu-grid">
+        <li class="menu-item"><a href="../start-here/"><span class="menu-num">01</span><span class="menu-body"><span class="menu-name">Start Here</span><span class="menu-dec">Your first hours in Korea, in order: the airport, the card, the train, the phone.</span></span></a></li>
+        <li class="menu-item"><a href="../plan-your-trip/"><span class="menu-num">02</span><span class="menu-body"><span class="menu-name">Plan Your Trip</span><span class="menu-dec">Trip length, travel style, season — and what a day really costs.</span></span></a></li>
+        <li class="menu-item"><a href="../explore-korea/"><span class="menu-num">03</span><span class="menu-body"><span class="menu-name">Explore Korea</span><span class="menu-dec">The places worth the trip, with exact buses, fares and hours.</span></span></a></li>
+        <li class="menu-item"><a href="../hidden-korea/"><span class="menu-num">04</span><span class="menu-body"><span class="menu-name">Hidden Korea</span><span class="menu-dec">Quiet coasts, working villages, and the places Koreans keep to themselves.</span></span></a></li>
+        <li class="menu-item"><a href="../dont-miss-korea/"><span class="menu-num">05</span><span class="menu-body"><span class="menu-name">Don&#x27;t Miss Korea</span><span class="menu-dec">The handful of things that are famous for a reason.</span></span></a></li>
+        <li class="menu-item"><a href="../taste-korea/"><span class="menu-num">06</span><span class="menu-body"><span class="menu-name">Taste Korea</span><span class="menu-dec">What to eat, where it comes from, and how to order it.</span></span></a></li>
+        <li class="menu-item"><a href="../korea-by-season/"><span class="menu-num">07</span><span class="menu-body"><span class="menu-name">Korea by Season</span><span class="menu-dec">Spring blossom, summer coast, autumn mountains, winter soup.</span></span></a></li>
+        <li class="menu-item"><a href="../travel-essentials/"><span class="menu-num">08</span><span class="menu-body"><span class="menu-name">Travel Essentials</span><span class="menu-dec">Cards, SIMs, apps and fares — the small things that decide the day.</span></span></a></li>
+        <li class="menu-item"><a href="../yujas-diary/"><span class="menu-num">09</span><span class="menu-body"><span class="menu-name">Yuja&#x27;s Diary</span><span class="menu-dec">Notes between guides: what I noticed, what changed, what I am checking next.</span></span></a></li>
+        <li class="menu-item"><a href="../about/"><span class="menu-num">10</span><span class="menu-body"><span class="menu-name">About Yuja</span><span class="menu-dec">Who writes this, and why.</span></span></a></li>
+            </ol>
+            <div class="menu-foot">
+              <a class="link-arrow" href="./">All guides <span aria-hidden="true">→</span></a>
+              <a class="link-arrow" href="../contact/">Contact <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </div>
+      </details>
+      <a href="../about/" class="nav-link">About Yuja</a>
     </nav>
   </div>
 </header>
@@ -68,8 +97,27 @@
   <h1>Travel guides</h1>
   <p class="page-deck">Research-based guides with exact fares, timetables and opening hours, checked against official sources and dated.</p>
 </section>
-<section class="section wrap">
-  <div class="card-grid card-grid--three"><article class="card">
+<section class="section wrap section--filter">
+  <form class="filter" data-filter>
+  <div class="filter-head">
+    <p class="kicker">Find your trip</p>
+    <p class="filter-status" role="status" aria-live="polite" data-filter-count data-template="{n} guides">2 guides</p>
+  </div>
+  <div class="filter-group">
+    <p class="filter-label">Trip length</p>
+    <div class="chip-row"><button type="button" class="chip is-on" data-filter-key="duration" data-filter-value="" aria-pressed="true">All</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="airport-transit" aria-pressed="false">Airport transit</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="half-day" aria-pressed="false">Half day</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="day-trip" aria-pressed="false">Day trip</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="1n2d" aria-pressed="false">1N2D</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="2n3d" aria-pressed="false">2N3D</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="3n4d" aria-pressed="false">3N4D</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="4n5d" aria-pressed="false">4N5D</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="5n6d" aria-pressed="false">5N6D</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="6n7d" aria-pressed="false">6N7D (one week)</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="8-10-days" aria-pressed="false">8–10 days</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="2-weeks" aria-pressed="false">2 weeks</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="3-weeks" aria-pressed="false">3 weeks</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="1-month" aria-pressed="false">1 month</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="long-term" aria-pressed="false">Long term</button></div>
+  </div>
+  <div class="filter-group">
+    <p class="filter-label">Travel style</p>
+    <div class="chip-row"><button type="button" class="chip is-on" data-filter-key="style" data-filter-value="" aria-pressed="true">All</button><button type="button" class="chip" data-filter-key="style" data-filter-value="solo" aria-pressed="false">Solo</button><button type="button" class="chip" data-filter-key="style" data-filter-value="couple" aria-pressed="false">Couple</button><button type="button" class="chip" data-filter-key="style" data-filter-value="family" aria-pressed="false">Family with kids</button><button type="button" class="chip" data-filter-key="style" data-filter-value="with-parents" aria-pressed="false">With parents</button><button type="button" class="chip" data-filter-key="style" data-filter-value="with-friends" aria-pressed="false">With friends</button><button type="button" class="chip" data-filter-key="style" data-filter-value="budget" aria-pressed="false">Budget</button><button type="button" class="chip" data-filter-key="style" data-filter-value="luxury" aria-pressed="false">Luxury</button><button type="button" class="chip" data-filter-key="style" data-filter-value="public-transit" aria-pressed="false">Public transport only</button><button type="button" class="chip" data-filter-key="style" data-filter-value="rental-car" aria-pressed="false">Rental car</button><button type="button" class="chip" data-filter-key="style" data-filter-value="foodie" aria-pressed="false">Foodie</button><button type="button" class="chip" data-filter-key="style" data-filter-value="history-culture" aria-pressed="false">History &amp; culture</button><button type="button" class="chip" data-filter-key="style" data-filter-value="pet-friendly" aria-pressed="false">Pet-friendly</button><button type="button" class="chip" data-filter-key="style" data-filter-value="k-drama" aria-pressed="false">K-drama spots</button><button type="button" class="chip" data-filter-key="style" data-filter-value="nature-healing" aria-pressed="false">Nature &amp; healing</button></div>
+  </div>
+  <div class="filter-foot">
+    <button type="button" class="filter-reset" data-filter-reset>Clear filters</button>
+    <p class="filter-note">Pick one length and one style. Both narrow the list.</p>
+  </div>
+</form>
+  <div class="card-grid card-grid--three" data-filter-grid>
+<article class="card" data-card data-durations="airport-transit half-day" data-styles="solo family budget public-transit" data-sections="start-here travel-essentials">
   <a class="card-media" href="incheon-airport-day-one/" tabindex="-1" aria-hidden="true">
     <img src="../assets/img/airport-sunrise.jpg" alt="" loading="lazy">
   </a>
@@ -78,10 +126,11 @@
     <p class="badge-row"><span class="badge badge--research">Research-based guide</span></p>
     <h3 class="card-title"><a href="incheon-airport-day-one/">Start at Incheon Airport: Your Stress-Free Day One in Korea</a></h3>
     <p class="card-deck">Landing in Korea should feel like exhaling, not a test. A step-by-step arrival guide: K-ETA and e-Arrival Card, AREX trains and fares, T-money and the Climate Card, data SIMs, maps that work, taxis, and how to leave Seoul smoothly.</p>
+    <p class="card-tags"><span>Airport transit</span><span>Solo</span><span>Family with kids</span></p>
     <p class="meta">4 December 2026<span class="dot">·</span>11 min read</p>
   </div>
 </article>
-<article class="card">
+<article class="card" data-card data-durations="1n2d 2n3d" data-styles="couple family public-transit foodie history-culture nature-healing" data-sections="explore-korea hidden-korea">
   <a class="card-media" href="namhae-hidden-island/" tabindex="-1" aria-hidden="true">
     <img src="../assets/img/daraengi.jpg" alt="" loading="lazy">
   </a>
@@ -90,9 +139,12 @@
     <p class="badge-row"><span class="badge badge--research">Research-based guide</span></p>
     <h3 class="card-title"><a href="namhae-hidden-island/">Namhae: Korea&#x27;s Hidden Southern Island of Yuja, Sea Cliffs and History</a></h3>
     <p class="card-deck">Skip Jeju&#x27;s queues. Namhae has terraced fields above the sea, a cliff-top temple, a village built by miners who came home from Germany, and the last battle of Admiral Yi Sun-sin — with exact buses, fares and opening hours.</p>
+    <p class="card-tags"><span>1N2D</span><span>Couple</span><span>Family with kids</span></p>
     <p class="meta">4 December 2026<span class="dot">·</span>13 min read</p>
   </div>
-</article></div>
+</article>
+</div>
+<p class="filter-empty" data-filter-empty hidden>No published guide matches both filters yet. Try one of them.</p>
 </section>
 </main>
 <footer class="site-foot">
@@ -104,12 +156,11 @@
       <p>An independent travel guide to Korea, from Incheon Airport to every corner. At home: Ninja (American Bully) and Yuja (Bichon Frise).</p>
       <p class="foot-est">Est. 2026 · Incheon → everywhere</p>
     </div>
-    <nav class="foot-col" aria-label="Explore">
+    <nav class="foot-col foot-col--sections" aria-label="Explore">
       <h2>Explore</h2>
-      <a href="../">Home</a>
-      <a href="./">Guides</a>
-      <a href="../about/">About Yuja</a>
-      <a href="../contact/">Contact</a>
+      <div class="foot-section-links">
+        <a href="../start-here/">Start Here</a><a href="../plan-your-trip/">Plan Your Trip</a><a href="../explore-korea/">Explore Korea</a><a href="../hidden-korea/">Hidden Korea</a><a href="../dont-miss-korea/">Don&#x27;t Miss Korea</a><a href="../taste-korea/">Taste Korea</a><a href="../korea-by-season/">Korea by Season</a><a href="../travel-essentials/">Travel Essentials</a><a href="../yujas-diary/">Yuja&#x27;s Diary</a><a href="../about/">About Yuja</a>
+      </div>
     </nav>
     <nav class="foot-col" aria-label="Read in">
       <h2>Read in</h2>
@@ -124,6 +175,7 @@
   </div>
   <div class="wrap foot-base">
     <p class="foot-slogan">Beyond the Tourist Trail. Discover the real Korea with a local friend.</p>
+    <p class="foot-slogan foot-slogan--sub">From Incheon Airport to every hidden corner of Korea.</p>
     <p>© 2026 Yuja's Korea. Written in Korea, with care.</p>
     <p>Photography credited in the captions.</p>
   </div>

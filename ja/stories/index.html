@@ -37,8 +37,9 @@
 <link rel="icon" href="../../assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="../../assets/css/style.css">
+<script src="../../assets/js/site.js" defer></script>
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"旅のガイド","url":"https://ninjayuja.github.io/yuja-korea/ja/stories/","inLanguage":"ja"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"旅のガイド","url":"https://ninjayuja.github.io/yuja-korea/ja/stories/","description":"運賃・時刻表・営業時間を公式情報で確認し、確認日を明記した調査ベースのガイドです。","inLanguage":"ja","isPartOf":{"@type":"WebSite","name":"Yuja's Korea","url":"https://ninjayuja.github.io/yuja-korea/ja/"},"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"仁川空港から始める韓国・最初の一日：無理なく着地する順番","url":"https://ninjayuja.github.io/yuja-korea/ja/stories/incheon-airport-day-one/"},{"@type":"ListItem","position":2,"name":"南海（ナメ）：ユジャと海の崖、歴史が残る南の島","url":"https://ninjayuja.github.io/yuja-korea/ja/stories/namhae-hidden-island/"}]}}</script>
 </head>
 <body>
 <a class="skip" href="#main">本文へ進む</a>
@@ -54,10 +55,38 @@
       <svg class="lemon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 29c-6.6 0-12-5.2-12-11.7C4 10.7 9.4 5.5 16 5.5s12 5.2 12 11.8C28 23.8 22.6 29 16 29Z" fill="#E9A83B"/><path d="M16 5.5c.3-2.2 1.9-3.9 4.2-4.2-.2 2.2-1.7 3.9-4.2 4.2Z" fill="#5E7F6E"/><path d="M16 8.6c-3.9 1.9-6 5.2-6 9.1 0 1.1.2 2.2.5 3.2" fill="none" stroke="#F6D79A" stroke-width="1.6" stroke-linecap="round"/></svg><span class="brand-text">Yuja's Korea</span>
     </a>
     <nav class="main-nav" aria-label="Primary">
-      <a href="../">ホーム</a>
-      <a href="./" aria-current="page">ガイド</a>
-      <a href="../about/">ユジャについて</a>
-      <a href="../contact/">お問い合わせ</a>
+      <a href="./" class="nav-link" aria-current="page">ガイド</a>
+      <details class="menu-drawer">
+        <summary class="menu-toggle">
+          <span>メニュー</span><svg class="menu-chev" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </summary>
+        <div class="menu-panel">
+          <div class="wrap menu-panel-in">
+            <div class="menu-head">
+              <p class="kicker">ガイド</p>
+              <p class="menu-title">10の入口</p>
+              <p class="menu-sub">このサイトのすべてを、10のセクションで。</p>
+            </div>
+            <ol class="menu-grid">
+        <li class="menu-item"><a href="../start-here/"><span class="menu-num">01</span><span class="menu-body"><span class="menu-name">まずはここから</span><span class="menu-dec">韓国に着いて最初の数時間を順番に。空港、カード、列車、通信。</span></span></a></li>
+        <li class="menu-item"><a href="../plan-your-trip/"><span class="menu-num">02</span><span class="menu-body"><span class="menu-name">旅行計画</span><span class="menu-dec">旅行日数、旅のスタイル、季節、そして一日にかかる実際の費用。</span></span></a></li>
+        <li class="menu-item"><a href="../explore-korea/"><span class="menu-num">03</span><span class="menu-body"><span class="menu-name">韓国をめぐる</span><span class="menu-dec">行く価値のある場所を、正確なバス・運賃・時間とともに。</span></span></a></li>
+        <li class="menu-item"><a href="../hidden-korea/"><span class="menu-num">04</span><span class="menu-body"><span class="menu-name">知られざる韓国</span><span class="menu-dec">静かな海岸、暮らしのある村、韓国人がそっと取っておく場所。</span></span></a></li>
+        <li class="menu-item"><a href="../dont-miss-korea/"><span class="menu-num">05</span><span class="menu-body"><span class="menu-name">これだけは韓国</span><span class="menu-dec">有名になるのには理由がある、いくつかのこと。</span></span></a></li>
+        <li class="menu-item"><a href="../taste-korea/"><span class="menu-num">06</span><span class="menu-body"><span class="menu-name">韓国の味</span><span class="menu-dec">何を食べ、どこから来て、どう注文するか。</span></span></a></li>
+        <li class="menu-item"><a href="../korea-by-season/"><span class="menu-num">07</span><span class="menu-body"><span class="menu-name">季節の韓国</span><span class="menu-dec">春の花、夏の海、秋の山、冬のスープ。</span></span></a></li>
+        <li class="menu-item"><a href="../travel-essentials/"><span class="menu-num">08</span><span class="menu-body"><span class="menu-name">旅の実用品</span><span class="menu-dec">交通カード、SIM、アプリ、運賃。一日を決める小さなもの。</span></span></a></li>
+        <li class="menu-item"><a href="../yujas-diary/"><span class="menu-num">09</span><span class="menu-body"><span class="menu-name">ユジャの日記</span><span class="menu-dec">ガイドのあいだのメモ。気づいたこと、変わったこと、次に確かめること。</span></span></a></li>
+        <li class="menu-item"><a href="../about/"><span class="menu-num">10</span><span class="menu-body"><span class="menu-name">ユジャについて</span><span class="menu-dec">誰が、なぜ書いているのか。</span></span></a></li>
+            </ol>
+            <div class="menu-foot">
+              <a class="link-arrow" href="./">すべてのガイド <span aria-hidden="true">→</span></a>
+              <a class="link-arrow" href="../contact/">お問い合わせ <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </div>
+      </details>
+      <a href="../about/" class="nav-link">ユジャについて</a>
     </nav>
   </div>
 </header>
@@ -68,8 +97,27 @@
   <h1>旅のガイド</h1>
   <p class="page-deck">運賃・時刻表・営業時間を公式情報で確認し、確認日を明記した調査ベースのガイドです。</p>
 </section>
-<section class="section wrap">
-  <div class="card-grid card-grid--three"><article class="card">
+<section class="section wrap section--filter">
+  <form class="filter" data-filter>
+  <div class="filter-head">
+    <p class="kicker">自分の旅を探す</p>
+    <p class="filter-status" role="status" aria-live="polite" data-filter-count data-template="{n}本">2本</p>
+  </div>
+  <div class="filter-group">
+    <p class="filter-label">旅行日数</p>
+    <div class="chip-row"><button type="button" class="chip is-on" data-filter-key="duration" data-filter-value="" aria-pressed="true">すべて</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="airport-transit" aria-pressed="false">空港トランジット</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="half-day" aria-pressed="false">半日</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="day-trip" aria-pressed="false">日帰り</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="1n2d" aria-pressed="false">1泊2日</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="2n3d" aria-pressed="false">2泊3日</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="3n4d" aria-pressed="false">3泊4日</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="4n5d" aria-pressed="false">4泊5日</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="5n6d" aria-pressed="false">5泊6日</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="6n7d" aria-pressed="false">6泊7日（1週間）</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="8-10-days" aria-pressed="false">8〜10日</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="2-weeks" aria-pressed="false">2週間</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="3-weeks" aria-pressed="false">3週間</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="1-month" aria-pressed="false">1か月</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="long-term" aria-pressed="false">長期滞在</button></div>
+  </div>
+  <div class="filter-group">
+    <p class="filter-label">旅のスタイル</p>
+    <div class="chip-row"><button type="button" class="chip is-on" data-filter-key="style" data-filter-value="" aria-pressed="true">すべて</button><button type="button" class="chip" data-filter-key="style" data-filter-value="solo" aria-pressed="false">一人旅</button><button type="button" class="chip" data-filter-key="style" data-filter-value="couple" aria-pressed="false">カップル</button><button type="button" class="chip" data-filter-key="style" data-filter-value="family" aria-pressed="false">家族（子ども連れ）</button><button type="button" class="chip" data-filter-key="style" data-filter-value="with-parents" aria-pressed="false">親と一緒に</button><button type="button" class="chip" data-filter-key="style" data-filter-value="with-friends" aria-pressed="false">友達と</button><button type="button" class="chip" data-filter-key="style" data-filter-value="budget" aria-pressed="false">節約</button><button type="button" class="chip" data-filter-key="style" data-filter-value="luxury" aria-pressed="false">ラグジュアリー</button><button type="button" class="chip" data-filter-key="style" data-filter-value="public-transit" aria-pressed="false">公共交通のみ</button><button type="button" class="chip" data-filter-key="style" data-filter-value="rental-car" aria-pressed="false">レンタカー</button><button type="button" class="chip" data-filter-key="style" data-filter-value="foodie" aria-pressed="false">食いしん坊</button><button type="button" class="chip" data-filter-key="style" data-filter-value="history-culture" aria-pressed="false">歴史と文化</button><button type="button" class="chip" data-filter-key="style" data-filter-value="pet-friendly" aria-pressed="false">ペット可</button><button type="button" class="chip" data-filter-key="style" data-filter-value="k-drama" aria-pressed="false">Kドラマの舞台</button><button type="button" class="chip" data-filter-key="style" data-filter-value="nature-healing" aria-pressed="false">自然と癒やし</button></div>
+  </div>
+  <div class="filter-foot">
+    <button type="button" class="filter-reset" data-filter-reset>絞り込みを解除</button>
+    <p class="filter-note">日数を一つ、スタイルを一つ選んでください。両方で絞り込まれます。</p>
+  </div>
+</form>
+  <div class="card-grid card-grid--three" data-filter-grid>
+<article class="card" data-card data-durations="airport-transit half-day" data-styles="solo family budget public-transit" data-sections="start-here travel-essentials">
   <a class="card-media" href="incheon-airport-day-one/" tabindex="-1" aria-hidden="true">
     <img src="../../assets/img/airport-sunrise.jpg" alt="" loading="lazy">
   </a>
@@ -78,10 +126,11 @@
     <p class="badge-row"><span class="badge badge--research">資料調査ガイド</span></p>
     <h3 class="card-title"><a href="incheon-airport-day-one/">仁川空港から始める韓国・最初の一日：無理なく着地する順番</a></h3>
     <p class="card-deck">韓国への到着は試験ではなく、ため息であるべきです。入国手続き（K-ETA・電子入国申告書）から空港鉄道の運賃、T-money と気候同行カード、SIM、地図アプリ、タクシー、ソウルを離れる方法まで順番に。</p>
+    <p class="card-tags"><span>空港トランジット</span><span>一人旅</span><span>家族（子ども連れ）</span></p>
     <p class="meta">2026年12月4日<span class="dot">·</span>約11分</p>
   </div>
 </article>
-<article class="card">
+<article class="card" data-card data-durations="1n2d 2n3d" data-styles="couple family public-transit foodie history-culture nature-healing" data-sections="explore-korea hidden-korea">
   <a class="card-media" href="namhae-hidden-island/" tabindex="-1" aria-hidden="true">
     <img src="../../assets/img/daraengi.jpg" alt="" loading="lazy">
   </a>
@@ -90,9 +139,12 @@
     <p class="badge-row"><span class="badge badge--research">資料調査ガイド</span></p>
     <h3 class="card-title"><a href="namhae-hidden-island/">南海（ナメ）：ユジャと海の崖、歴史が残る南の島</a></h3>
     <p class="card-deck">済州の行列を避けて。南海には海の上の棚田、崖の上の寺、ドイツから戻った鉱夫たちが建てた村、李舜臣の最後の海戦があります。バス、運賃、営業時間まで正確に。</p>
+    <p class="card-tags"><span>1泊2日</span><span>カップル</span><span>家族（子ども連れ）</span></p>
     <p class="meta">2026年12月4日<span class="dot">·</span>約11分</p>
   </div>
-</article></div>
+</article>
+</div>
+<p class="filter-empty" data-filter-empty hidden>両方の条件に合う公開ガイドはまだありません。どちらか一つで試してください。</p>
 </section>
 </main>
 <footer class="site-foot">
@@ -104,12 +156,11 @@
       <p>仁川空港から韓国の隅々までの独立系旅行ガイド。家にはニンジャ（アメリカン・ブリー）とユジャ（ビション・フリーゼ）。</p>
       <p class="foot-est">Est. 2026 · Incheon → everywhere</p>
     </div>
-    <nav class="foot-col" aria-label="見て回る">
+    <nav class="foot-col foot-col--sections" aria-label="見て回る">
       <h2>見て回る</h2>
-      <a href="../">ホーム</a>
-      <a href="./">ガイド</a>
-      <a href="../about/">ユジャについて</a>
-      <a href="../contact/">お問い合わせ</a>
+      <div class="foot-section-links">
+        <a href="../start-here/">まずはここから</a><a href="../plan-your-trip/">旅行計画</a><a href="../explore-korea/">韓国をめぐる</a><a href="../hidden-korea/">知られざる韓国</a><a href="../dont-miss-korea/">これだけは韓国</a><a href="../taste-korea/">韓国の味</a><a href="../korea-by-season/">季節の韓国</a><a href="../travel-essentials/">旅の実用品</a><a href="../yujas-diary/">ユジャの日記</a><a href="../about/">ユジャについて</a>
+      </div>
     </nav>
     <nav class="foot-col" aria-label="読む言語">
       <h2>読む言語</h2>
@@ -124,6 +175,7 @@
   </div>
   <div class="wrap foot-base">
     <p class="foot-slogan">観光地のその先へ。地元の友達と、韓国の本当の姿を見つけよう。</p>
+    <p class="foot-slogan foot-slogan--sub">仁川空港から、韓国の隠れた隅々まで。</p>
     <p>© 2026 Yuja's Korea. Written in Korea, with care.</p>
     <p>Photography credited in the captions.</p>
   </div>

@@ -37,8 +37,9 @@
 <link rel="icon" href="../../assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="../../assets/css/style.css">
+<script src="../../assets/js/site.js" defer></script>
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"旅行指南","url":"https://ninjayuja.github.io/yuja-korea/zh/stories/","inLanguage":"zh-Hant"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"旅行指南","url":"https://ninjayuja.github.io/yuja-korea/zh/stories/","description":"票價、時刻表與營業時間皆對照官方資料查證，並標明查證日期的調查型指南。","inLanguage":"zh-Hant","isPartOf":{"@type":"WebSite","name":"Yuja's Korea","url":"https://ninjayuja.github.io/yuja-korea/zh/"},"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"從仁川機場開始：輕鬆著陸的韓國第一天","url":"https://ninjayuja.github.io/yuja-korea/zh/stories/incheon-airport-day-one/"},{"@type":"ListItem","position":2,"name":"南海：柚子、海崖與歷史的南方隱島","url":"https://ninjayuja.github.io/yuja-korea/zh/stories/namhae-hidden-island/"}]}}</script>
 </head>
 <body>
 <a class="skip" href="#main">跳至內容</a>
@@ -54,10 +55,38 @@
       <svg class="lemon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 29c-6.6 0-12-5.2-12-11.7C4 10.7 9.4 5.5 16 5.5s12 5.2 12 11.8C28 23.8 22.6 29 16 29Z" fill="#E9A83B"/><path d="M16 5.5c.3-2.2 1.9-3.9 4.2-4.2-.2 2.2-1.7 3.9-4.2 4.2Z" fill="#5E7F6E"/><path d="M16 8.6c-3.9 1.9-6 5.2-6 9.1 0 1.1.2 2.2.5 3.2" fill="none" stroke="#F6D79A" stroke-width="1.6" stroke-linecap="round"/></svg><span class="brand-text">Yuja's Korea</span>
     </a>
     <nav class="main-nav" aria-label="Primary">
-      <a href="../">首頁</a>
-      <a href="./" aria-current="page">指南</a>
-      <a href="../about/">關於柚子</a>
-      <a href="../contact/">聯絡</a>
+      <a href="./" class="nav-link" aria-current="page">指南</a>
+      <details class="menu-drawer">
+        <summary class="menu-toggle">
+          <span>選單</span><svg class="menu-chev" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </summary>
+        <div class="menu-panel">
+          <div class="wrap menu-panel-in">
+            <div class="menu-head">
+              <p class="kicker">指南</p>
+              <p class="menu-title">十個入口</p>
+              <p class="menu-sub">網站的全部內容，分成十個分類。</p>
+            </div>
+            <ol class="menu-grid">
+        <li class="menu-item"><a href="../start-here/"><span class="menu-num">01</span><span class="menu-body"><span class="menu-name">從這裡開始</span><span class="menu-dec">抵達韓國後的頭幾個小時，按順序來：機場、交通卡、列車、網路。</span></span></a></li>
+        <li class="menu-item"><a href="../plan-your-trip/"><span class="menu-num">02</span><span class="menu-body"><span class="menu-name">行程規劃</span><span class="menu-dec">旅行天數、旅行風格、季節，以及一天實際要花多少錢。</span></span></a></li>
+        <li class="menu-item"><a href="../explore-korea/"><span class="menu-num">03</span><span class="menu-body"><span class="menu-name">探索韓國</span><span class="menu-dec">值得專程前往的地方，附上準確的公車、票價與時間。</span></span></a></li>
+        <li class="menu-item"><a href="../hidden-korea/"><span class="menu-num">04</span><span class="menu-body"><span class="menu-name">隱藏的韓國</span><span class="menu-dec">安靜的海岸、有人生活的村落，韓國人留給自己的地方。</span></span></a></li>
+        <li class="menu-item"><a href="../dont-miss-korea/"><span class="menu-num">05</span><span class="menu-body"><span class="menu-name">不可錯過的韓國</span><span class="menu-dec">有名，是有原因的幾件事。</span></span></a></li>
+        <li class="menu-item"><a href="../taste-korea/"><span class="menu-num">06</span><span class="menu-body"><span class="menu-name">韓國滋味</span><span class="menu-dec">吃什麼、從哪裡來、怎麼點。</span></span></a></li>
+        <li class="menu-item"><a href="../korea-by-season/"><span class="menu-num">07</span><span class="menu-body"><span class="menu-name">四季韓國</span><span class="menu-dec">春櫻、夏海、秋山、冬湯。</span></span></a></li>
+        <li class="menu-item"><a href="../travel-essentials/"><span class="menu-num">08</span><span class="menu-body"><span class="menu-name">旅行必備</span><span class="menu-dec">交通卡、SIM、App、票價——決定一天的瑣事。</span></span></a></li>
+        <li class="menu-item"><a href="../yujas-diary/"><span class="menu-num">09</span><span class="menu-body"><span class="menu-name">柚子日記</span><span class="menu-dec">指南之間的筆記：注意到什麼、什麼變了、接下來要查什麼。</span></span></a></li>
+        <li class="menu-item"><a href="../about/"><span class="menu-num">10</span><span class="menu-body"><span class="menu-name">關於柚子</span><span class="menu-dec">誰在寫、為什麼寫。</span></span></a></li>
+            </ol>
+            <div class="menu-foot">
+              <a class="link-arrow" href="./">全部指南 <span aria-hidden="true">→</span></a>
+              <a class="link-arrow" href="../contact/">聯絡 <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </div>
+      </details>
+      <a href="../about/" class="nav-link">關於柚子</a>
     </nav>
   </div>
 </header>
@@ -68,8 +97,27 @@
   <h1>旅行指南</h1>
   <p class="page-deck">票價、時刻表與營業時間皆對照官方資料查證，並標明查證日期的調查型指南。</p>
 </section>
-<section class="section wrap">
-  <div class="card-grid card-grid--three"><article class="card">
+<section class="section wrap section--filter">
+  <form class="filter" data-filter>
+  <div class="filter-head">
+    <p class="kicker">找到你的旅程</p>
+    <p class="filter-status" role="status" aria-live="polite" data-filter-count data-template="{n} 篇">2 篇</p>
+  </div>
+  <div class="filter-group">
+    <p class="filter-label">旅行天數</p>
+    <div class="chip-row"><button type="button" class="chip is-on" data-filter-key="duration" data-filter-value="" aria-pressed="true">全部</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="airport-transit" aria-pressed="false">機場轉乘</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="half-day" aria-pressed="false">半天</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="day-trip" aria-pressed="false">一日遊</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="1n2d" aria-pressed="false">兩天一夜</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="2n3d" aria-pressed="false">三天兩夜</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="3n4d" aria-pressed="false">四天三夜</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="4n5d" aria-pressed="false">五天四夜</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="5n6d" aria-pressed="false">六天五夜</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="6n7d" aria-pressed="false">七天六夜（一週）</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="8-10-days" aria-pressed="false">8–10 天</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="2-weeks" aria-pressed="false">兩週</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="3-weeks" aria-pressed="false">三週</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="1-month" aria-pressed="false">一個月</button><button type="button" class="chip" data-filter-key="duration" data-filter-value="long-term" aria-pressed="false">長期停留</button></div>
+  </div>
+  <div class="filter-group">
+    <p class="filter-label">旅行風格</p>
+    <div class="chip-row"><button type="button" class="chip is-on" data-filter-key="style" data-filter-value="" aria-pressed="true">全部</button><button type="button" class="chip" data-filter-key="style" data-filter-value="solo" aria-pressed="false">獨旅</button><button type="button" class="chip" data-filter-key="style" data-filter-value="couple" aria-pressed="false">情侶</button><button type="button" class="chip" data-filter-key="style" data-filter-value="family" aria-pressed="false">親子家庭</button><button type="button" class="chip" data-filter-key="style" data-filter-value="with-parents" aria-pressed="false">與長輩同行</button><button type="button" class="chip" data-filter-key="style" data-filter-value="with-friends" aria-pressed="false">朋友同行</button><button type="button" class="chip" data-filter-key="style" data-filter-value="budget" aria-pressed="false">省錢</button><button type="button" class="chip" data-filter-key="style" data-filter-value="luxury" aria-pressed="false">奢華</button><button type="button" class="chip" data-filter-key="style" data-filter-value="public-transit" aria-pressed="false">只搭大眾運輸</button><button type="button" class="chip" data-filter-key="style" data-filter-value="rental-car" aria-pressed="false">租車</button><button type="button" class="chip" data-filter-key="style" data-filter-value="foodie" aria-pressed="false">吃貨</button><button type="button" class="chip" data-filter-key="style" data-filter-value="history-culture" aria-pressed="false">歷史文化</button><button type="button" class="chip" data-filter-key="style" data-filter-value="pet-friendly" aria-pressed="false">寵物友善</button><button type="button" class="chip" data-filter-key="style" data-filter-value="k-drama" aria-pressed="false">韓劇場景</button><button type="button" class="chip" data-filter-key="style" data-filter-value="nature-healing" aria-pressed="false">自然療癒</button></div>
+  </div>
+  <div class="filter-foot">
+    <button type="button" class="filter-reset" data-filter-reset>清除篩選</button>
+    <p class="filter-note">選一個天數、一個風格，兩者會一起篩選。</p>
+  </div>
+</form>
+  <div class="card-grid card-grid--three" data-filter-grid>
+<article class="card" data-card data-durations="airport-transit half-day" data-styles="solo family budget public-transit" data-sections="start-here travel-essentials">
   <a class="card-media" href="incheon-airport-day-one/" tabindex="-1" aria-hidden="true">
     <img src="../../assets/img/airport-sunrise.jpg" alt="" loading="lazy">
   </a>
@@ -78,10 +126,11 @@
     <p class="badge-row"><span class="badge badge--research">資料調查指南</span></p>
     <h3 class="card-title"><a href="incheon-airport-day-one/">從仁川機場開始：輕鬆著陸的韓國第一天</a></h3>
     <p class="card-deck">抵達韓國應該像鬆一口氣，而不是一場考試。從入境規定（K-ETA、電子入境申報）到機場鐵道票價、T-money 與氣候同行卡、網卡、地圖 App、計程車，以及如何順利離開首爾，一步一步說明。</p>
+    <p class="card-tags"><span>機場轉乘</span><span>獨旅</span><span>親子家庭</span></p>
     <p class="meta">2026年12月4日<span class="dot">·</span>約 7 分鐘</p>
   </div>
 </article>
-<article class="card">
+<article class="card" data-card data-durations="1n2d 2n3d" data-styles="couple family public-transit foodie history-culture nature-healing" data-sections="explore-korea hidden-korea">
   <a class="card-media" href="namhae-hidden-island/" tabindex="-1" aria-hidden="true">
     <img src="../../assets/img/daraengi.jpg" alt="" loading="lazy">
   </a>
@@ -90,9 +139,12 @@
     <p class="badge-row"><span class="badge badge--research">資料調查指南</span></p>
     <h3 class="card-title"><a href="namhae-hidden-island/">南海：柚子、海崖與歷史的南方隱島</a></h3>
     <p class="card-deck">不必排濟州的隊。南海有海上的梯田、崖上的寺院、德國歸來的礦工所建的村子，以及李舜臣最後的海戰——附上公車、票價與營業時間。</p>
+    <p class="card-tags"><span>兩天一夜</span><span>情侶</span><span>親子家庭</span></p>
     <p class="meta">2026年12月4日<span class="dot">·</span>約 8 分鐘</p>
   </div>
-</article></div>
+</article>
+</div>
+<p class="filter-empty" data-filter-empty hidden>目前沒有同時符合兩個條件的指南。先試其中一個。</p>
 </section>
 </main>
 <footer class="site-foot">
@@ -104,12 +156,11 @@
       <p>從仁川機場到韓國每個角落的獨立旅行指南。家裡有 Ninja（美國惡霸犬）與 Yuja（比熊犬）。</p>
       <p class="foot-est">Est. 2026 · Incheon → everywhere</p>
     </div>
-    <nav class="foot-col" aria-label="逛逛">
+    <nav class="foot-col foot-col--sections" aria-label="逛逛">
       <h2>逛逛</h2>
-      <a href="../">首頁</a>
-      <a href="./">指南</a>
-      <a href="../about/">關於柚子</a>
-      <a href="../contact/">聯絡</a>
+      <div class="foot-section-links">
+        <a href="../start-here/">從這裡開始</a><a href="../plan-your-trip/">行程規劃</a><a href="../explore-korea/">探索韓國</a><a href="../hidden-korea/">隱藏的韓國</a><a href="../dont-miss-korea/">不可錯過的韓國</a><a href="../taste-korea/">韓國滋味</a><a href="../korea-by-season/">四季韓國</a><a href="../travel-essentials/">旅行必備</a><a href="../yujas-diary/">柚子日記</a><a href="../about/">關於柚子</a>
+      </div>
     </nav>
     <nav class="foot-col" aria-label="閱讀語言">
       <h2>閱讀語言</h2>
@@ -124,6 +175,7 @@
   </div>
   <div class="wrap foot-base">
     <p class="foot-slogan">走出觀光路線。跟著在地朋友，發現真正的韓國。</p>
+    <p class="foot-slogan foot-slogan--sub">從仁川機場到韓國每個隱密的角落。</p>
     <p>© 2026 Yuja's Korea. Written in Korea, with care.</p>
     <p>Photography credited in the captions.</p>
   </div>
